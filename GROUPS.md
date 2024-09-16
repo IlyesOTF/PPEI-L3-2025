@@ -8,13 +8,13 @@ Chaque groupe possède:
 
 Ces éléments pour chaque groupe sont décrits dans une sous-section de ce fichier en suivant le modèle du groupe fictif _Exemple_ ci-dessous.
 
-## Exemple
+## Women Tech
 
-Le groupe _Exemple_ (sous-répertoire `exemple`) est composé de:
+Le groupe _Women Tech_ (sous-répertoire `Women Tech`) est composé de:
 
- * Franck Pommereau [fpom](https://codeberg.org/fpom)
- * et c'est tout car c'est juste un exemple
- * mais en vrai il faudrait au moins trois membres
- * (et au plus quatre)
+ * Anais SADOUDI [SADOUDI_Anais](https://codeberg.org/SADOUDI_Anais)
+ * Insaf BENALI [insaf](https://codeberg.org/insaf)
+ * Emmy MARIE-JOSEPH [Emmy](https://codeberg.org/Emmy)
+ * Aissata Guindo [Aissata](https://codeberg.org/Aissata)
 
 Nous avons traité _(décrire ici le sujet choisi pour le rapport et l'exposé)_.
