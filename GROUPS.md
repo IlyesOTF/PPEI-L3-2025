@@ -17,4 +17,4 @@ Le groupe _Women Tech_ (sous-répertoire `Women Tech`) est composé de:
  * Emmy MARIE-JOSEPH [Emmy](https://codeberg.org/Emmy)
  * Aissata Guindo [Aissata](https://codeberg.org/Aissata)
 
-Nous avons traité _(décrire ici le sujet choisi pour le rapport et l'exposé)_.
+Nous avons traité _(A déterminer )_.
