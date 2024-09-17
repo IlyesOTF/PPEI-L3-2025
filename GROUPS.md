@@ -8,13 +8,14 @@ Chaque groupe possède:
 
 Ces éléments pour chaque groupe sont décrits dans une sous-section de ce fichier en suivant le modèle du groupe fictif _Exemple_ ci-dessous.
 
-## Women Tech
+## WomenTech
 
-Le groupe _Women Tech_ (sous-répertoire `Women Tech`) est composé de:
+Le groupe _WomenTech_ (sous-répertoire `WomenTech`) est composé de:
 
  * Anais SADOUDI [SADOUDI_Anais](https://codeberg.org/SADOUDI_Anais)
  * Insaf BENALI [insaf](https://codeberg.org/insaf)
  * Emmy MARIE-JOSEPH [Emmy](https://codeberg.org/Emmy)
  * Aissata Guindo [Aissata](https://codeberg.org/Aissata)
 
-Nous avons traité _(A déterminer )_.
+Nous allons traiter sur le thème de la crypotographie.
+
