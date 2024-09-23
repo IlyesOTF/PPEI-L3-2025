@@ -14,7 +14,7 @@ Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
 * Franck Pommereau [fpom](https://codeberg.org/fpom)
 * et c'est tout car c'est juste un exemple 
 * mais en vrai il faudrait au moins trois membres 
-*(et au plus quatre)
+* (et au plus quatre)
 
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
 
