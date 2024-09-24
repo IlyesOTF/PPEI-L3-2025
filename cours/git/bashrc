@@ -9,6 +9,9 @@ unalias cat
 unalias rm
 unalias ls
 
+export GIT_CONFIG_SYSTEM=$(pwd)/gitconfig
+alias git='git -c color.ui=always'
+
 rm -rf project project-bis
 make delete-project 2>&1 >/dev/null
 
