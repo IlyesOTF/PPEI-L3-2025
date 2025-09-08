@@ -1,3 +1,5 @@
+source ../../../.venv/bin/activate
+
 EDIT_PY=$(realpath edit.py)
 edit_py () {
   mkdir -p $(dirname $1)
