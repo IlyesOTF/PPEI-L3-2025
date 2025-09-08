@@ -1,4 +1,4 @@
-source ../../../.venv/bin/activate
+source ../../../../.venv/bin/activate
 
 EDIT_PY=$(realpath edit.py)
 edit_py () {
