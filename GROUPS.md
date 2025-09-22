@@ -13,7 +13,6 @@ Ces éléments pour chaque groupe sont décrits dans une sous-section de ce fich
 Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
 
 - Franck Pommereau [fpom](https://codeberg.org/fpom)
-- Alain Turing [fpom](https://codeberg.org/fpom)
 - Franck Bis [fpombis](https://codeberg.org/fpombis)
 
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
