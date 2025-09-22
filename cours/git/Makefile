@@ -1,3 +1,6 @@
+show:
+	kitty euporie --no-show-top-bar notebook git.ipynb 2>/dev/null
+
 git.html: git.ipynb
 	jupyter nbconvert --to=html git.ipynb
 
