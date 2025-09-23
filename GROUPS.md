@@ -1,4 +1,13 @@
-# Groupes participant au projet
+
+## Groupe Benammar
+
+Le groupe _Benammar_ (sous-répertoire `Benammar`) est composé de :
+
+- Ahmed Benammar [BenammarAhmed](https://codeberg.org/BenammarAhmed)
+- Rathissan Civaneswaran [MERUEM](https://codeberg.org/MERUEM)
+- Sriram-Easwar Pouvaradje [Sriram-easwar](https://codeberg.org/Sriram-easwar)
+
+Nous avons traité _(décrire ici le sujet choisi pour le rapport et l'exposé)_.# Groupes participant au projet
 
 Chaque groupe possède:
 
