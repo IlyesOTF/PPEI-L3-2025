@@ -10,10 +10,13 @@ Ces éléments pour chaque groupe sont décrits dans une sous-section de ce fich
 
 ## Exemple
 
-Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
+Le groupe _Astra_ (sous-répertoire `Astra`) est composé de :
 
-- Franck Pommereau [fpom](https://codeberg.org/fpom)
-- Franck Bis [fpombis](https://codeberg.org/fpombis)
+- Oumou Bailo Barry [Oumou_Barry](https://codeberg.org/Oumou_Barry)
+- Abdoulaye Sow [abdoul](https://codeberg.org/abdoul)
+- Raissa Mohamed Fazul [Raissa](https://codeberg.org/Raissa)
+- Moufid Adissa [moufid](https://codeberg.org/moufid)
+- Ahmed Delhoum [delhoum](https://codeberg.org/delhoum)
 
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
 
