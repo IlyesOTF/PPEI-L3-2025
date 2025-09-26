@@ -8,7 +8,7 @@ Chaque groupe possède:
 
 Ces éléments pour chaque groupe sont décrits dans une sous-section de ce fichier en suivant le modèle du groupe fictif _Exemple_ ci-dessous.
 
-## Exemple
+## Astra
 
 Le groupe _Astra_ (sous-répertoire `Astra`) est composé de :
 
