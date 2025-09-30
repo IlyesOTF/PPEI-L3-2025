@@ -20,6 +20,11 @@ Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée
 
 ## AllezLOM 
 
+le groupe _AllezLOM_ (sous répertoire `AllezLOM`) est composé de :
 
+- Sarrah Osmani [sarrah]()
+- Emma Lecloirec [Emma]() 
+
+Nous avons traité _(la cybersécurité à travers la cryptographie et le hachage md5)_
 
 
