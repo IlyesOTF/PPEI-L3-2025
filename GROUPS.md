@@ -8,6 +8,14 @@ Chaque groupe possède:
 
 Ces éléments pour chaque groupe sont décrits dans une sous-section de ce fichier en suivant le modèle du groupe fictif _Exemple_ ci-dessous.
 
+## Exemple
+
+Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
+
+- Franck Pommereau [fpom](https://codeberg.org/fpom)
+- Franck Bis [fpombis](https://codeberg.org/fpombis)
+
+Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
 
 ## Groupe A
 
