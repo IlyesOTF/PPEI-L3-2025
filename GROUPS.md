@@ -12,7 +12,7 @@ Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
 - Franck Pommereau [fpom](https://codeberg.org/fpom)
 - Franck Bis [fpombis](https://codeberg.org/fpombis)
 
-Nous avons traité _(décrire ici le sujet choisi pour le rapport et l’exposée)_.#  											
+Nous avons traité _(décrire ici le sujet choisi pour le rapport et l’exposée)_. 											
 
 ## Groupe ARSP
 
