@@ -1,18 +1,16 @@
-# Groupes participant au projet
+# Groupes dernieresNouvelles
 
-Chaque groupe possède:
+IKHLEF CELINA [CelinaIkhlef](https://codeberg.org/CelinaIkhlef)
+DJELLAB HAMOU [Hamou](https://codeberg.org/Hamou)
+GALOU MOHAND LARBI [mohandgalou06](https://codeberg.org/mohandgalou06)
+NAIT KACI ANIS [naitkaci_anis](https://codeberg.org/naitkaci_anis)
 
-- un nom
-- 3 à 4 membres, identifiés par leurs noms, prénoms, et logins sur [Codeberg](https://codeberg.org)
-- un sous-répertoire du projet, avec les fichiers du groupe, et dont le nom est directement dérivé de celui du groupe
 
-Ces éléments pour chaque groupe sont décrits dans une sous-section de ce fichier en suivant le modèle du groupe fictif _Exemple_ ci-dessous.
+# Présentation du projet
+## Nouvelles sorties en informatique en 2025  
 
-## Exemple
+En ** 2025 ** , l'informatique continue de se transformer rapidement.
+ Deux domaines attirent particulièrement l'attention : 
+ ** L'intelligence artificielle ** , avec l’arrivée de modèles et d’outils toujours plus puissants, et  ** La cybersécurité **, qui doit sans cesse s’adapter face aux nouvelles menaces numériques. 
 
-Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
-
-- Franck Pommereau [fpom](https://codeberg.org/fpom)
-- Franck Bis [fpombis](https://codeberg.org/fpombis)
-
-Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
+✨ Notre projet mettra en lumière les ** sorties les plus marquantes ** de cette année dans ces deux secteurs stratégiques.  
