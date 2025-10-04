@@ -39,7 +39,7 @@ Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa main
 
 ## DevStorm
 
-Le groupe _DevStorm_ (sous répertoire'Devstorm') est composé de:
+Le groupe _DevStorm_ (sous répertoire `Devstorm`) est composé de:
 
 - SamirGHELANI [samir_gh](https://codeberg.org/SamirGHELANI)
 
