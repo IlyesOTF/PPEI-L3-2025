@@ -8,6 +8,15 @@ Chaque groupe possède:
 
 Ces éléments pour chaque groupe sont décrits dans une sous-section de ce fichier en suivant le modèle du groupe fictif _Exemple_ ci-dessous.
 
+## Exemple
+
+Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
+
+- Franck Pommereau [fpom](https://codeberg.org/fpom)
+- Franck Bis [fpombis](https://codeberg.org/fpombis)
+
+Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
+
 ## Astra
 
 Le groupe _Astra_ (sous-répertoire `Astra`) est composé de :
@@ -18,7 +27,7 @@ Le groupe _Astra_ (sous-répertoire `Astra`) est composé de :
 - Moufid Adissa [moufid](https://codeberg.org/moufid)
 - Ahmed Delhoum [delhoum](https://codeberg.org/delhoum)
 
-Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
+Nous avons traité _L'Intelligence artificielle : usages actuels et perspectives futures_
 
 ## Yume
 
@@ -39,3 +48,5 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 - Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
 
 Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
+
+
