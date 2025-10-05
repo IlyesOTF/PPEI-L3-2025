@@ -36,3 +36,13 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 - Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
 
 Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
+
+## MKM
+
+Le groupe _MKM_ (sous répertoire `MKM`) est composé de :
+
+- Mathis Regis [Mathis_regis](https://codeberg.org/Mathis_regis)
+- Khadija Lamourou [KhadijaLamourou](https://codeberg.org/KhadijaLamourou)
+- Margo Delente [Margo](https://codeberg.org/Margo)
+
+Nous avons traité _Les nouvelles technologies dans l'esport_
