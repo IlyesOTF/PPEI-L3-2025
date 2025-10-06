@@ -17,7 +17,7 @@ Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
 
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
 
-## Meyoma
+## MeyomaLabs
 Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 
 - Métus Gbogbohoundada [metus_carnel](https://codeberg.org/metus_carnel)
