@@ -25,6 +25,6 @@ le groupe _AllezLOM_ (sous répertoire `AllezLOM`) est composé de :
 - Sarrah Osmani [sarrah](https://codeberg.org/sarrah)
 - Emma Lecloirec [emmalclrc](https://codeberg.org/emmalclrc) 
 
-Nous avons traité _(la cybersécurité à travers la cryptographie et le hachage md5)_
+Nous avons traité _la cybersécurité à travers la cryptographie et le hachage md5_
 
 
