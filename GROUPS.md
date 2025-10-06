@@ -42,7 +42,7 @@ Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa main
 Le groupe __**FGT**__ (sous répertoire `FGT`) est composé de :
 
 - IBRAHIM Ibrahim [Ibra](https://codeberg.org/Ibra)
-- CHANDRASSEGARANE Félicien
+- CHANDRASSEGARANE Félicien [FelicienChandrassegarane](https://codeberg.org/FelicienChandrassegarane)
 - MBA EMANE Axel Steeve
 
 Nous avons traité 
