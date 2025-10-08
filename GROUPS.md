@@ -1,18 +1,11 @@
-# Groupes participant au projet
+## Groupe 1
 
-Chaque groupe possède:
+Le groupe _Groupe 1_ (sous-répertoire `groupe1`) est composé de :
 
-- un nom
-- 3 à 4 membres, identifiés par leurs noms, prénoms, et logins sur [Codeberg](https://codeberg.org)
-- un sous-répertoire du projet, avec les fichiers du groupe, et dont le nom est directement dérivé de celui du groupe
 
-Ces éléments pour chaque groupe sont décrits dans une sous-section de ce fichier en suivant le modèle du groupe fictif _Exemple_ ci-dessous.
+- Wissam Boulzazen [wissam_boulzazen](https://codeberg.org/wissam_boulzazen)
+- Baya Berber [Baya-Berber](https://codeberg.org/Baya-Berber)
+- Hamdis Liticia [Liticia](https://codeberg.org/Liticia)
+- Lilia Harrouche [Lilia_harrouche123](https://codeberg.org/Lilia_harrouche123)
 
-## Exemple
-
-Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
-
-- Franck Pommereau [fpom](https://codeberg.org/fpom)
-- Franck Bis [fpombis](https://codeberg.org/fpombis)
-
-Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
+Nous avons traité _(Les dangers du phishing et comment les reconnaître)_
