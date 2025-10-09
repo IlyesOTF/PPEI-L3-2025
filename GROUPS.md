@@ -41,7 +41,6 @@ Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa main
 
 Le groupe _SYN_ (sous répertoire `SYN`) est composé de:
 
-Membres :
 - Samy Bounaga [SamyS](https://codeberg.org/SamyS)
 - Yanis Hadj Cherif [yanis-91](https://codeberg.org/yanis-91)
 - Nidal Fayed [nidal](https://codeberg.org/nidal)
