@@ -36,3 +36,14 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 - Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
 
 Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
+
+## SYN
+
+Le groupe _SYN_ (sous répertoire `SYN`) est composé de:
+
+Membres :
+- Samy Bounaga [SamyS](https://codeberg.org/SamyS)
+- Yanis Hadj Cherif [yanis-91](https://codeberg.org/yanis-91)
+- Nidal Fayed [nidal](https://codeberg.org/nidal)
+
+Nous avons traité _l’événement improbable survenu lors d’un speedrun de Super Mario 64, où un simple bitflip a modifié le comportement du jeu. Nous allons examiner les causes possibles et expliquer comment ce phénomène a pu se produire._
