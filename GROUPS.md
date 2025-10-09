@@ -43,6 +43,6 @@ Le groupe __**FGT**__ (sous répertoire `FGT`) est composé de :
 
 - IBRAHIM Ibrahim [Ibra](https://codeberg.org/Ibra)
 - CHANDRASSEGARANE Félicien [FelicienChandrassegarane](https://codeberg.org/FelicienChandrassegarane)
-- MBA EMANE Axel Steeve
+- MBA EMANE Axel Steeve [axel-steeve](https://codeberg.org/axel-steeve)
 
-Nous avons traité 
+Nous avons traité le sujet des pilotes automatiques.
