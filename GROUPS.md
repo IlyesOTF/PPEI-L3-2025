@@ -36,3 +36,14 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 - Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
 
 Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
+
+## CIA
+
+Le groupe _CIA_
+(sous-répertoire `CIA`)est composé de :
+
+- Hicham Boumzgou [Boumzgou](https://codeberg.org/Boumzgou)
+- Dacine Bouhanik 
+[Dacine](https://codeberg.org/Dacine)
+
+Nous avons traité _le rôle des algorithmes invisibles dans la vie quotidienne,en expliquant comment ils influencent nos décisions sans que nous nous en rendions compte._
