@@ -46,4 +46,4 @@ Le groupe __**FGT**__ (sous répertoire `FGT`) est composé de :
 - MBA EMANE Axel Steeve [axel-steeve](https://codeberg.org/axel-steeve)
 - NGUARA NGOMA Marc [s8_zen](https://codeberg.org/s8_zen)
 
-Nous avons traité le sujet des pilotes automatiques.
+Nous avons traité le sujet des pilotes automatiques des véhicules.
