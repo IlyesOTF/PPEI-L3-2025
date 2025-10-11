@@ -36,3 +36,13 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 - Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
 
 Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
+
+## APEX
+
+Le groupe _APEX_ (sous répertoire `APEX`) est composé de:
+
+- Malek Benghemina [LaLegende](https://codeberg.org/LaLegende)
+- Ilyas Ter [honolulu](https://codeberg.org/honolulu)
+- Ali Ghoul [omrainbow](https://codeberg.org/omrainbow)
+
+Nous avons traité _le phénomène des marées, causé par l'attraction gravitationnelle de la Lune et du Soleil sur la Terre._
