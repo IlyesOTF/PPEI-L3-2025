@@ -22,6 +22,6 @@ le groupe_Cezam _(sous répertoire `Cezam`)est composé de :
 - Adjaz Ryma [ryma](https://codeberg.org/ryma)
 - Belhabib Chaneze [chaneze](https://codeberg.org/chaneze)
 - Ouhocine Fatima [OUHOCINE_Fatima](https://codeberg.org/OUHOCINE_Fatima)
-- Hamdache Nada [NADA](https://codeberg.org/NADA)
+- Hamadache Nada [NADA](https://codeberg.org/NADA)
 
 Nous avons traité _les technologies de communication et d’identification, en présentant leurs principes de fonctionnement et leurs principales applications ._
