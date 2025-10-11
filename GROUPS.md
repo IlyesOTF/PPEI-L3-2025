@@ -16,6 +16,25 @@ Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
 - Franck Bis [fpombis](https://codeberg.org/fpombis)
 
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
+## Yume
+
+Le groupe _Yume_ (sous-répertoire `Yume`) est composé de :
+
+- AZZOUZ Ilhem [azilhem](https://codeberg.org/azilhem)
+- BELKACEMI Cirine [CirineB](https://codeberg.org/cirineB)
+- BOURAKKADI IDRISSI Marwa [MarwaBI](https://codeberg.org/marwaBI)
+
+Nous avons traité _le sujet des rêves pour comprendre comment le cerveau les crée, ce qu'ils révèlent de notre inconscient et pourquoi ils restent encore si mystérieux. C'est un sujet à la frontière entre science, émotions et imagination._
+
+## Meyoma
+
+Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
+
+- Métus Gbogbohoundada [metus_carnel](https://codeberg.org/metus_carnel)
+- Youssef Kassou [youssefkassou](https://codeberg.org/youssefkassou)
+- Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
+
+Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
 
 ## Cezam
 le groupe_Cezam _(sous répertoire `Cezam`)est composé de :
