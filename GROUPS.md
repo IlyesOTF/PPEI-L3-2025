@@ -43,6 +43,5 @@ Le groupe _DevStorm_ (sous répertoire `Devstorm`) est composé de:
 
 - Samir GHELANI [samir_gh](https://codeberg.org/SamirGHELANI)
 - Ania Idjourdikan [aniaidj](https://codeberg.org/aniaidj)
-- Katia YAHMI [katiayhm](https://codeberg.org/katiayhm)
 
 Nous avons traité _l'utilisation de l'IA pour détecter le cancer à partir d'images médicales,En abordant ses avantages, ses limitesEn abordant ses avantages, ses limites et ses enjeux_
