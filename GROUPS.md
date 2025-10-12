@@ -36,3 +36,12 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 - Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
 
 Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
+
+## Le Groupe sur L'IA
+
+Le groupe _Le Groupe sur L'IA_ (sous-répertoire `IA`) est composé de :
+
+- SIVARAJAH Vesagatheepan [Vesa](https://codeberg.org/Vesa)
+- 
+
+Nous avons traité _le sujet sur jusqu'ou peut aller l'ia ?_
