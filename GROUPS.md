@@ -36,3 +36,13 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 - Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
 
 Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
+
+## VaKyArm
+
+Le groupe _VaKyArm_ (sous répertoire `VaKyArm`) est composé de:
+
+- DAUGE Valentin [ValouIka](https://codeberg.org/Valouika)
+- RIGAULT Kylian [DUJ_Crystal](https://codeberg.org/DUJ_Crystal)
+- PLUVINET-VIAENE Armand [ArmPV](https://codeberg.org/ArmPV)
+
+Nous avons traité du langage C: son histoire, ses applications, ses caractéristiques et son avenir potentiel._
