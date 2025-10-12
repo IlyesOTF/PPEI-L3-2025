@@ -42,6 +42,6 @@ Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa main
 Le groupe _Le Groupe sur L'IA_ (sous-répertoire `IA`) est composé de :
 
 - SIVARAJAH Vesagatheepan [Vesa](https://codeberg.org/Vesa)
-- 
+- TRUONG Benoît [akirman](https://codeberg.org/akirman)
 
 Nous avons traité _le sujet sur jusqu'ou peut aller l'ia ?_
