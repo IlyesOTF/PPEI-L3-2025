@@ -36,3 +36,14 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 - Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
 
 Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
+
+## ARVAL
+
+Le groupe _ARVAL_ (sous-répertoire `ARVAL`) est composé de :
+
+- Aicha TAHAR BELLAR [aichaTB](https://codeberg.org/aichaTB)
+- Viswadevi NARAYANA [N_Vivi] (https://codeberg.org/N_Vivi)
+- Roland Ung [Roland_ung](https://codeberg.org/Roland_ung)
+
+Nous avons traité le sujet de **[à définir avec ton groupe]**.
+
