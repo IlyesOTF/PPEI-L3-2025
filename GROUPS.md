@@ -27,6 +27,10 @@ Le groupe _Yume_ (sous-répertoire `Yume`) est composé de :
 
 Nous avons traité _le sujet des rêves pour comprendre comment le cerveau les crée, ce qu'ils révèlent de notre inconscient et pourquoi ils restent encore si mystérieux. C'est un sujet à la frontière entre science, émotions et imagination._
 
+
+
+
+
 ## Meyoma
 
 Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
@@ -36,3 +40,17 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 - Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
 
 Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
+
+
+
+## Kira
+
+Le groupe _Kira_ (sous-répertoire `Kira`) est composé de :
+
+- MESROUA Zina [zina_04](https://codeberg.org/zina_04)
+- AIT MEZIANE Amina [minasan22](https://codeberg.org/minasan22)
+- OUAZIB Lamia [Lamia](https://codeberg.org/Lamia)
+- HADDOUCHE Melissa Ferroudja [MellyMelly](https://codeberg.org/MellyMelly)
+- BENKHIDER Dina [BENKHIDER-Dina](https://codeberg.org/BENKHIDER-Dina)
+
+Nous avons traité le sujet du Dark Web pour comprendre son origine, son fonctionnement général et ses enjeux, entre sécurité, société et mystère.
