@@ -81,3 +81,14 @@ Le groupe _MKM_ (sous répertoire `MKM`) est composé de :
 - Margo Delente [Margo](https://codeberg.org/Margo)
 
 Nous avons traité _Les nouvelles technologies dans l'esport_
+
+## FGT
+
+Le groupe \***\*FGT\*\*** (sous répertoire `FGT`) est composé de :
+
+- IBRAHIM Ibrahim [Ibra](https://codeberg.org/Ibra)
+- CHANDRASSEGARANE Félicien [FelicienChandrassegarane](https://codeberg.org/FelicienChandrassegarane)
+- MBA EMANE Axel Steeve [axel-steeve](https://codeberg.org/axel-steeve)
+- NGUARA NGOMA Marc [s8_zen](https://codeberg.org/s8_zen)
+
+Nous avons traité le sujet des pilotes automatiques des véhicules.
