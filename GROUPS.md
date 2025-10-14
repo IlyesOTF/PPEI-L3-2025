@@ -92,3 +92,13 @@ Le groupe \***\*FGT\*\*** (sous répertoire `FGT`) est composé de :
 - NGUARA NGOMA Marc [s8_zen](https://codeberg.org/s8_zen)
 
 Nous avons traité le sujet des pilotes automatiques des véhicules.
+
+## CIA
+
+Le groupe _CIA_
+(sous-répertoire `CIA`)est composé de :
+
+- Hicham Boumzgou [Boumzgou](https://codeberg.org/Boumzgou)
+- Dacine Bouhanik [Dacine](https://codeberg.org/Dacine)
+
+Nous avons traité _le rôle des algorithmes invisibles dans la vie quotidienne,en expliquant comment ils influencent nos décisions sans que nous nous en rendions compte._
