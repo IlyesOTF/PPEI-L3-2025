@@ -16,7 +16,6 @@ Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
 - Franck Bis [fpombis](https://codeberg.org/fpombis)
 
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
-<<<<<<< HEAD
 
 ## Astra
 
@@ -40,7 +39,7 @@ Le groupe _Yume_ (sous-répertoire `Yume`) est composé de :
 
 Nous avons traité _le sujet des rêves pour comprendre comment le cerveau les crée, ce qu'ils révèlent de notre inconscient et pourquoi ils restent encore si mystérieux. C'est un sujet à la frontière entre science, émotions et imagination._
 
-## Meyoma
+## MeyomaLabs
 
 Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 
@@ -49,8 +48,6 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 - Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
 
 Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
-<<<<<<< HEAD
-<<<<<<< HEAD
 
 ## Groupe A
 
