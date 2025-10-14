@@ -131,4 +131,13 @@ Le groupe _VaKyArm_ (sous répertoire `VaKyArm`) est composé de:
 - RIGAULT Kylian [DUJ_Crystal](https://codeberg.org/DUJ_Crystal)
 - PLUVINET-VIAENE Armand [ArmPV](https://codeberg.org/ArmPV)
 
-Nous avons traité du langage C: son histoire, ses applications, ses caractéristiques et son avenir potentiel.\_
+Nous avons traité du langage C: son histoire, ses applications, ses caractéristiques et son avenir potentiel.
+
+## Le Groupe sur L'IA
+
+Le groupe _Le Groupe sur L'IA_ (sous-répertoire `IA`) est composé de :
+
+- SIVARAJAH Vesagatheepan [Vesa](https://codeberg.org/Vesa)
+- TRUONG Benoît [akirman](https://codeberg.org/akirman)
+
+Nous avons traité _le sujet sur jusqu'ou peut aller l'ia ?_
