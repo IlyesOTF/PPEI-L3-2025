@@ -16,6 +16,7 @@ Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
 - Franck Bis [fpombis](https://codeberg.org/fpombis)
 
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
+<<<<<<< HEAD
 
 ## Astra
 
@@ -49,3 +50,14 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 
 Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
 
+## Groupe A
+
+Le groupe _A_ (sous-répertoire `A`) est composé de :
+
+- Nuno Goncalves [meetsu](https://codeberg.org/meetsu)
+- Thomas Clement-Manent [Alpaca_exe](https://codeberg.org/Alpaca_exe)
+- Quentin Nguyen [mejumine](https://codeberg.org/mejumine)
+- Salim Madani [salimdn](https://codeberg.org/salimdn)
+- Jeff Bernabeo [jeff91000](https://codeberg.org/jeff91000)
+
+Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
