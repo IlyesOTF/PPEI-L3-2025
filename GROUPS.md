@@ -49,6 +49,7 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 - Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
 
 Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
+<<<<<<< HEAD
 
 ## Groupe A
 
@@ -61,3 +62,14 @@ Le groupe _A_ (sous-répertoire `A`) est composé de :
 - Jeff Bernabeo [jeff91000](https://codeberg.org/jeff91000)
 
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
+
+## MCZ
+
+Le groupe MCZ (sous répertoire `MCZ`) est composé de:
+
+- ZOUHIR Zakarya [zakou77](https://codeberg.org/zakou77)
+- MOHAMED Chanfi [Chanfi](https://codeberg.org/Chanfi)
+- CHAABANE Mohamed-Mazen [MohMazen](https://codeberg.org/MohMazen)
+- El Harrak Ahmed [AhmedEh](https://codeberg.org/AhmedEh)
+
+Nous avons traité _Comment les réseaux sociaux stimulent et maintiennent notre attention. Analyse d’un algorithme de recommandations._
