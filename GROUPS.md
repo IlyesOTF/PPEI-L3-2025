@@ -18,7 +18,7 @@ Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
 
 ## Cezam
-le groupe_Cezam _(sous répertoire `Cezam`)est composé de :
+le groupe_Cezam_(sous répertoire `Cezam`)est composé de :
 - Adjaz Ryma [ryma](https://codeberg.org/ryma)
 - Belhabib Chaneze [chaneze](https://codeberg.org/chaneze)
 - Ouhocine Fatima [OUHOCINE_Fatima](https://codeberg.org/OUHOCINE_Fatima)
