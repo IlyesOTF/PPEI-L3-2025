@@ -44,6 +44,8 @@ Le groupe _ARVAL_ (sous-répertoire `ARVAL`) est composé de :
 - Aicha TAHAR BELLAR [aichaTB](https://codeberg.org/aichaTB)
 - Viswadevi NARAYANA [N_Vivi] (https://codeberg.org/N_Vivi)
 - Roland Ung [Roland_ung](https://codeberg.org/Roland_ung)
+- Lina El Hathout [ELHathoutLina](https://codeberg.org/ELHathoutLina)
+- Alicia Mestour [Alicia_Mstr] (https://codeberg.org/Alicia_Mstr)
 
-Nous avons traité le sujet de **[à définir avec ton groupe]**.
+Nous avons traité le sujet des Dangers de l'IA générative: la désinformation, les biais et la perte de créativité humaine.
 
