@@ -141,3 +141,15 @@ Le groupe _Le Groupe sur L'IA_ (sous-répertoire `IA`) est composé de :
 - TRUONG Benoît [akirman](https://codeberg.org/akirman)
 
 Nous avons traité _le sujet sur jusqu'ou peut aller l'ia ?_
+
+## Kira
+
+Le groupe _Kira_ (sous-répertoire `Kira`) est composé de :
+
+- MESROUA Zina [zina_04](https://codeberg.org/zina_04)
+- AIT MEZIANE Amina [minasan22](https://codeberg.org/minasan22)
+- OUAZIB Lamia [Lamia](https://codeberg.org/Lamia)
+- HADDOUCHE Melissa Ferroudja [MellyMelly](https://codeberg.org/MellyMelly)
+- BENKHIDER Dina [BENKHIDER-Dina](https://codeberg.org/BENKHIDER-Dina)
+
+Nous avons traité le sujet du Dark Web pour comprendre son origine, son fonctionnement général et ses enjeux, entre sécurité, société et mystère.
