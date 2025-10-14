@@ -17,6 +17,18 @@ Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
 
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
 
+## Astra
+
+Le groupe _Astra_ (sous-répertoire `Astra`) est composé de :
+
+- Oumou Bailo Barry [Oumou_Barry](https://codeberg.org/Oumou_Barry)
+- Abdoulaye Sow [abdoul](https://codeberg.org/abdoul)
+- Raissa Mohamed Fazul [Raissa](https://codeberg.org/Raissa)
+- Moufid Adissa [moufid](https://codeberg.org/moufid)
+- Ahmed Delhoum [delhoum](https://codeberg.org/delhoum)
+
+Nous avons traité _L'Intelligence artificielle : usages actuels et perspectives futures_
+
 ## Yume
 
 Le groupe _Yume_ (sous-répertoire `Yume`) est composé de :
@@ -36,3 +48,4 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 - Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
 
 Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
+
