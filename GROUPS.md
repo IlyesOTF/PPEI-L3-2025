@@ -122,3 +122,13 @@ Le groupe _APEX_ (sous répertoire `APEX`) est composé de:
 - Ali Ghoul [omrainbow](https://codeberg.org/omrainbow)
 
 Nous avons traité _le phénomène des marées, causé par l'attraction gravitationnelle de la Lune et du Soleil sur la Terre._
+
+## VaKyArm
+
+Le groupe _VaKyArm_ (sous répertoire `VaKyArm`) est composé de:
+
+- DAUGE Valentin [ValouIka](https://codeberg.org/Valouika)
+- RIGAULT Kylian [DUJ_Crystal](https://codeberg.org/DUJ_Crystal)
+- PLUVINET-VIAENE Armand [ArmPV](https://codeberg.org/ArmPV)
+
+Nous avons traité du langage C: son histoire, ses applications, ses caractéristiques et son avenir potentiel.\_
