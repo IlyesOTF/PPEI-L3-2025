@@ -102,3 +102,13 @@ Le groupe _CIA_
 - Dacine Bouhanik [Dacine](https://codeberg.org/Dacine)
 
 Nous avons traité _le rôle des algorithmes invisibles dans la vie quotidienne,en expliquant comment ils influencent nos décisions sans que nous nous en rendions compte._
+
+## SYN
+
+Le groupe _SYN_ (sous répertoire `SYN`) est composé de:
+
+- Samy Bounaga [SamyS](https://codeberg.org/SamyS)
+- Yanis Hadj Cherif [yanis-91](https://codeberg.org/yanis-91)
+- Nidal Fayed [nidal](https://codeberg.org/nidal)
+
+Nous avons traité _l’événement improbable survenu lors d’un speedrun de Super Mario 64, où un simple bitflip a modifié le comportement du jeu. Nous allons examiner les causes possibles et expliquer comment ce phénomène a pu se produire._
