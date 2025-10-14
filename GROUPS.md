@@ -112,3 +112,13 @@ Le groupe _SYN_ (sous répertoire `SYN`) est composé de:
 - Nidal Fayed [nidal](https://codeberg.org/nidal)
 
 Nous avons traité _l’événement improbable survenu lors d’un speedrun de Super Mario 64, où un simple bitflip a modifié le comportement du jeu. Nous allons examiner les causes possibles et expliquer comment ce phénomène a pu se produire._
+
+## APEX
+
+Le groupe _APEX_ (sous répertoire `APEX`) est composé de:
+
+- Malek Benghemina [LaLegende](https://codeberg.org/LaLegende)
+- Ilyas Ter [honolulu](https://codeberg.org/honolulu)
+- Ali Ghoul [omrainbow](https://codeberg.org/omrainbow)
+
+Nous avons traité _le phénomène des marées, causé par l'attraction gravitationnelle de la Lune et du Soleil sur la Terre._
