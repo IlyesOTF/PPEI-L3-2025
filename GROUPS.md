@@ -22,8 +22,11 @@ Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée
 Le groupe _dernieresNouvelles_ (sous répertoire `dernieresNouvelles`) est composé de:
 
 IKHLEF CELINA [CelinaIkhlef](https://codeberg.org/CelinaIkhlef)
+
 DJELLAB HAMOU [Hamou](https://codeberg.org/Hamou)
+
 GALOU MOHAND LARBI [mohandgalou06](https://codeberg.org/mohandgalou06)
+
 NAIT KACI ANIS [naitkaci_anis](https://codeberg.org/naitkaci_anis)
 
 
