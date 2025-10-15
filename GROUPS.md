@@ -84,7 +84,7 @@ Nous avons traité _Les nouvelles technologies dans l'esport_
 
 ## FGT
 
-Le groupe \***\*FGT\*\*** (sous répertoire `FGT`) est composé de :
+Le groupe _FGT_ (sous répertoire `FGT`) est composé de :
 
 - IBRAHIM Ibrahim [Ibra](https://codeberg.org/Ibra)
 - CHANDRASSEGARANE Félicien [FelicienChandrassegarane](https://codeberg.org/FelicienChandrassegarane)
@@ -153,3 +153,24 @@ Le groupe _Kira_ (sous-répertoire `Kira`) est composé de :
 - BENKHIDER Dina [BENKHIDER-Dina](https://codeberg.org/BENKHIDER-Dina)
 
 Nous avons traité le sujet du Dark Web pour comprendre son origine, son fonctionnement général et ses enjeux, entre sécurité, société et mystère.
+
+## Meyoma
+
+Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
+
+- Métus Gbogbohoundada [metus_carnel](https://codeberg.org/metus_carnel)
+- Youssef Kassou [youssefkassou](https://codeberg.org/youssefkassou)
+- Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
+
+Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
+
+## Cezam
+
+le groupe _Cezam_ (sous répertoire `Cezam`) est composé de :
+
+- Adjaz Ryma [ryma](https://codeberg.org/ryma)
+- Belhabib Chaneze [chaneze](https://codeberg.org/chaneze)
+- Ouhocine Fatima [OUHOCINE_Fatima](https://codeberg.org/OUHOCINE_Fatima)
+- Hamadache Nada [NADA](https://codeberg.org/NADA)
+
+Nous avons traité _les technologies de communication et d’identification, en présentant leurs principes de fonctionnement et leurs principales applications ._
