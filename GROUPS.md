@@ -17,6 +17,18 @@ Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
 
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
 
+## Astra
+
+Le groupe _Astra_ (sous-répertoire `Astra`) est composé de :
+
+- Oumou Bailo Barry [Oumou_Barry](https://codeberg.org/Oumou_Barry)
+- Abdoulaye Sow [abdoul](https://codeberg.org/abdoul)
+- Raissa Mohamed Fazul [Raissa](https://codeberg.org/Raissa)
+- Moufid Adissa [moufid](https://codeberg.org/moufid)
+- Ahmed Delhoum [delhoum](https://codeberg.org/delhoum)
+
+Nous avons traité _L'Intelligence artificielle : usages actuels et perspectives futures_
+
 ## Yume
 
 Le groupe _Yume_ (sous-répertoire `Yume`) est composé de :
@@ -26,6 +38,121 @@ Le groupe _Yume_ (sous-répertoire `Yume`) est composé de :
 - BOURAKKADI IDRISSI Marwa [MarwaBI](https://codeberg.org/marwaBI)
 
 Nous avons traité _le sujet des rêves pour comprendre comment le cerveau les crée, ce qu'ils révèlent de notre inconscient et pourquoi ils restent encore si mystérieux. C'est un sujet à la frontière entre science, émotions et imagination._
+
+## MeyomaLabs
+
+Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
+
+- Métus Gbogbohoundada [metus_carnel](https://codeberg.org/metus_carnel)
+- Youssef Kassou [youssefkassou](https://codeberg.org/youssefkassou)
+- Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
+
+Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
+
+## Groupe A
+
+Le groupe _A_ (sous-répertoire `A`) est composé de :
+
+- Nuno Goncalves [meetsu](https://codeberg.org/meetsu)
+- Thomas Clement-Manent [Alpaca_exe](https://codeberg.org/Alpaca_exe)
+- Quentin Nguyen [mejumine](https://codeberg.org/mejumine)
+- Salim Madani [salimdn](https://codeberg.org/salimdn)
+- Jeff Bernabeo [jeff91000](https://codeberg.org/jeff91000)
+
+Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
+
+## MCZ
+
+Le groupe MCZ (sous répertoire `MCZ`) est composé de:
+
+- ZOUHIR Zakarya [zakou77](https://codeberg.org/zakou77)
+- MOHAMED Chanfi [Chanfi](https://codeberg.org/Chanfi)
+- CHAABANE Mohamed-Mazen [MohMazen](https://codeberg.org/MohMazen)
+- El Harrak Ahmed [AhmedEh](https://codeberg.org/AhmedEh)
+
+Nous avons traité _Comment les réseaux sociaux stimulent et maintiennent notre attention. Analyse d’un algorithme de recommandations._
+
+## MKM
+
+Le groupe _MKM_ (sous répertoire `MKM`) est composé de :
+
+- Mathis Regis [Mathis_regis](https://codeberg.org/Mathis_regis)
+- Khadija Lamourou [KhadijaLamourou](https://codeberg.org/KhadijaLamourou)
+- Margo Delente [Margo](https://codeberg.org/Margo)
+
+Nous avons traité _Les nouvelles technologies dans l'esport_
+
+## FGT
+
+Le groupe _FGT_ (sous répertoire `FGT`) est composé de :
+
+- IBRAHIM Ibrahim [Ibra](https://codeberg.org/Ibra)
+- CHANDRASSEGARANE Félicien [FelicienChandrassegarane](https://codeberg.org/FelicienChandrassegarane)
+- MBA EMANE Axel Steeve [axel-steeve](https://codeberg.org/axel-steeve)
+- NGUARA NGOMA Marc [s8_zen](https://codeberg.org/s8_zen)
+
+Nous avons traité le sujet des pilotes automatiques des véhicules.
+
+## CIA
+
+Le groupe _CIA_
+(sous-répertoire `CIA`)est composé de :
+
+- Hicham Boumzgou [Boumzgou](https://codeberg.org/Boumzgou)
+- Dacine Bouhanik [Dacine](https://codeberg.org/Dacine)
+
+Nous avons traité _le rôle des algorithmes invisibles dans la vie quotidienne,en expliquant comment ils influencent nos décisions sans que nous nous en rendions compte._
+
+## SYN
+
+Le groupe _SYN_ (sous répertoire `SYN`) est composé de:
+
+- Samy Bounaga [SamyS](https://codeberg.org/SamyS)
+- Yanis Hadj Cherif [yanis-91](https://codeberg.org/yanis-91)
+- Nidal Fayed [nidal](https://codeberg.org/nidal)
+
+Nous avons traité _l’événement improbable survenu lors d’un speedrun de Super Mario 64, où un simple bitflip a modifié le comportement du jeu. Nous allons examiner les causes possibles et expliquer comment ce phénomène a pu se produire._
+
+## APEX
+
+Le groupe _APEX_ (sous répertoire `APEX`) est composé de:
+
+- Malek Benghemina [LaLegende](https://codeberg.org/LaLegende)
+- Ilyas Ter [honolulu](https://codeberg.org/honolulu)
+- Ali Ghoul [omrainbow](https://codeberg.org/omrainbow)
+
+Nous avons traité _le phénomène des marées, causé par l'attraction gravitationnelle de la Lune et du Soleil sur la Terre._
+
+## VaKyArm
+
+Le groupe _VaKyArm_ (sous répertoire `VaKyArm`) est composé de:
+
+- DAUGE Valentin [ValouIka](https://codeberg.org/Valouika)
+- RIGAULT Kylian [DUJ_Crystal](https://codeberg.org/DUJ_Crystal)
+- PLUVINET-VIAENE Armand [ArmPV](https://codeberg.org/ArmPV)
+
+Nous avons traité du langage C: son histoire, ses applications, ses caractéristiques et son avenir potentiel.
+
+## Le Groupe sur L'IA
+
+Le groupe _Le Groupe sur L'IA_ (sous-répertoire `IA`) est composé de :
+
+- SIVARAJAH Vesagatheepan [Vesa](https://codeberg.org/Vesa)
+- TRUONG Benoît [akirman](https://codeberg.org/akirman)
+
+Nous avons traité _le sujet sur jusqu'ou peut aller l'ia ?_
+
+## Kira
+
+Le groupe _Kira_ (sous-répertoire `Kira`) est composé de :
+
+- MESROUA Zina [zina_04](https://codeberg.org/zina_04)
+- AIT MEZIANE Amina [minasan22](https://codeberg.org/minasan22)
+- OUAZIB Lamia [Lamia](https://codeberg.org/Lamia)
+- HADDOUCHE Melissa Ferroudja [MellyMelly](https://codeberg.org/MellyMelly)
+- BENKHIDER Dina [BENKHIDER-Dina](https://codeberg.org/BENKHIDER-Dina)
+
+Nous avons traité le sujet du Dark Web pour comprendre son origine, son fonctionnement général et ses enjeux, entre sécurité, société et mystère.
 
 ## Meyoma
 
@@ -47,3 +174,27 @@ Le groupe _DevStorm_ (sous répertoire `Devstorm`) est composé de:
 - Melissa FAREZ [melissafrz](https://codeberg.org/MelissaFAREZ)
 
 Nous avons traité _l'utilisation de l'IA pour détecter le cancer à partir d'images médicales, en abordant ses avantages, ses limites et ses enjeux_
+
+## Cezam
+
+le groupe _Cezam_ (sous répertoire `Cezam`) est composé de :
+
+- Adjaz Ryma [ryma](https://codeberg.org/ryma)
+- Belhabib Chaneze [chaneze](https://codeberg.org/chaneze)
+- Ouhocine Fatima [OUHOCINE_Fatima](https://codeberg.org/OUHOCINE_Fatima)
+- Hamadache Nada [NADA](https://codeberg.org/NADA)
+
+Nous avons traité _les technologies de communication et d’identification, en présentant leurs principes de fonctionnement et leurs principales applications ._
+
+## ARVAL
+
+Le groupe _ARVAL_ (sous-répertoire `ARVAL`) est composé de :
+
+- Aicha TAHAR BELLAR [aichaTB](https://codeberg.org/aichaTB)
+- Viswadevi NARAYANA [N_Vivi](https://codeberg.org/N_Vivi)
+- Roland Ung [Roland_ung](https://codeberg.org/Roland_ung)
+- Lina El Hathout [ELHathoutLina](https://codeberg.org/ELHathoutLina)
+- Alicia Mestour [Alicia_Mstr](https://codeberg.org/Alicia_Mstr)
+
+Nous avons traité le sujet des Dangers de l'IA générative: la désinformation, les biais et la perte de créativité humaine.
+>>>>>>> upstream/main
