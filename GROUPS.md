@@ -217,3 +217,14 @@ le groupe _AllezLOM_ (sous répertoire `AllezLOM`) est composé de :
 - Emma Lecloirec [emmalclrc](https://codeberg.org/emmalclrc)
 
 Nous avons traité _la cybersécurité à travers la cryptographie et le hachage md5_
+
+## Groupe StackUnderflow
+Le groupe _StackUnderflow_ (sous-répertoire StackUnderflow) est composé de :
+
+- Rayane Aitbraham [rayanecode](https://codeberg.org/rayanecode)
+- Salah Benrabah   []()
+- Meziane Nouali   []()  
+- Lina Ouallam     []()
+- Karine Sena      []()
+
+_Nous avons traité la technologie Blockchain, un système décentralisé permettant d’échanger et de stocker des données de manière sécurisée et transparente_
