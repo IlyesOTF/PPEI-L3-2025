@@ -224,7 +224,7 @@ Le groupe _StackUnderflow_ (sous-répertoire StackUnderflow) est composé de :
 - Rayane Aitbraham [rayanecode](https://codeberg.org/rayanecode)
 - Salah Benrabah   []()
 - Meziane Nouali   []()  
-- Lina Ouallam     []()
+- Lina Ouallam     [ouallamLina](https://codeberg.org/ouallamLina)
 - Karine Sena      []()
 
 _Nous avons traité la technologie Blockchain, un système décentralisé permettant d’échanger et de stocker des données de manière sécurisée et transparente_
