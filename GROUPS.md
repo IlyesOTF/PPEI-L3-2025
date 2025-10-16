@@ -223,7 +223,7 @@ Le groupe _StackUnderflow_ (sous-répertoire StackUnderflow) est composé de :
 
 - Rayane Aitbraham [rayanecode](https://codeberg.org/rayanecode)
 - Salah Benrabah   [salah06](https://codeberg.org/salah06)
-- Meziane Nouali   []()  
+- Meziane Nouali   [MEZIANE](https://codeberg.org/MEZIANE)  
 - Lina Ouallam     [ouallamLina](https://codeberg.org/ouallamLina)
 - Karine Sena      []()
 
