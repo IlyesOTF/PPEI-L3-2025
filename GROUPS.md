@@ -197,3 +197,12 @@ Le groupe _Groupe44_ (sous-répertoire `Groupe44`) est composé de :
 - Chaouki kessouri [ckesso](https://codeberg.org/chaoukiksr)
 
 Nous avons traité le protocole WPA (Wi-Fi Protected Access) : son fonctionnement, ses principales vulnérabilités et attaques connues, ainsi que les différentes variantes de WPA (WPA, WPA2, WPA3) utilisées aujourd'hui pour assurer la sécurité des réseaux sans fil
+
+## AllezLOM
+
+le groupe _AllezLOM_ (sous répertoire `AllezLOM`) est composé de :
+
+- Sarrah Osmani [sarrah](https://codeberg.org/sarrah)
+- Emma Lecloirec [emmalclrc](https://codeberg.org/emmalclrc)
+
+Nous avons traité _la cybersécurité à travers la cryptographie et le hachage md5_
