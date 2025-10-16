@@ -222,7 +222,7 @@ Nous avons traité _la cybersécurité à travers la cryptographie et le hachage
 Le groupe _StackUnderflow_ (sous-répertoire StackUnderflow) est composé de :
 
 - Rayane Aitbraham [rayanecode](https://codeberg.org/rayanecode)
-- Salah Benrabah   []()
+- Salah Benrabah   [salah06](https://codeberg.org/salah06)
 - Meziane Nouali   []()  
 - Lina Ouallam     [ouallamLina](https://codeberg.org/ouallamLina)
 - Karine Sena      []()
