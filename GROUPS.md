@@ -45,4 +45,5 @@ Le groupe _DevStorm_ (sous répertoire `Devstorm`) est composé de:
 - Ania Idjourdikan [aniaidj](https://codeberg.org/aniaidj)
 - Katia YAHMI [katiayhm](https://codeberg.org/katiayhm)
 - Melissa FAREZ [melissafrz](https://codeberg.org/MelissaFAREZ)
+
 Nous avons traité _l'utilisation de l'IA pour détecter le cancer à partir d'images médicales, en abordant ses avantages, ses limites et ses enjeux_
