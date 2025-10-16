@@ -164,6 +164,17 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 
 Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
 
+## DevStorm
+
+Le groupe _DevStorm_ (sous répertoire `Devstorm`) est composé de:
+
+- Samir GHELANI [samir_gh](https://codeberg.org/SamirGHELANI)
+- Ania Idjourdikan [aniaidj](https://codeberg.org/aniaidj)
+- Katia YAHMI [katiayhm](https://codeberg.org/katiayhm)
+- Melissa FAREZ [melissafrz](https://codeberg.org/MelissaFAREZ)
+
+Nous avons traité _l'utilisation de l'IA pour détecter le cancer à partir d'images médicales, en abordant ses avantages, ses limites et ses enjeux_
+
 ## Cezam
 
 le groupe _Cezam_ (sous répertoire `Cezam`) est composé de :
