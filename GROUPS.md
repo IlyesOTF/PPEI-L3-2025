@@ -197,4 +197,4 @@ Le groupe _ARVAL_ (sous-répertoire `ARVAL`) est composé de :
 - Alicia Mestour [Alicia_Mstr](https://codeberg.org/Alicia_Mstr)
 
 Nous avons traité le sujet des Dangers de l'IA générative: la désinformation, les biais et la perte de créativité humaine.
->>>>>>> upstream/main
+
