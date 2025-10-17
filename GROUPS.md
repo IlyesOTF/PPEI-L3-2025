@@ -228,3 +228,26 @@ Le groupe _Poltergeist_ (sous répertoire `Poltergeist`) est composé de :
 - Yassine Bakadir [yassbaka](https://codeberg.org/yassbaka)
 
 Nous avons traité _L'envers des jeux vidéos multijoueurs en ligne : ce qui se passe derrière nos parties en temps réel._
+
+## Obsidian
+
+le groupe _Obsidian_ (sous répertoire `Obsidian`) est composé de :
+
+- Mounir Messadi [72Mounir](https://codeberg.org/72Mounir)
+- Salah Idir [salahidir](https://codeberg.org/salahidir)
+- Foudil Hocini [foudil0](https://codeberg.org/foudil0)
+
+Nous avons traité le thème de l’Infrastructure as Code (IaC), une méthode qui permet d’automatiser et de gérer l’infrastructure informatique via des fichiers de configuration.
+
+## Groupe StackUnderflow
+
+Le groupe _StackUnderflow_ (sous-répertoire StackUnderflow) est composé de :
+
+- Rayane Aitbraham [rayanecode](https://codeberg.org/rayanecode)
+- Salah Benrabah [salah06](https://codeberg.org/salah06)
+- Meziane Nouali [MEZIANE](https://codeberg.org/MEZIANE)
+- Lina Ouallam [ouallamLina](https://codeberg.org/ouallamLina)
+- Karine Sena [karineeeeee0](https://codeberg.org/karineeeeee0)
+
+Nous avons traité la _technologie Blockchain, un système décentralisé permettant d’échanger et de stocker des données de manière sécurisée et transparente_
+>>>>>>> upstream/main
