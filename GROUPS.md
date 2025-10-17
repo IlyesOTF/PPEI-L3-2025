@@ -17,7 +17,7 @@ Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
 
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
 
-## Exemple
+## EKIP
 
 Le groupe _EKIP_ (sous-répertoire `EKIP`) est composé de :
 
