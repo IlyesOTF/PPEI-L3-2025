@@ -17,6 +17,16 @@ Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
 
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
 
+## Exemple
+
+Le groupe _EKIP_ (sous-répertoire `EKIP`) est composé de :
+
+- Ilyes Ayad [ilyesotf](https://codeberg.org/ilyesotf)
+- Edris Youssef [EdrisYoussef](https://codeberg.org/EdrisYoussef)
+- Julien Gomez [JulienG](https://codeberg.org/JulienG)
+
+Nous avons traité _(Les systèmes de stockage du futur basées sur l'ADN humain)_
+
 ## Astra
 
 Le groupe _Astra_ (sous-répertoire `Astra`) est composé de :
