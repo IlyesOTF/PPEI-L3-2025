@@ -217,3 +217,13 @@ le groupe _AllezLOM_ (sous répertoire `AllezLOM`) est composé de :
 - Emma Lecloirec [emmalclrc](https://codeberg.org/emmalclrc)
 
 Nous avons traité _la cybersécurité à travers la cryptographie et le hachage md5_
+
+## Obsidian
+
+le groupe _Obsidian_ (sous répertoire `Obsidian`) est composé de :
+
+- Mounir Messadi [72Mounir](https://codeberg.org/72Mounir)
+- Salah Idir [salahidir](https://codeberg.org/salahidir)
+- Foudil Hocini [foudil0](https://codeberg.org/foudil0)
+
+Nous avons traité le thème de l’Infrastructure as Code (IaC), une méthode qui permet d’automatiser et de gérer l’infrastructure informatique via des fichiers de configuration.
