@@ -249,4 +249,4 @@ Le groupe _StackUnderflow_ (sous-répertoire StackUnderflow) est composé de :
 - Lina Ouallam [ouallamLina](https://codeberg.org/ouallamLina)
 - Karine Sena [karineeeeee0](https://codeberg.org/karineeeeee0)
 
-Nous avons traité la _technologie Blockchain, un système décentralisé permettant d’échanger et de stocker des données de manière sécurisée et transpare
+Nous avons traité la _technologie Blockchain, un système décentralisé permettant d’échanger et de stocker des données de manière sécurisée et transparente_
