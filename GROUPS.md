@@ -225,6 +225,6 @@ Le groupe _StackUnderflow_ (sous-répertoire StackUnderflow) est composé de :
 - Salah Benrabah   [salah06](https://codeberg.org/salah06)
 - Meziane Nouali   [MEZIANE](https://codeberg.org/MEZIANE)  
 - Lina Ouallam     [ouallamLina](https://codeberg.org/ouallamLina)
-- Karine Sena      []()
+- Karine Sena      [karineeeeee0](https://codeberg.org/karineeeeee0)
 
 _Nous avons traité la technologie Blockchain, un système décentralisé permettant d’échanger et de stocker des données de manière sécurisée et transparente_
