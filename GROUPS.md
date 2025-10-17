@@ -261,6 +261,7 @@ Le groupe _dernieresNouvelles_ (sous répertoire `dernieresNouvelles`) est compo
 - NAIT KACI ANIS [naitkaci_anis](https://codeberg.org/naitkaci_anis)
 
 Nous avons traité _l’évolution de l’informatique en 2025, en mettant l’accent sur l’intelligence artificielle et la cybersécurité, deux domaines en pleine évolution._
+<<<<<<< HEAD
 
 ## Vigilance
 Le groupe _Vigilance_ (sous-répertoire `vigilance`) est composé de :
@@ -272,3 +273,5 @@ Le groupe _Vigilance_ (sous-répertoire `vigilance`) est composé de :
 
 Nous avons traité _(Les dangers du phishing et comment les reconnaître)_
 
+=======
+>>>>>>> upstream/main
