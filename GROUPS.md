@@ -17,19 +17,16 @@ Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
 
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
 
-# dernieresNouvelles
+## dernieresNouvelles
 
-Le groupe _dernieresNouvelles_ (sous répertoire `dernieresNouvelles`) est composé de:
+Le groupe _dernieresNouvelles_ (sous répertoire `dernieresNouvelles`) est composé de :
 
-IKHLEF CELINA [CelinaIkhlef](https://codeberg.org/CelinaIkhlef)
-
-DJELLAB HAMOU [Hamou](https://codeberg.org/Hamou)
-
-GALOU MOHAND LARBI [mohandgalou06](https://codeberg.org/mohandgalou06)
-
-NAIT KACI ANIS [naitkaci_anis](https://codeberg.org/naitkaci_anis)
+- IKHLEF CELINA [CelinaIkhlef](https://codeberg.org/CelinaIkhlef)
+- DJELLAB HAMOU [Hamou](https://codeberg.org/Hamou)
+- GALOU MOHAND LARBI [mohandgalou06](https://codeberg.org/mohandgalou06)
+- NAIT KACI ANIS [naitkaci_anis](https://codeberg.org/naitkaci_anis)
 
 
-Nous avons traité _ l’évolution de l’informatique en 2025, en mettant l’accent sur l’intelligence artificielle et la cybersécurité, deux domaines en pleine évolution._
+Nous avons traité _l’évolution de l’informatique en 2025, en mettant l’accent sur l’intelligence artificielle et la cybersécurité, deux domaines en pleine évolution._
 
 
