@@ -218,6 +218,17 @@ le groupe _AllezLOM_ (sous répertoire `AllezLOM`) est composé de :
 
 Nous avons traité _la cybersécurité à travers la cryptographie et le hachage md5_
 
+## Poltergeist
+
+Le groupe _Poltergeist_ (sous répertoire `Poltergeist`) est composé de :
+
+- Riwan Laghsal [riwanlagh](https://codeberg.org/riwanlagh)
+- Yacine Ouilledirne [yacOu](https://codeberg.org/yacOu)
+- Ilyes Mehnana [ilyesmeh](https://codeberg.org/ilyesmeh)
+- Yassine Bakadir [yassbaka](https://codeberg.org/yassbaka)
+
+Nous avons traité _L'envers des jeux vidéos multijoueurs en ligne : ce qui se passe derrière nos parties en temps réel._
+
 ## Obsidian
 
 le groupe _Obsidian_ (sous répertoire `Obsidian`) est composé de :
