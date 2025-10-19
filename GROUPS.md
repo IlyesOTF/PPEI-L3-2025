@@ -270,4 +270,4 @@ Le groupe _Automatech_ (sous-répertoire `Automatech`) est composé de :
 - Juba Halzoun [juba_halzoun](https://codeberg.org/juba_halzoun)
 - Jeannot Rakotobe [J-Rakotob](https://codeberg.org/J-Rakotob)
 
-Nous avons traité_le thème de l’automatisation dans les entreprises modernes, qui montre comment les technologies facilitent le travail et améliorent la productivité._ 
+Nous avons traité _le thème de l’automatisation dans les entreprises modernes, qui montre comment les technologies facilitent le travail et améliorent la productivité._ 
