@@ -271,3 +271,32 @@ Le groupe _dernieresNouvelles_ (sous répertoire `dernieresNouvelles`) est compo
 - NAIT KACI ANIS [naitkaci_anis](https://codeberg.org/naitkaci_anis)
 
 Nous avons traité _l’évolution de l’informatique en 2025, en mettant l’accent sur l’intelligence artificielle et la cybersécurité, deux domaines en pleine évolution._
+
+## Automatech
+
+Le groupe _Automatech_ (sous-répertoire `Automatech`) est composé de :
+
+- Zineddine Mezeghrane [zineddine_mn](https://codeberg.org/zineddine.mn)
+- Juba Halzoun [juba_halzoun](https://codeberg.org/juba_halzoun)
+- Jeannot Rakotobe [J-Rakotob](https://codeberg.org/J-Rakotob)
+
+Nous avons traité _le thème de l’automatisation dans les entreprises modernes, qui montre comment les technologies facilitent le travail et améliorent la productivité._
+
+## Groupe ARSP
+
+Le groupe _ASRP_ (sous-répertoire `ASRP`) est composé de :
+
+- Ahmed Benammar [BenammarAhmed](https://codeberg.org/BenammarAhmed)
+- Rathissan Civaneswaran [MERUEM](https://codeberg.org/MERUEM)
+- Sriram-Easwar Pouvaradje [Sriram-easwar](https://codeberg.org/Sriram-easwar)
+
+Nous avons traité _L’histoire du système d’exploitation Linux_.
+
+## Motion-Capture
+
+Le groupe _Motion-Capture_ (sous-répertoire `Motion-Capture`) est composé de : 
+
+- Ninon Caristan [Ninon_Caristan](https://codeberg.org/Ninon_Caristan)
+- Ameylia Clement [Ameylia_Clt](https://codeberg.org/Ameylia_Clt)
+
+Nous avons traité _La motion capture : Un outil révolutionnant la conception audio-visuelle_. 
