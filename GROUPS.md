@@ -270,4 +270,14 @@ Le groupe _Automatech_ (sous-répertoire `Automatech`) est composé de :
 - Juba Halzoun [juba_halzoun](https://codeberg.org/juba_halzoun)
 - Jeannot Rakotobe [J-Rakotob](https://codeberg.org/J-Rakotob)
 
-Nous avons traité _le thème de l’automatisation dans les entreprises modernes, qui montre comment les technologies facilitent le travail et améliorent la productivité._ 
+Nous avons traité _le thème de l’automatisation dans les entreprises modernes, qui montre comment les technologies facilitent le travail et améliorent la productivité._
+
+## Groupe ARSP
+
+Le groupe _ASRP_ (sous-répertoire `ASRP`) est composé de :
+
+- Ahmed Benammar [BenammarAhmed](https://codeberg.org/BenammarAhmed)
+- Rathissan Civaneswaran [MERUEM](https://codeberg.org/MERUEM)
+- Sriram-Easwar Pouvaradje [Sriram-easwar](https://codeberg.org/Sriram-easwar)
+
+Nous avons traité _L’histoire du système d’exploitation Linux_.
