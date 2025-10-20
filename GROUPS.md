@@ -17,6 +17,16 @@ Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
 
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
 
+## EKIP
+
+Le groupe _EKIP_ (sous-répertoire `EKIP`) est composé de :
+
+- Ilyes Ayad [ilyesotf](https://codeberg.org/ilyesotf)
+- Edris Youssef [EdrisYoussef](https://codeberg.org/EdrisYoussef)
+- Julien Gomes [JulienG](https://codeberg.org/JulienG)
+
+Nous avons traité _Les systèmes de stockage du futur basées sur l'ADN humain_
+
 ## Astra
 
 Le groupe _Astra_ (sous-répertoire `Astra`) est composé de :
@@ -272,3 +282,31 @@ Le groupe _Vigilance_ (sous-répertoire `vigilance`) est composé de :
 
 Nous avons traité _(Les dangers du phishing et comment les reconnaître)_
 
+## Automatech
+
+Le groupe _Automatech_ (sous-répertoire `Automatech`) est composé de :
+
+- Zineddine Mezeghrane [zineddine_mn](https://codeberg.org/zineddine.mn)
+- Juba Halzoun [juba_halzoun](https://codeberg.org/juba_halzoun)
+- Jeannot Rakotobe [J-Rakotob](https://codeberg.org/J-Rakotob)
+
+Nous avons traité _le thème de l’automatisation dans les entreprises modernes, qui montre comment les technologies facilitent le travail et améliorent la productivité._
+
+## Groupe ARSP
+
+Le groupe _ASRP_ (sous-répertoire `ASRP`) est composé de :
+
+- Ahmed Benammar [BenammarAhmed](https://codeberg.org/BenammarAhmed)
+- Rathissan Civaneswaran [MERUEM](https://codeberg.org/MERUEM)
+- Sriram-Easwar Pouvaradje [Sriram-easwar](https://codeberg.org/Sriram-easwar)
+
+Nous avons traité _L’histoire du système d’exploitation Linux._
+
+## Motion-Capture
+
+Le groupe _Motion-Capture_ (sous-répertoire `Motion-Capture`) est composé de : 
+
+- Ninon Caristan [Ninon_Caristan](https://codeberg.org/Ninon_Caristan)
+- Ameylia Clement [Ameylia_Clt](https://codeberg.org/Ameylia_Clt)
+
+Nous avons traité _La motion capture : Un outil révolutionnant la conception audio-visuelle._
