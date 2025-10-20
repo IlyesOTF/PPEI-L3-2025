@@ -25,7 +25,7 @@ Le groupe _EKIP_ (sous-répertoire `EKIP`) est composé de :
 - Edris Youssef [EdrisYoussef](https://codeberg.org/EdrisYoussef)
 - Julien Gomez [JulienG](https://codeberg.org/JulienG)
 
-Nous avons traité _(Les systèmes de stockage du futur basées sur l'ADN humain)_
+Nous avons traité _Les systèmes de stockage du futur basées sur l'ADN humain_
 
 ## Astra
 
