@@ -281,3 +281,12 @@ Le groupe _ASRP_ (sous-répertoire `ASRP`) est composé de :
 - Sriram-Easwar Pouvaradje [Sriram-easwar](https://codeberg.org/Sriram-easwar)
 
 Nous avons traité _L’histoire du système d’exploitation Linux_.
+
+## Motion-Capture
+
+Le groupe _Motion-Capture_ (sous-répertoire `Motion-Capture`) est composé de : 
+
+- Ninon Caristan [Ninon_Caristan](https://codeberg.org/Ninon_Caristan)
+- Ameylia Clement [Ameylia_Clt](https://codeberg.org/Ameylia_Clt)
+
+Nous avons traité _La motion capture : Un outil révolutionnant la conception audio-visuelle_. 
