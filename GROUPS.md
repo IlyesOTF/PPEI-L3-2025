@@ -281,3 +281,12 @@ Le groupe _ASRP_ (sous-répertoire `ASRP`) est composé de :
 - Sriram-Easwar Pouvaradje [Sriram-easwar](https://codeberg.org/Sriram-easwar)
 
 Nous avons traité _L’histoire du système d’exploitation Linux_.
+
+## Osint
+
+Le groupe _Osint_ (sous-répertoire `Osint`) est composé de :
+
+- Matteo Soumeillan [matteo_soumeillan](https://codeberg.org/matteo_soumeillan)
+- Adam Oualla Le Menec [Adam_Oualla_Le_Menec](https://codeberg.org/Adam_Oualla_Le_Menec)
+
+Nous avons traité _(L'Osint appliqué à la cybersécurité)_
