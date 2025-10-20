@@ -1,0 +1,116 @@
+\documentclass{article}
+\usepackage[french]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx} % pour insérer des images
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{xcolor}
+\geometry{margin=2.5cm}
+
+
+
+\begin{document}
+
+% --- Page de garde ---
+\begin{titlepage}
+    \centering
+    \vspace*{1cm}
+    
+    {\Huge \textbf{Université d’Évry Val d’Essonne}}\\[0.5cm]
+    {\Large Département Informatique}\\[1cm]
+      % Espace réservé pour la photo
+   \includegraphics[width=15cm,height=7cm]{N.png}\\[1cm]
+    
+    % Titre principal
+    {\LARGE \textbf{PPEI}}\\[0.3cm]
+    {\large Protocole WPA}\\[0.5cm]
+
+    % Informations sur l'étudiant
+    \begin{flushleft}
+    \centering
+   \large
+\textbf{Nom et prénom :}\\[0.5cm]
+Farhi Louiza\\[0.3cm]
+Hadaji Hossem\\[0.3cm]
+Kessouri Chaouki\\[0.3cm]
+Mohand\\[0.5cm]
+    \textbf{Filière :} L3 Informatique(CILS)\\[0.3cm]
+    \textbf{Année universitaire :} 2025-2026\\[0.5cm]
+   \includegraphics[width=2cm,height=2cm]{b.png}\\[1cm]
+    
+    \end{flushleft}
+    
+    \vfill
+    \newpage
+    \tableofcontents
+      \newpage
+      \listoffigures
+      \newpage
+\begin{center}
+      {\LARGE \textbf{Introduction}}\vspace{1cm}
+      
+    À l’ère numérique, les réseaux informatiques jouent un rôle central dans notre quotidien.
+Ils permettent de connecter nos appareils et de partager rapidement des informations.
+Cette interconnexion constante rend toutefois nos données vulnérables à diverses menaces.
+Les attaques de pirates informatiques, le phishing et les logiciels malveillants sont fréquents.
+Les informations échangées vont des conversations sur les réseaux sociaux aux transactions bancaires en ligne.
+La sécurité des réseaux devient donc essentielle pour protéger ces données sensibles et personnelles.
+Elle vise à garantir la confidentialité, l’intégrité et la disponibilité des informations échangées.
+De nombreuses solutions et protocoles ont été développés pour renforcer cette sécurité.
+Parmi eux, le protocole WPA (Wi-Fi Protected Access) occupe une place centrale.
+Il protège les communications Wi-Fi grâce à des techniques de cryptage avancées.
+Ainsi, le WPA agit comme un véritable gardien numérique pour les échanges sans fil.
+Comprendre son fonctionnement et son importance permet d’appréhender les enjeux de la sécurité des réseaux.
+Cette introduction sert donc de base pour explorer les défis et solutions liés à la protection des données numériques.
+Elle met en lumière le rôle crucial du WPA dans un environnement où les menaces sont constantes et évolutives.
+  \end{center}
+  \newpage
+  \section{Chapitre 1 : Présentation du protocole WPA}
+
+\subsection{Historique}
+
+L’historique du WPA (Wi-Fi Protected Access) est étroitement lié au protocole WEP (Wired Equivalent Privacy).
+
+\subsubsection{1. Wired Equivalent Privacy (WEP)}
+Dans les années 1990, le WEP a été introduit comme le premier protocole de sécurité pour les réseaux Wi-Fi.  
+Son objectif était de fournir une confidentialité équivalente à celle des réseaux filaires, d'où son nom "Wired Equivalent Privacy".  
+Cependant, des failles de sécurité majeures ont été découvertes au fil du temps, compromettant son efficacité.  
+Des attaques réussies ont démontré la vulnérabilité du WEP, mettant en péril la sécurité des données échangées sur les réseaux sans fil.
+
+\subsubsection{2. Besoin de Transition}
+Face aux insuffisances du WEP en termes de sécurité, une transition vers un protocole plus robuste s'est imposée.  
+Les attaques exploitant les faiblesses de la clé de chiffrement WEP ont souligné l'urgence d'une solution plus sécurisée pour les réseaux Wi-Fi.
+
+\subsubsection{3. Besoin d'une Solution Intermédiaire}
+En réponse aux vulnérabilités critiques du WEP, une solution intermédiaire a été nécessaire.  
+C’est dans ce contexte que le protocole TKIP (Temporal Key Integrity Protocol) a été introduit.  
+Conçu pour fonctionner sur les mêmes appareils que le WEP, TKIP a permis une transition plus souple vers des mesures de sécurité avancées.
+
+\subsubsection{4. Protocole TKIP : Une Sécurité Améliorée}
+TKIP a apporté des améliorations significatives à la sécurité en introduisant des clés de session dynamiques, renforçant ainsi le cryptage des données.  
+Cette approche a permis de remédier aux faiblesses du WEP et d’offrir une meilleure protection contre les attaques de type "rejeu".
+
+\subsubsection{5. Émergence du Wi-Fi Protected Access (WPA)}
+En réponse aux limitations des protocoles précédents, le WPA a été introduit en 2003 comme une amélioration majeure du WEP.  
+Le WPA a adopté le protocole TKIP pour renforcer le chiffrement et a mis en place un mécanisme d’authentification plus robuste.
+
+\subsubsection{6. Les Avancées du WPA}
+Avec le WPA, la sécurité des réseaux sans fil s’est considérablement améliorée.  
+La mise en œuvre de TKIP a corrigé les faiblesses du WEP et a renforcé la protection contre les attaques de type "rejeu".  
+De plus, le WPA a introduit une méthode plus sécurisée pour l’échange de clés, garantissant la confidentialité des communications.
+
+\subsubsection{7. Transition Graduelle}
+La transition du WEP vers le WPA a été progressive, permettant aux utilisateurs de mettre à jour leurs systèmes pour bénéficier d’une sécurité accrue.  
+Cette évolution marque une étape importante dans l’histoire de la sécurité des réseaux sans fil, soulignant la nécessité d’adaptation face aux nouvelles menaces.
+
+\subsection{Conclusion}
+L’histoire du WPA est étroitement liée aux limites du WEP et à la volonté d’améliorer la sécurité des réseaux Wi-Fi.  
+Cette transition a permis d’élever le niveau de protection et d’offrir aux utilisateurs une défense plus robuste contre les menaces croissantes dans le domaine des communications sans fil.
+\newpage
+\section{Chapitre 2:Fonctionnement de protocole WPA}
+Le protocole Wi-Fi Protected Access (WPA) a été conçu pour améliorer la sécurité des réseaux sans fil en corrigeant les vulnérabilités du protocole précédent, le WEP. WPA adopte une approche multicouche pour protéger les communications sans fil en combinant plusieurs mécanismes de sécurité. Pour l’authentification, il utilise fréquemment le protocole 802.1X, qui requiert une validation via des noms d’utilisateur et des mots de passe. La confidentialité des données est assurée par le Temporal Key Integrity Protocol (TKIP), qui génère des clés uniques pour chaque paquet, limitant ainsi les risques liés à l’utilisation d’une clé statique. Par ailleurs, l’intégrité des données est renforcée grâce au Message Integrity Code (MIC), permettant de détecter toute modification durant la transmission. Grâce à ces mécanismes, le WPA représente une avancée majeure vers des réseaux sans fil plus sûrs.
+
+\end{titlepage}
+
+
+\end{document}
