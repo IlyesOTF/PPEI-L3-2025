@@ -289,4 +289,4 @@ Le groupe _Osint_ (sous-répertoire `Osint`) est composé de :
 - Matteo Soumeillan [matteo_soumeillan](https://codeberg.org/matteo_soumeillan)
 - Adam Oualla Le Menec [Adam_Oualla_Le_Menec](https://codeberg.org/Adam_Oualla_Le_Menec)
 
-Nous avons traité _(L'Osint appliqué à la cybersécurité)_
+Nous avons traité _L'Osint appliqué à la cybersécurité_
