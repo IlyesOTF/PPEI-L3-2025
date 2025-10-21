@@ -272,6 +272,17 @@ Le groupe _dernieresNouvelles_ (sous répertoire `dernieresNouvelles`) est compo
 
 Nous avons traité _l’évolution de l’informatique en 2025, en mettant l’accent sur l’intelligence artificielle et la cybersécurité, deux domaines en pleine évolution._
 
+## Vigilance
+
+Le groupe _Vigilance_ (sous-répertoire `vigilance`) est composé de :
+
+- Wissam Boulzazen [wissam_boulzazen](https://codeberg.org/wissam_boulzazen)
+- Baya Berber [Baya-Berber](https://codeberg.org/Baya-Berber)
+- Hamdis Liticia [Liticia](https://codeberg.org/Liticia)
+- Lilia Harrouche [Lilia_harrouche123](https://codeberg.org/Lilia_harrouche123)
+
+Nous avons traité _(Les dangers du phishing et comment les reconnaître)_
+
 ## Automatech
 
 Le groupe _Automatech_ (sous-répertoire `Automatech`) est composé de :
@@ -290,7 +301,7 @@ Le groupe _ASRP_ (sous-répertoire `ASRP`) est composé de :
 - Rathissan Civaneswaran [MERUEM](https://codeberg.org/MERUEM)
 - Sriram-Easwar Pouvaradje [Sriram-easwar](https://codeberg.org/Sriram-easwar)
 
-Nous avons traité _L’histoire du système d’exploitation Linux_.
+Nous avons traité _L’histoire du système d’exploitation Linux._
 
 ## Motion-Capture
 
@@ -299,7 +310,7 @@ Le groupe _Motion-Capture_ (sous-répertoire `Motion-Capture`) est composé de :
 - Ninon Caristan [Ninon_Caristan](https://codeberg.org/Ninon_Caristan)
 - Ameylia Clement [Ameylia_Clt](https://codeberg.org/Ameylia_Clt)
 
-Nous avons traité _La motion capture : Un outil révolutionnant la conception audio-visuelle_.
+Nous avons traité _La motion capture : Un outil révolutionnant la conception audio-visuelle._
 
 ## Osint
 
