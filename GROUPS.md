@@ -294,9 +294,18 @@ Nous avons traité _L’histoire du système d’exploitation Linux_.
 
 ## Motion-Capture
 
-Le groupe _Motion-Capture_ (sous-répertoire `Motion-Capture`) est composé de : 
+Le groupe _Motion-Capture_ (sous-répertoire `Motion-Capture`) est composé de :
 
 - Ninon Caristan [Ninon_Caristan](https://codeberg.org/Ninon_Caristan)
 - Ameylia Clement [Ameylia_Clt](https://codeberg.org/Ameylia_Clt)
 
-Nous avons traité _La motion capture : Un outil révolutionnant la conception audio-visuelle_. 
+Nous avons traité _La motion capture : Un outil révolutionnant la conception audio-visuelle_.
+
+## Osint
+
+Le groupe _Osint_ (sous-répertoire `Osint`) est composé de :
+
+- Matteo Soumeillan [matteo_soumeillan](https://codeberg.org/matteo_soumeillan)
+- Adam Oualla Le Menec [Adam_Oualla_Le_Menec](https://codeberg.org/Adam_Oualla_Le_Menec)
+
+Nous avons traité _L'Osint appliqué à la cybersécurité_
