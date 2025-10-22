@@ -320,3 +320,14 @@ Le groupe _Osint_ (sous-répertoire `Osint`) est composé de :
 - Adam Oualla Le Menec [Adam_Oualla_Le_Menec](https://codeberg.org/Adam_Oualla_Le_Menec)
 
 Nous avons traité _L'Osint appliqué à la cybersécurité_
+
+## HSET
+
+Le groupe _HSET_ (sous-répertoire `HSET`) est composé de :
+
+- Thomas Galinier [Thomas_g](https://codeberg.org/Thomas_g)
+- Hani Hettak [hani_htk](https://codeberg.org/Hani_htk)
+- Enzo Zekhmi [EZK](https://codeberg.org/EZK)
+- Said Guermour [Said_77](https://codeberg.org/Said_77)
+
+Nous avons traité _Virtualisation Passe et Futur_
