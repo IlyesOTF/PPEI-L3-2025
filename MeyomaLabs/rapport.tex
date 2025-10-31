@@ -3,11 +3,8 @@
 \usepackage[francais]{babel}
 \usepackage[no-math]{fontspec}
 
-%%
-%%
-
-\title{Titre du rapport}
-\author{MeyomaLabs \\ PPEI L3 2025 \\ Membres: Métus Gbogbohoundada, Youssef Kassou, Abdelmalick Mezaour}
+\title{Rapport sur le modèle en cascade du cycle de développement logiciel}
+\author{\textbf{MeyomaLabs} \\ Métus Gbogbohoundada, Youssef Kassou, Abdelmalick Mezaour}
 \date{2025-2026}
 
 \begin{document}
@@ -15,29 +12,99 @@
 \maketitle
 
 \begin{abstract}
-  Résumé du rapport.
+Le modèle en cascade est l’un des modèles fondateurs du génie logiciel. 
+Il repose sur une succession d’étapes clairement définies, allant de l’analyse des besoins à la maintenance du produit fini. 
+Ce rapport présente ses origines, ses principes, ses phases essentielles, ainsi qu’une mise en perspective avec les approches modernes du développement logiciel. 
+Bien qu’ancien, ce modèle demeure une référence structurante pour comprendre la logique séquentielle et méthodologique des cycles de développement.
 \end{abstract}
 
-%%
-%%
-
 \section{Introduction}
+Le développement logiciel est un processus complexe qui exige méthode, rigueur et coordination entre plusieurs acteurs. 
+Pour répondre à cette nécessité, différentes approches méthodologiques ont vu le jour au fil des décennies. 
+Parmi elles, le \textbf{modèle en cascade} occupe une place particulière : il a constitué la première formalisation claire du cycle de vie d’un logiciel.  
 
-%%
-%%
+Fondé sur une logique séquentielle, il décrit le développement comme une succession de phases qui s’enchaînent sans retour possible, chacune devant être entièrement achevée avant le passage à la suivante.  
+Ce modèle a profondément marqué la culture de l’ingénierie logicielle et continue de servir de référence historique et pédagogique.
 
-% d'autres sections
-\section{Développement}
+\section{Historique du modèle en cascade}
+Le modèle en cascade trouve ses origines dans les années 1970, à une époque où le développement de logiciels devenait de plus en plus complexe et coûteux.  
+Avant cette période, les projets informatiques étaient souvent menés de manière empirique, sans structure formelle, ce qui entraînait des dépassements de délais, des coûts élevés et des logiciels inachevés.  
 
-%%
-%%
+L’idée de structurer le processus de développement en étapes successives s’est imposée avec les premiers travaux sur la planification logicielle.  
+Le modèle en cascade a été décrit comme une réponse rationnelle à ces dérives : il introduisait une discipline de projet inspirée du génie industriel, avec une documentation exhaustive et des points de validation clairs à chaque étape.  
+
+\section{Les grandes phases du modèle en cascade}
+Le modèle en cascade suit une logique linéaire où chaque phase dépend de la réussite de la précédente.  
+Les principales étapes sont les suivantes :
+
+\subsection{Analyse des besoins}
+Cette première étape consiste à recueillir, clarifier et formaliser les besoins des utilisateurs et des parties prenantes.  
+Elle aboutit à la rédaction d’un cahier des charges fonctionnel qui servira de référence tout au long du projet.  
+Toute ambiguïté à ce stade peut engendrer des erreurs coûteuses dans les phases ultérieures.
+
+\subsection{Conception}
+La conception traduit les besoins en une architecture technique et logicielle.  
+On définit la structure du système, les relations entre les modules, les bases de données, les interfaces, et les flux d’information.  
+Cette phase se subdivise en :
+\begin{itemize}
+    \item \textbf{Conception générale}, décrivant l’architecture d’ensemble ;
+    \item \textbf{Conception détaillée}, précisant le fonctionnement interne de chaque module.
+\end{itemize}
+
+\subsection{Implémentation ou codage}
+C’est la phase de réalisation effective du logiciel.  
+Les programmeurs développent les modules conformément aux spécifications.  
+Le code est ensuite compilé, intégré et préparé pour la phase de tests.
+
+\subsection{Tests et validation}
+L’objectif est ici de s’assurer que le logiciel correspond aux attentes définies lors de l’analyse.  
+Les tests couvrent plusieurs niveaux : 
+tests unitaires, tests d’intégration, tests système et validation finale.  
+Ils permettent de détecter les anomalies, de mesurer la conformité et de garantir la qualité du produit final.
+
+\subsection{Déploiement et maintenance}
+Une fois validé, le logiciel est livré et déployé dans son environnement d’exploitation.  
+Cette phase comprend également la maintenance corrective (résolution de bugs), adaptative (évolution selon le contexte technique) et évolutive (ajout de nouvelles fonctionnalités).  
+C’est une étape continue, souvent la plus longue du cycle de vie.
+
+\section{Avantages et limites}
+\subsection{Les atouts du modèle}
+Le modèle en cascade offre une structure simple, lisible et rassurante.  
+Parmi ses avantages :
+\begin{itemize}
+    \item une planification claire et un suivi rigoureux des étapes ;
+    \item une documentation complète à chaque phase, utile pour la traçabilité ;
+    \item une répartition nette des responsabilités entre les acteurs ;
+    \item une approche adaptée aux projets à exigences fixes et à faible incertitude.
+\end{itemize}
+
+\subsection{Ses limites principales}
+Cependant, cette approche révèle plusieurs faiblesses dans les environnements dynamiques :
+\begin{itemize}
+    \item difficulté à revenir en arrière une fois une phase validée ;
+    \item absence d’implication continue du client, ce qui augmente le risque d’écart entre le besoin réel et le produit final ;
+    \item longueur du cycle avant d’obtenir un prototype exploitable ;
+    \item inadéquation avec les projets nécessitant des ajustements fréquents.
+\end{itemize}
+
+\section{Comparaison avec les modèles modernes}
+L’évolution rapide des besoins et des technologies a conduit à la création de modèles plus souples, comme le \textit{modèle en V}, le \textit{modèle itératif} ou encore les \textit{méthodes agiles}.  
+
+Contrairement au modèle en cascade, ces approches privilégient :
+\begin{itemize}
+    \item des cycles courts et répétés (\textit{sprints}) permettant des livraisons progressives ;
+    \item une interaction constante avec le client ;
+    \item la possibilité d’adapter les spécifications en cours de projet ;
+    \item une meilleure réactivité face aux imprévus.  
+\end{itemize}
+
+Ainsi, si le modèle en cascade demeure pertinent pour des projets à périmètre bien défini (défense, industrie, systèmes embarqués), il tend à être remplacé par des approches agiles pour les projets collaboratifs, évolutifs ou centrés sur l’utilisateur.
 
 \section{Conclusion}
+Le modèle en cascade a marqué une étape essentielle dans la formalisation du développement logiciel.  
+Sa rigueur méthodologique, son découpage logique et sa clarté en font un outil d’apprentissage indispensable pour comprendre les bases de la conduite de projet informatique.  
+Cependant, son manque de flexibilité limite son usage dans les contextes actuels, où les besoins évoluent rapidement et où la collaboration entre client et développeurs est primordiale.  
 
-%%
-%%
-
-\bibliographystyle{plain}
-\bibliography{rapport}
+En définitive, le modèle en cascade n’est plus seulement une méthode : c’est un symbole de la rationalisation du génie logiciel, un socle sur lequel se sont bâties les approches modernes.  
 
 \end{document}
