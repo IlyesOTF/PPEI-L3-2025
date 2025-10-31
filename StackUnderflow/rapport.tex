@@ -1,42 +1,90 @@
 \documentclass[a4paper,11pt]{article}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+% Langue et typographie
+\usepackage[french]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
 
-%%
-%%
+% Police moderne
+\usepackage{lmodern}
 
-\title{La Technologie Blockchain}
-\author{StackUnderflow: Rayane Aitbraham ,Salah Benrabah ,Meziane Nouali,Lina Ouallam,Karine Sena }
-\date{Année universitaire:2025-2026}
+% Marges et mise en page
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+% Autres packages utiles
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{amsmath, amssymb}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage{csquotes}
+\usepackage{xcolor}
+
+% Bibliographie
+\usepackage[backend=biber,style=numeric,sorting=none]{biblatex}
+\addbibresource{rapport.bib} % fichier BibTeX
+
+% Métadonnées
+\title{\textbf{La Technologie Blockchain}}
+\author{
+  StackUnderflow: \\[0.3em]
+  Rayane Aitbraham, Salah Benrabah, Meziane Nouali,\\
+  Lina Ouallam, Karine Sena
+}
+\date{Année universitaire : 2025--2026}
 
 \begin{document}
 
 \maketitle
 
 \begin{abstract}
-  Résumé du rapport.
+Ce rapport présente les principes fondamentaux de la technologie \emph{blockchain}, ses mécanismes de fonctionnement, ainsi que ses principales applications dans divers domaines tels que la finance, la logistique et la cybersécurité. Nous aborderons également les limites actuelles et les perspectives futures de cette technologie.
 \end{abstract}
 
-%%
-%%
+\tableofcontents
+\newpage
 
 \section{Introduction}
+La \textbf{blockchain} est une technologie de stockage et de transmission d’informations, transparente, sécurisée et fonctionnant sans organe central de contrôle. 
+Elle repose sur un registre distribué et un mécanisme de consensus permettant à plusieurs acteurs de valider des transactions de manière décentralisée.
 
-%%
-%%
+\section{Fonctionnement de la Blockchain}
+\subsection{Le registre distribué}
+Chaque bloc contient un ensemble de transactions validées, chaînées entre elles grâce à des fonctions de hachage cryptographiques.
 
-% d'autres sections
+\subsection{Le mécanisme de consensus}
+Les principaux mécanismes de consensus incluent le \textit{Proof-of-Work} (PoW) et le \textit{Proof-of-Stake} (PoS).
 
-%%
-%%
+\subsection{La cryptographie et la sécurité}
+La sécurité repose sur la cryptographie asymétrique (clé publique/privée) et sur des fonctions de hachage telles que SHA-256.
+
+\section{Applications}
+\subsection{Finance et cryptomonnaies}
+Les cryptomonnaies comme Bitcoin et Ethereum sont les applications les plus connues de la blockchain.
+
+\subsection{Supply Chain et traçabilité}
+La blockchain permet de suivre les produits tout au long de leur chaîne d’approvisionnement.
+
+\subsection{Contrats intelligents (Smart Contracts)}
+Les \textit{smart contracts} automatisent l’exécution d’accords sans intermédiaire.
+
+\section{Limites et perspectives}
+\subsection{Scalabilité et consommation énergétique}
+Le consensus par preuve de travail consomme énormément d’énergie, ce qui limite la scalabilité.
+
+\subsection{Interopérabilité et standardisation}
+Les blockchains sont souvent incompatibles entre elles.
+
+\subsection{Vers la blockchain 3.0}
+De nouvelles générations de blockchains visent à améliorer la rapidité, la durabilité et la compatibilité entre réseaux.
 
 \section{Conclusion}
+En conclusion, la blockchain constitue une innovation majeure promettant une plus grande transparence et confiance dans les échanges numériques. Cependant, elle reste confrontée à plusieurs défis techniques, économiques et réglementaires avant une adoption à grande échelle.
 
-%%
-%%
-
-\bibliographystyle{plain}
-\bibliography{rapport}
+% Section Références
+\section*{Références}
+\nocite{*} % Inclut toutes les références du fichier .bib
+\printbibliography[heading=none] % affiche les références ici
 
 \end{document}
