@@ -2,6 +2,13 @@
 
 \usepackage[francais]{babel}
 \usepackage[no-math]{fontspec}
+\usepackage{array} 
+\usepackage{booktabs}  % pour \toprule, \midrule, \bottomrule
+\usepackage[table]{xcolor}  % pour colorer les lignes ou colonnes
+\usepackage{graphicx} 
+\usepackage{float}    % Pour mieux gérer le placement des figures
+   % Pour mieux gérer la largeur des colonnes
+
 
 \title{Rapport sur le modèle en cascade du cycle de développement logiciel}
 \author{\textbf{MeyomaLabs} \\ Métus Gbogbohoundada, Youssef Kassou, Abdelmalick Mezaour}
@@ -26,6 +33,7 @@ Parmi elles, le \textbf{modèle en cascade} occupe une place particulière : il 
 Fondé sur une logique séquentielle, il décrit le développement comme une succession de phases qui s’enchaînent sans retour possible, chacune devant être entièrement achevée avant le passage à la suivante.  
 Ce modèle a profondément marqué la culture de l’ingénierie logicielle et continue de servir de référence historique et pédagogique.
 
+
 \section{Historique du modèle en cascade}
 Le modèle en cascade trouve ses origines dans les années 1970, à une époque où le développement de logiciels devenait de plus en plus complexe et coûteux.  
 Avant cette période, les projets informatiques étaient souvent menés de manière empirique, sans structure formelle, ce qui entraînait des dépassements de délais, des coûts élevés et des logiciels inachevés.  
@@ -36,6 +44,14 @@ Le modèle en cascade a été décrit comme une réponse rationnelle à ces dér
 \section{Les grandes phases du modèle en cascade}
 Le modèle en cascade suit une logique linéaire où chaque phase dépend de la réussite de la précédente.  
 Les principales étapes sont les suivantes :
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.8\textwidth]{modele_cascade_rapport.jpg}
+\caption{Modèle en cascade (Src:Wikipedia)}
+\label{fig:cascade_modele}
+\end{figure}
+
 
 \subsection{Analyse des besoins}
 Cette première étape consiste à recueillir, clarifier et formaliser les besoins des utilisateurs et des parties prenantes.  
@@ -97,6 +113,29 @@ Contrairement au modèle en cascade, ces approches privilégient :
     \item la possibilité d’adapter les spécifications en cours de projet ;
     \item une meilleure réactivité face aux imprévus.  
 \end{itemize}
+
+Pour mieux visualiser les différences entre le modèle en cascade et les modèles modernes, le tableau suivant synthétise les principaux critères :
+
+\begin{table}[H]
+\centering
+\rowcolors{2}{gray!10}{white}  % lignes alternées pour lisibilité
+\begin{tabular}{>{\bfseries}m{3.5cm} m{4.5cm} m{4.5cm}}
+\toprule
+Critère & Modèle en cascade & Modèles modernes (Itératif, Agile, V) \\
+\midrule
+Cycle de développement & Linéaire, séquentiel & Cyclique, itératif, avec sprints \\
+Flexibilité & Faible, difficile à corriger & Forte, adaptations fréquentes possibles \\
+Implication du client & Une seule fois, au début & Continue, tout au long du projet \\
+Documentation & Très détaillée à chaque phase & Souvent minimale et adaptative \\
+Livraison du produit & Finalisée à la fin du cycle & Livraisons partielles fréquentes \\
+Adaptation aux changements & Faible & Élevée \\
+\bottomrule
+\end{tabular}
+\caption{Comparaison entre le modèle en cascade et les modèles modernes}
+\label{tab:comparaison_modeles}
+\end{table}
+
+
 
 Ainsi, si le modèle en cascade demeure pertinent pour des projets à périmètre bien défini (défense, industrie, systèmes embarqués), il tend à être remplacé par des approches agiles pour les projets collaboratifs, évolutifs ou centrés sur l’utilisateur.
 
