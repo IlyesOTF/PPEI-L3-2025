@@ -24,4 +24,4 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 - Youssef Kassou [youssefkassou](https://codeberg.org/youssefkassou)
 - Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
 
-Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
+Nous avons traité _le cycle de développement logiciel: le modèle en cascade_
