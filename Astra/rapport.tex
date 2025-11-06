@@ -1,40 +1,153 @@
 \documentclass[a4paper,11pt]{article}
 
-\usepackage[francais]{babel}
+
+\usepackage[french]{babel}
 \usepackage[no-math]{fontspec}
+\usepackage{graphicx}
+\usepackage{background}
+\usepackage[colorlinks=true,
+            linkcolor=black,     % sections, sommaire, figures
+            citecolor=black,     % citations
+            urlcolor=blue        % URLs restent bleues
+]{hyperref}
+\backgroundsetup{
+  position={2cm,1cm},
+  scale=0.4,
+  color=black,
+  opacity=1,
+  angle=0,
+  contents={\includegraphics{images/logo-univ-evry.png}}
+}
+\title{\textbf{L'intelligence artificielle : usages actuels et perspectives futures}}
+\author{\textbf{Astra:} \\ BARRY Oumou Bailo \\ RAISSA Mohamed Fazul \\ SOW Abdoulaye \\ ADISSA Moufid \\ DELHOUM Ahmed}
+\date{2025-2026}
 
-%%
-%%
 
-\title{Titre du rapport}
-\author{Nom du groupe: liste de ses membres}
-\date{Année universitaire}
 
 \begin{document}
-
 \maketitle
-
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/cerveauAI.jpg}
+\end{figure}
 \begin{abstract}
-  Résumé du rapport.
+Ce rapport présente l’évolution de l’intelligence artificielle, ses usages actuels et ses perspectives futures. 
+Il décrit ses applications dans divers domaines, les nouvelles technologies telles que l’apprentissage profond, ainsi que les enjeux éthiques et les défis liés aux données. L’objectif est de montrer comment l’IA transforme notre quotidien et influencera l’avenir.
 \end{abstract}
-
-%%
-%%
-
+\newpage
+\def\contentsname{Sommaire}
+\tableofcontents
 \section{Introduction}
+L'intelligence artificielle, un terme qui évoque souvent des images de science-fiction et de robots futuristes, est devenue bien plus qu'une simple fiction. Elle est aujourd'hui une réalité intégrée à notre vie quotidienne. De nos smartphones, qui comprennent nos besoins, en passant par les recommandations de contenu sur nos plateformes de streaming préférées, jusqu'aux avancées dans le domaine de la médecine et de la recherche scientifique, l'IA est partout. Mais ce n'est que le début. L'avenir de l'IA s'annonce encore plus fascinant et prometteur, offrant des possibilités qui dépassent l'imaginaire.Préparez vous à un voyage  au coeur de l'avenir de l'IA~\cite{leexiIA}.
 
-%%
-%%
+\section{Son évolution récente}
+L’intelligence artificielle a connu des progrès spectaculaires ces dernières années.
+L’apprentissage profond permet aux machines de mieux comprendre les données, la parole et les images.
+Des modèles comme GPT-4 peuvent désormais générer du texte presque humain, tandis que l’IA alimente les voitures autonomes et accélère la découverte de nouveaux médicaments.
+Ces innovations ne sont qu’un début : l’IA continue d’évoluer à un rythme impressionnant.~\cite{leexiIA}.
 
-% d'autres sections
+\section{Les usages actuels de l'IA}
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/usagesIA.jpg}
+    \caption{Usages actuels de l'IA. 
+    Source : 
+             \href{https://espaces-numeriques.org/observatoire-des-usages-de-lia/}{espaces-numeriques.org}}
 
-%%
-%%
+\end{figure}
 
+\subsection{Santé et médecine}
+L’IA aide à poser des diagnostics (imagerie, analyses médicales).
+Elle permet des traitements personnalisés et aide à la recherche médicale. \cite{bpifranceIA}
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/medical.jpg}
+    \caption{Quelques applications de l’IA dans le domaine de la santé. 
+             Source : \href{https://espaces-numeriques.org/ia-sante/}{espaces-numeriques.org}}
+\end{figure}
+
+
+\subsection{Finance et économie}
+Dans le domaine financier, elle permet la détection de la fraude, la prévision des marchés et l’analyse automatisée des risques~\cite{tableauAI}.
+
+\subsection{Transports et logistique}
+Les VTC autonomes et les assistants vocaux transforment l'expérience du transport et de l'interaction humaine~\cite{leexiIA}
+
+\subsection{Industrie et production}
+Les usines intelligentes exploitent l’IA pour la maintenance prédictive et la robotisation~\cite{bpifranceIA}.
+
+\subsection{Éducation}
+L’IA propose des cours adaptés à chaque élève et des tuteurs virtuels.Elle aide les enseignants à gagner du temps en automatisant certaines tâches~\cite{bpifranceIA}.
+
+\subsection{Environnement et climat}
+L’IA contribue à la lutte contre le changement climatique en prévoyant les incendies, optimisant la consommation d’énergie et modélisant les phénomènes naturels~\cite{lombardodierAI}.
+
+\subsection{Médias et divertissement}
+Les médias sociaux utilisent l'IA pour personnaliser nos flux d'actualités, recommander du contenu et détecter les faux comptes~\cite{bpifranceIA}.
+
+
+\subsection{Commerce et marketing}
+L’IA personnalise les offres et aide à mieux comprendre les clients.
+Elle alimente les chatbots pour répondre aux questions rapidement~\cite{bpifranceIA}.
+
+\subsection{Industrie}
+L’IA améliore la production, le contrôle qualité et la maintenance des machines.Elle aide à prévoir les pannes et à éviter les arrêts de production~\cite{bpifranceIA}.
+
+\subsection{Gestion de projet}
+L’IA aide à prendre de meilleures décisions grâce aux données.
+Elle anticipe les risques de retard ou de dépassement de budget~\cite{bpifranceIA}.
+
+\subsection{Recrutement et ressources humaines}
+L’IA trie les CV, aide à repérer les bons profils et prédit les besoins futurs~\cite{bpifranceIA}.
+% ============================================================
+\section{Les technologies émergentes}
+Les nouvelles technologies de l’intelligence artificielle accélèrent la révolution numérique.
+L’apprentissage profond permet des progrès majeurs en reconnaissance d’images, en traduction automatique et en décision autonome.
+Le traitement du langage naturel améliore la communication homme-machine (assistants vocaux, chatbots), tandis que la vision par ordinateur aide les machines à « voir » et à comprendre leur environnement (voitures autonomes, surveillance, réalité augmentée).
+Ces avancées, en constante évolution, façonnent l’avenir de nos modes de vie et de travail.\cite{leexiIA}
+\section{L’impact sur la société}
+L’intelligence artificielle transforme profondément la société.
+Elle améliore l’efficacité dans de nombreux domaines (santé, transport, industrie) et peut résoudre des problèmes complexes.
+Mais elle soulève aussi des risques importants : atteinte à la vie privée, biais algorithmiques et décisions automatiques parfois injustes.
+Le véritable enjeu est de trouver un équilibre entre les bénéfices de l’IA et la protection des valeurs humaines.\cite{leexiIA}
+\section{Perspectives futures}
+\subsection{L’IA, un acteur majeur du quotidien}
+D’ici 2034, l’intelligence artificielle fera partie de presque tous les aspects de la vie : travail, santé, éducation, communication, transport…
+Les modèles d’IA générative (comme GPT-4) ont beaucoup progressé, mais ils coûtent cher et ont des limites.
+L’avenir de l’IA reposera donc sur deux grandes tendances :
+\begin{itemize}
+    \item des modèles open source (ouverts et collaboratifs, comme Llama 3.1 ou Mistral Large 2) ;
+    \item des petits modèles rapides et économiques (comme GPT-4o mini) qu’on pourra utiliser sur des appareils du quotidien (smartphones, ordinateurs, voitures…).\cite{Ibm}
+\end{itemize}
+
+\subsection{Une IA ouverte et accessible à tous}
+Grâce aux outils “no-code”, chacun pourra créer sa propre IA sans être expert.Les entreprises utiliseront des IA sur mesure pour leurs besoins.\cite{Ibm}
+
+\subsection{IA multimodale}
+Les systèmes comprendront texte, image, voix et vidéo, rendant les échanges plus naturels.\cite{Ibm}
+
+\subsection{Nouvelles technologies}
+L’informatique quantique et les modèles BitNet rendront l’IA plus rapide, écologique et performante.\cite{Ibm}
+
+\subsection{Réglementation et éthique}
+Des lois strictes (comme celle de l’UE) encadreront l’usage de l’IA pour protéger les droits et éviter les abus.\cite{Ibm}
+\subsection{IA agentique et décisionnelle}
+L’IA deviendra autonome, capable d’aider les dirigeants à décider et d’automatiser des tâches complexes.\cite{Ibm}
+
+\subsection{Données et sécurité}
+Les entreprises utiliseront des données synthétiques et mettront en place une gouvernance stricte pour protéger les informations.\cite{Ibm}
+
+
+
+% ============================================================
 \section{Conclusion}
+L’intelligence artificielle est devenue un moteur essentiel de la transformation de notre société. 
+Ses avancées révolutionnent la santé, l’industrie, la finance et l’éducation, tout en soulevant des enjeux éthiques et de sécurité majeurs. 
+L’avenir de l’IA dépendra de notre capacité à concilier innovation et responsabilité.  
+Mais une question demeure : jusqu’où serons-nous prêts à laisser l’IA façonner notre monde ?
 
-%%
-%%
+
+
 
 \bibliographystyle{plain}
 \bibliography{rapport}
