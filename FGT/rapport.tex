@@ -1,28 +1,33 @@
 \documentclass[a4paper,11pt]{article}
 
+\input{Contenu/style}
+%% Importer le fichier qui contient le style
+
 \usepackage[francais]{babel}
 \usepackage[no-math]{fontspec}
 
+
 %%
 %%
 
-\title{Titre du rapport}
-\author{Nom du groupe: liste de ses membres}
-\date{Année universitaire}
+\title{Les pilotes automatiques des véhicules}
+\author{Fait par le groupe: FGT \\[1em]
+    Membres du groupe : Axel, Félicien, Ibrahim, Marc}
+\date{Année universitaire 2025-2026}
 
 \begin{document}
 
 \maketitle
+\newpage
 
-\begin{abstract}
-  Résumé du rapport.
-\end{abstract}
+\input{Contenu/Intro}
+\tableofcontents
 
-%%
-%%
 
-\section{Introduction}
-
+\include{Contenu/grand1}
+\include{Contenu/grand2}
+\input{Contenu/grand3}
+\input{Contenu/Conclusion}
 %%
 %%
 
@@ -31,12 +36,13 @@
 %%
 %%
 
-\section{Conclusion}
 
 %%
 %%
 
-\bibliographystyle{plain}
+{\small   % pour la taille de la police
+\bibliographystyle{unsrt}
 \bibliography{rapport}
-
+\nocite{*}
+}
 \end{document}
