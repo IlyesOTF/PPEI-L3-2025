@@ -12,3 +12,5 @@
 *.blg
 *.bcf
 *.xml
+*.fls
+*.fdb_latexmk
