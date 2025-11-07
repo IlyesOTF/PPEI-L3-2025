@@ -9,11 +9,10 @@
 \renewcommand{\thesection}{\Roman{section}} %La numérotation des parties en chiffre Romain
 
 % Définir la police Arial
-\usepackage{fontspec}
+\usepackage[no-math]{fontspec}
 \setmainfont{Arial}
+  \newcommand{\sectiontext}[1]{#1} %Pour gérer nos parapgraphe
 
 \newcommand{\minititre}[1]{\textbf{#1}}% Créer une commande les mini-titres [1] pour l'argument et #1 pour que ce soit en gras
 \usepackage[super]{natbib} %mettre les référence en exposant
-
-\usepackage{xcolor}
-\usepackage{titlesec}
+\usepackage{xcolor} %pour les couleurs
