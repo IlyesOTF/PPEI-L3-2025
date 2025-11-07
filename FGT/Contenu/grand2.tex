@@ -1,0 +1,21 @@
+\section{Technologies utilisées \&  Applications}
+
+\sectiontext{
+Les systèmes de pilotage automatique, qu’ils soient utilisés dans les avions, les bateaux, les trains ou les voitures, reposent sur un même principe : collecter, analyser et exploiter des données physiques en temps réel pour ajuster la trajectoire et assurer la sécurité du déplacement. \\
+
+\minititre{1) Technologies communes} \\
+Pour la perception environnementale, on a des caméras, des RADAR et des LiDAR~\cite{lslidar2023} (utilisent la lumière infrarouge) pour cartographier l'environnement autour du véhicule (3D). \\
+Pour la localisation, on a les GPS/GNSS positionnement par satellites et le SLAM~\cite{lslidar2023} (Simultaneous Localization and Mapping) qui permet d’obtenir un rendu cartographié des alentours en temps réel.\\[1em] Les centrales inertielles (ensemble de capteurs) mesurent mouvements, accélérations et orientations. Il y a d'autres capteurs pour surveiller la pression des pneus, la température ou les niveaux des liquides. \\
+Toutes ces données sont ensuite traitées par des algorithmes d’intelligence artificielle capables d’adapter la conduite aux imprévus ou même d’effectuer certaines tâches à la place du conducteur (manœuvre).
+Tous ces capteurs, utilisés dans les domaines que l'on a cité, constituent les systèmes ADAS~\cite{dewesoft2023} (Advanced Driver Assistance Systems) pour les véhicules terrestres. \\
+
+\minititre{2) Application} \\[1em]
+Chaque secteur a développé ses propres innovations, adaptées à ses contraintes et exigences spécifiques.\\
+\textbf{Aéronautique:}
+les pilotes automatiques d’avion utilisent des capteurs de pression, gyroscopes, accéléromètres, sondes thermiques et radars pour maintenir altitude, direction, stabilité et conditions aérodynamiques même dans des conditions difficiles.\\
+\textbf{Marine : }les bateaux emploient des systèmes similaires aux avions, adaptés aux contraintes marines.\\
+\textbf{Transports ferroviaires :}  Certains disposent d’un pilotage automatique complet gérant l’accélération, le freinage et l’arrêt en gare et d’autres ont une aide automatisée à la conduite. On appel ça GoA (Grade of Automatisation) allant de GoA1 à GoA4.   Le métro de Paris en est un exemple, certaines lignes totalement automatisées et d'autres à moitié.\\
+\textbf{Automobile : }le régulateur de vitesse, le radar et les caméras sont les exemples les plus connus.\\
+Les véhicules modernes vont plus loin avec la conduite assistée et la communication entre véhicules (V2X~\cite{ctengineering2024}, Vehicle to Everything), qui permet d’échanger des informations pour améliorer la fluidité du trafic et la sécurité (V2V = Vehicle to Vehicle, V2I= Vehicle-to-Infrastructure). \\
+Ces technologies soulèvent désormais des questions majeures que nous aborderons dans la partie qui suit.\nopagebreak
+}
