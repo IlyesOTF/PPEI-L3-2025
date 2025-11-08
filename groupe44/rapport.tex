@@ -4,6 +4,7 @@
 \usepackage{amsmath}
 \usepackage{fancyhdr}
 \usepackage{geometry}
+\usepackage[french]{babel}
 
 \geometry{top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.5cm}
 
@@ -36,10 +37,10 @@
         \centering
         Réalisé par : \\
         \begin{itemize}
-            \item FARHI LOUISA
             \item ELHADDAJY HOSAM
-            \item CHAOUKI KESSOURI
             \item MAZNI MOHAND
+            \item FARHI LOUISA
+            \item CHAOUKI KESSOURI
         \end{itemize}
     \end{minipage}
 
@@ -94,30 +95,41 @@ Lorsqu'un périphérique souhaite se connecter à un réseau Wi-Fi protégé par
 
 \section{Authentification}
 \subsection{Authentification PSK (WPA-PSK)}
-Dans le mode WPA-PSK, le réseau Wi-Fi est protégé par une clé pré-partagée, également appelée passphrase. Cette clé est partagée entre tous les périphériques autorisés à se connecter au réseau.
+Dans le mode WPA-PSK, le réseau Wi-Fi est protégé par une clé pré-partagée, également appelée passphrase. Cette clé est partagée entre tous les périphériques autorisés à se connecter au réseau.Le processus d'association est illustré par la figure~\ref{fig:requete_auth}.
 
 \begin{figure}[h]
-\centering
-\includegraphics[width=\textwidth]{img/requete_auth.png}
-\caption{Requête d’association client-Point Accès}
+    \centering
+    \includegraphics[width=\textwidth]{img/requete_auth.png}
+    \caption[Requête d’association client-Point Accès]
+    {Requête d’association client-Point Accès}
+     \small\textit{source: https://cyberwave.network/test-dintrusion-wi-fi-wpa2-enterprise/}
+    \label{fig:requete_auth} 
 \end{figure}
 
 \subsection{Dérivation de la clé PMK}
-La PSK est utilisée pour dériver une clé pré-maîtresse (Pairwise Master Key - PMK). Cette clé sert de base pour générer d'autres clés utilisées dans le processus d'authentification.
+La PSK est utilisée pour dériver une clé pré-maîtresse (Pairwise Master Key - PMK). Cette clé sert de base pour générer d'autres clés utilisées dans le processus d'authentification.La figure ~\ref{fig:derivation_pmk} ci-dessous illustre ce precessus de dérivation de la clé psk en pmk.
 
 \begin{figure}[h]
-\centering
-\includegraphics[width=\textwidth]{img/clef_deriv.png}
-\caption{Dérivation et Génération de PMK}
+    \centering
+    \includegraphics[width=\textwidth]{img/clef_deriv.png}
+    \begin{center} 
+    \caption{Dérivation et Génération de PMK }
+    \small\textit{Source : Noh, J. et al. (2016), “Secure key exchange scheme for WPA/WPA2-PSK using public key cryptography”}
+            
+    \end{center}
+    
+    \label{fig:derivation_pmk}
 \end{figure}
 
 \subsection{Authentification 4-Way Handshake}
-Le périphérique client et le point d'accès réalisent un échange en quatre étapes (4-Way Handshake) pour confirmer qu'ils possèdent la PMK et dériver une clé de session (Pairwise Transient Key - PTK).
+Le périphérique client et le point d'accès réalisent un échange en quatre étapes (4-Way Handshake) pour confirmer qu'ils possèdent la PMK et dériver une clé de session (Pairwise Transient Key - PTK).Comme La figure ~\ref{fig: 4wayHandshake} éxplique cette échange entre le client et le retour.
 
 \begin{figure}[h]
 \centering
 \includegraphics[height=9cm]{img/4wayHandshake.png}
-\caption{Le clé pré-partagée PSK}
+\caption{Authentification 4-Way Handshake}
+\small\textit{source: https://networklessons.com/wireless/wpa-and-wpa2-4-way-handshake}
+\label{fig: 4wayHandshake}
 \end{figure}
 
 
