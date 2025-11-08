@@ -1,40 +1,42 @@
 \documentclass[a4paper,11pt]{article}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+% package importés
+\usepackage[french]{babel}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{xcolor}
+\usepackage{hyperref}
 
-%%
-%%
+\setcounter{tocdepth}{2}
 
-\title{Titre du rapport}
-\author{Nom du groupe: liste de ses membres}
-\date{Année universitaire}
+\title{L’envers des jeux multijoueurs en ligne : ce qui se passe derrière nos parties en temps réel}
+\author{Groupe Poltergeist : Riwan Laghsal, Yassine Bakadir, Yacine Ouilledirne, Ilyes Mehnana}
+\date{}
 
 \begin{document}
 
+% table des matières
 \maketitle
 
-\begin{abstract}
-  Résumé du rapport.
-\end{abstract}
-
-%%
-%%
+\renewcommand{\contentsname}{\textcolor{purple}{\textbf{Table des matières}}}
+\tableofcontents
+\newpage
 
 \section{Introduction}
 
-%%
-%%
+\include{ressources/part1}
 
-% d'autres sections
+\section{Les architectures réseau dans les jeux multijoueurs}
+\subsection{Architecture client-serveur}
+\subsection{Architecture peer-to-peer (P2P)}
+\subsection{Les architectures hybrides}
 
-%%
-%%
+\section{Synchronisation, latence et gestion du temps réel}
+\subsection{La latence (le “ping”)}
+\subsection{La synchronisation entre joueurs}
+\subsection{La détection et la prévention de la triche}
 
 \section{Conclusion}
-
-%%
-%%
 
 \bibliographystyle{plain}
 \bibliography{rapport}
