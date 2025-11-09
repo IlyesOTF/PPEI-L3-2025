@@ -7,16 +7,16 @@ Ce système présente de nombreux avantages : il garantit la sécurité des donn
 Cependant, cette architecture dépend fortement de la stabilité du réseau. Une latence élevée ou une surcharge du serveur peut entraîner des retards d’affichage ou des déconnexions, altérant ainsi la fluidité du jeu.
 
 \subsection{Architecture peer-to-peer (P2P)}
-Selon l’article écrit par \cite{YahyaviKemme2013}, intitulé « Peer-to-peer architectures for massively multiplayer online games: A survey », l’architecture peer-to-peer repose sur un fonctionnement décentralisé : les joueurs communiquent directement entre eux sans passer par un serveur central.
+Selon l’article \cite{YahyaviKemme2013}, intitulé « Peer-to-peer architectures for massively multiplayer online games: A survey », l’architecture peer-to-peer repose sur un fonctionnement décentralisé : les joueurs communiquent directement entre eux sans passer par un serveur central.
 Ce modèle était courant dans les jeux plus anciens ou développés par de petites équipes, car il permet de réduire les coûts d’infrastructure et d’hébergement.
 Chaque joueur agit comme un nœud du réseau, partageant en temps réel les informations de position, d’action ou d’état avec les autres participants.
 Cependant, cette approche souffre de plusieurs limites majeures. L’absence d’un contrôle central favorise la triche (par modification locale des données) et accroît le risque de désynchronisation entre les joueurs. De plus, la qualité de la connexion dépend directement des réseaux individuels, ce qui peut créer des expériences très variables selon les participants.
 
 \subsection{Les architectures hybrides}
-Afin de pallier les limites des deux modèles précédents, de nombreux jeux adoptent aujourd’hui une approche hybride \cite{LagoFast2024,EpicGames2023}.
+Afin de pallier les limites des deux modèles précédents, de nombreux jeux adoptent aujourd’hui une approche hybride, comme explqué dans \cite{"A hybrid architecture for massively multiplayer online games"}.
 Ces architectures combinent un serveur central pour la gestion critique des données (comme les collisions, les scores ou la sécurité) avec des échanges directs entre joueurs pour les informations non essentielles, ce qui permet d’alléger la charge réseau.
 Cette hybridation améliore la réactivité des parties tout en conservant un haut niveau de contrôle, comme expliqué dans l’article de \cite{YahyaviKemme2013}.
-Des titres emblématiques comme \textit{Fortnite} ou \textit{Call of Duty: Warzone} s’appuient sur des serveurs régionaux et des systèmes hybrides pour équilibrer performance, accessibilité et stabilité.
+Des titres emblématiques comme \textit{Fortnite} ou \textit{Call of Duty: Warzone} s’appuient sur des serveurs régionaux \cite{LagoFast2024,EpicGames2023} et des systèmes hybrides pour équilibrer performance, accessibilité et stabilité.
 L’objectif est de garantir une expérience fluide, quel que soit l’emplacement géographique des joueurs.
 
 \paragraph{Transition: }
