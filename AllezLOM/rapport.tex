@@ -63,7 +63,7 @@ Chaque lettre de l’alphabet correspond à une suite de « a » et « b ».
 \begin{center}
 \begin{tikzpicture}[x=3cm, y=0.8cm]
 \draw[->] (0,0) -- (5,0) node[right]{Temps};
-\foreach \x/\year/\label in {0/50 av. J.-C./César, 1/1600/Vigenère, 2/1920/Enigma, 3/1976/Diffie-Hellman, 4.2/2000/Algorithmes modernes}
+\foreach \x/\year/\label in {0/50 av. J.-C./César, 1/1600/Vigenère, 2/1920/Enigma, 3/1976/Diffie-Hellman, 4/2000/Algorithmes modernes}
 {
     \draw (\x,0.1) -- (\x,-0.1);
     \node[below] at (\x,-0.1) {\year};
@@ -83,11 +83,11 @@ Contrairement à la cryptographie symétrique, chaque individu possède deux cl�
 Alice chiffre un message avec la clé publique de Bob. Seule la clé privée de Bob peut le déchiffrer, assurant la confidentialité et la sécurité de la communication.
 
 \begin{center}
-\begin{tikzpicture}[node distance=4cm, auto]
+\begin{tikzpicture}[node distance=3.5cm, auto]
 \node (alice) [draw, rectangle] {Alice};
 \node (encrypt) [draw, rectangle, right of=alice] {Message chiffré (clé publique de Bob)};
 \node (bob) [draw, rectangle, right of=encrypt] {Bob};
-\draw[->] (alice) -- (encrypt) node[midway, above, xshift=1pt, yshift=4pt]{Message clair};
+\draw[->] (alice) -- (encrypt) node[midway, above]{Message clair};
 \draw[->] (encrypt) -- (bob);
 \end{tikzpicture}
 \end{center}
@@ -150,3 +150,4 @@ et une ressource web illustrant les applications contemporaines de la cryptograp
 \bibliography{rapport}
 
 \end{document}
+
