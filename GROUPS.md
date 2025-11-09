@@ -69,7 +69,7 @@ Le groupe _A_ (sous-répertoire `A`) est composé de :
 - Salim Madani [salimdn](https://codeberg.org/salimdn)
 - Jeff Bernabeo [jeff91000](https://codeberg.org/jeff91000)
 
-Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
+Nous avons traité _l'exploitation de l'IA pour manipuler les seniors sur les réseaux sociaux_
 
 ## MCZ
 
