@@ -1,0 +1,19 @@
+\section{Synchronisation, latence et gestion du temps réel}
+\subsection{La latence (le “ping”)}
+
+La latence correspond au temps nécessaire pour qu’une donnée fasse l’aller-retour entre le joueur et le serveur. Elle dépend notamment de la distance géographique, de la qualité de la connexion et de la charge du réseau.\\
+[0.5em]
+
+Pour la réduire, les jeux utilisent des techniques comme l’interpolation et la \textit{client-side prediction}, qui prédisent temporairement les actions du joueur avant la confirmation du serveur. Ce dernier corrige ensuite les écarts éventuels afin de maintenir la cohérence entre tous les joueurs.\\[1em]
+
+\subsection{La synchronisation entre joueurs}
+
+Assurer que tous les joueurs voient la même scène au même moment est un défi constant. Certains jeux, comme les jeux de combat, utilisent la technique du \textit{rollback}, qui permet de recalculer une action passée lorsque des données arrivent en retard. Cette réconciliation entre client et serveur garantit une expérience fluide et équitable malgré les variations de connexion.\\[1em]
+
+\subsection{La détection et la prévention de la triche}
+
+La triche en ligne peut prendre plusieurs formes : programmes modifiant le jeu, envoi de paquets falsifiés ou utilisation de scripts automatiques. Pour lutter contre cela, deux niveaux de protection sont mis en place.\\[0.5em]
+
+Côté client, des logiciels anti-triche (comme \textit{Valve Anti-Cheat} ou \textit{Easy Anti-Cheat}) surveillent la mémoire du jeu et bloquent les programmes suspects. Côté serveur, chaque action est vérifiée avant d’être acceptée : le serveur reste l’autorité et rejette toute commande impossible, comme un déplacement trop rapide ou un tir sans munition.\\[0.5em]
+
+Ces mécanismes assurent la sécurité et l’équité des parties, sans compromettre la fluidité du jeu.\\[1em]
