@@ -1,42 +1,463 @@
 \documentclass[a4paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{geometry}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{graphicx}
+\usepackage{setspace}
+\geometry{margin=1.9cm}
+\setstretch{1.05}
+\usepackage[backend=biber,style=ieee]{biblatex}
+\addbibresource{rapport.bib}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
-
-%%
-%%
-
-\title{Titre du rapport}
-\author{Nom du groupe: liste de ses membres}
-\date{Année universitaire}
-
+\title{Rapport sur la Virtualisation}
+\author{HSET : Hettak Hani , Guermour Said , Zekhmi enzo , Gallinier Thomas}
 \begin{document}
 
 \maketitle
 
 \begin{abstract}
-  Résumé du rapport.
+    La virtualisation est une technologie permettant de créer des environnements informatiques
+virtuels à partir d'une seule machine physique. Apparue dans les années 1960 sur les
+mainframes d'IBM, elle avait pour objectif de partager les ressources des ordinateurs très
+coûteux.
+
+Aujourd'hui, elle est au cœur du Cloud Computing, permettant de déployer rapidement des
+serveurs, des applications ou même des réseaux virtuels. Dans le futur, l'évolution se
+poursuit avec la virtualisation légère (containers) et l’essor de l’informatique distribuée,
+facilitant la flexibilité, l’automatisation et la réduction des coûts.
 \end{abstract}
+\maketitle
 
-%%
-%%
+\tableofcontents
 
-\section{Introduction}
+\newpage
 
-%%
-%%
+\section{Histoire et Évolution de la Virtualisation}
 
-% d'autres sections
+\subsection{Définition générale de la virtualisation}
 
-%%
-%%
+La virtualisation se définit comme une technologie permettant de créer une version logique ou virtuelle d'une ressource informatique physique. Cette ressource peut inclure un serveur, un système d'exploitation, un poste de travail, de la mémoire, du stockage ou encore un réseau. L'objectif de cette technologie est de permettre à plusieurs environnements isolés de fonctionner sur une même machine physique, tout en donnant l'illusion à chaque système qu'il dispose de ses propres ressources matérielles indépendantes.
 
-\section{Conclusion}
+Cette capacité est rendue possible grâce à un logiciel dénommé hyperviseur, qui se positionne entre le matériel et les environnements virtualisés. L'hyperviseur a pour tâche de répartir et de contrôler l'accès aux ressources matérielles (processeur, mémoire vive, disque, réseau) pour chaque machine virtuelle. Il assure également l'isolation, garantissant qu'une machine virtuelle ne peut pas nuire aux autres, même en cas d'erreur ou d'attaque.
 
-%%
-%%
+Ainsi, la virtualisation offre :
 
-\bibliographystyle{plain}
-\bibliography{rapport}
+\begin{itemize}
+\item Une utilisation optimale des ressources (le matériel est exploité de manière exhaustive),
+\item Une flexibilité accrue (création, suppression ou duplication rapide de machines),
+\item Une isolation entre les environnements (sécurité renforcée),
+\item Une réduction des coûts d'acquisition, de maintenance et d'énergie.
+\end{itemize}
 
+Aujourd'hui, elle constitue une technologie fondamentale dans les infrastructures informatiques modernes, notamment dans les domaines du cloud computing et des environnements de serveurs virtualisés.
+
+\subsection{Les débuts de la virtualisation (1960–1980)}
+
+La virtualisation n'est pas un développement récent. Ses origines remontent aux années 1960, à une époque où les ordinateurs, appelés mainframes, étaient de grandes machines coûteuses principalement utilisées par des institutions gouvernementales, militaires et bancaires.
+
+L'entreprise IBM a joué un rôle essentiel à cette époque. Pour permettre à plusieurs utilisateurs de partager un ordinateur central, IBM a développé des techniques de partitionnement, consistant à diviser un système en plusieurs environnements indépendants. Chaque utilisateur pouvait ainsi travailler comme s'il disposait de son propre ordinateur.
+
+Le système IBM CP-40, et son évolution CP/CMS, a introduit la notion moderne de Machine Virtuelle (VM) : une machine virtuelle représente une copie logicielle complète d'un ordinateur physique, fonctionnant de manière isolée.
+
+À cette époque, les objectifs étaient principalement :
+
+\begin{center}
+\begin{tabular}{|c|c|c|}
+\hline
+Période & Innovations & Objectifs \\
+\hline
+1960–1980 & Mainframes IBM, partitionnement, CP/CMS & Partage ressources,multi-utilisateurs,isolation \\
+\hline
+\end{tabular}
+\end{center}
+
+La virtualisation répondait donc à la nécessité d'optimiser l'utilisation des ordinateurs, rendant leur emploi plus efficace, fiable et accessible à plusieurs utilisateurs simultanément.
+
+\subsection{la virtualisation x86 dans les années 2000}
+
+Durant les années 1980 et 1990, l'émergence de l'ordinateur personnel a temporairement diminué l'intérêt pour la virtualisation, chaque utilisateur ayant accès à sa propre machine. Cependant, au début des années 2000, les entreprises ont pris conscience d'un gaspillage massif de ressources : un serveur n'utilise souvent que 10 à 20 \% de sa puissance réelle.
+
+C'est dans ce contexte que la virtualisation a regagné en pertinence.
+
+L'entreprise VMware a développé des hyperviseurs capables de virtualiser l'architecture x86, permettant ainsi l'exécution simultanée de plusieurs systèmes d'exploitation sur un même serveur. Parallèlement, le projet Xen, issu du monde open-source, a favorisé la démocratisation de la virtualisation dans les environnements Linux.
+
+Les avantages se sont rapidement révélés :
+
+\begin{itemize}
+\item Consolidation des serveurs (réduction du nombre de machines physiques),
+\item Diminution de la consommation d'énergie et des besoins en climatisation,
+\item Réduction des coûts matériels,
+\item Déploiement rapide de nouveaux environnements.
+\end{itemize}
+
+La virtualisation s'est progressivement imposée comme une pratique standard dans les centres de données.
+
+\subsection{La virtualisation dans le Cloud Computing}
+
+À partir des années 2010, la virtualisation est devenue le fondement du Cloud Computing. Des fournisseurs tels que Amazon Web Services (AWS), Microsoft Azure et Google Cloud Platform (GCP) exploitent massivement des hyperviseurs pour proposer des ressources informatiques à la demande (IaaS : Infrastructure as a Service).
+
+Grâce à la virtualisation, il est désormais possible :
+
+\begin{itemize}
+\item De louer une machine virtuelle en quelques secondes,
+\item D'adapter la puissance en fonction des besoins (scalabilité),
+\item D'optimiser la disponibilité et la tolérance aux pannes,
+\item De réduire les coûts d'infrastructure pour les entreprises.
+\end{itemize}
+\newpage
+\section{Principe, Architecture et Technologies Actuelles de la Virtualisation}
+
+\subsection{Les Hyperviseurs (Type 1 et Type 2)}
+
+L’hyperviseur est le logiciel central qui permet la virtualisation. Il gère l’allocation des ressources matérielles (processeur, mémoire, stockage, réseau) aux machines virtuelles (VM) et garantit leur isolation.
+
+On distingue deux catégories principales :
+
+\begin{center}
+\begin{tabular}{|c|p{2cm}|c|p{2.1cm}|p{2cm}}
+\hline
+Type d’hyperviseur & Exemples & Avantages & Inconvénients \\
+\hline
+Type 1 (Bare Metal)  & VMware ESXi, Microsoft Hyper-V, Xen, Proxmox VE & Performance élevée, stabilité, sécurité & Configuration plus complexe \\
+\hline
+Type 2 (Hosted) & VirtualBox, VMware Workstation & Simple à installer et à utiliser & Moins performant, dépend de l’OS hôte \\
+\hline
+\end{tabular}
+\end{center}
+
+Type 1 : utilisé dans les entreprises et les datacenters.\\
+Type 2 : utilisé pour l’enseignement, les tests, le développement.
+
+\newpage
+\subsection{Virtualisation de Serveurs}
+
+La virtualisation de serveurs consiste à exécuter plusieurs serveurs virtuels indépendants sur une seule machine physique.
+Chaque serveur virtuel peut héberger un système d’exploitation et des applications différentes.
+
+Objectifs :
+
+\begin{itemize}
+\item Réduire le nombre de serveurs physiques
+\item Diminuer la consommation électrique et les coûts de climatisation
+\item Augmenter la fiabilité, grâce à la migration à chaud (déplacer une VM sans l’éteindre)
+\item Déployer des services rapidement
+\end{itemize}
+
+Aujourd’hui, presque tous les datacenters professionnels sont virtualisés car cela permet une gestion plus efficace des ressources.
+
+\subsection{Virtualisation de Stockage}
+
+La virtualisation de stockage consiste à regrouper plusieurs dispositifs de stockage physiques (disques internes, baies SAN, serveurs NAS) en un espace logique unique, appelé pool de stockage.
+
+Avantages :
+
+\begin{itemize}
+\item Gestion centralisée
+\item Allocation flexible de l’espace
+\item Meilleure tolérance aux pannes
+\end{itemize}
+
+Exemples de technologies :
+
+\begin{itemize}
+\item LVM (Logical Volume Manager)
+\item Ceph (stockage distribué)
+\item ZFS
+\item VMware vSAN
+\end{itemize}
+
+Cette approche simplifie l’administration et améliore la performance globale du stockage.
+
+\subsection{Virtualisation Réseau (SDN – Software Defined Networking)}
+
+Avec la virtualisation réseau, l’intelligence du réseau est détachée du matériel.
+Au lieu de configurer physiquement les routeurs et commutateurs, un contrôleur logiciel (SDN Controller) pilote la communication.
+
+Avantages :
+
+\begin{itemize}
+\item Segmentation réseau (sécurité renforcée)
+\item Adaptation dynamique au trafic
+\item Automatisation des configurations
+\end{itemize}
+
+Le SDN est indispensable dans les clouds hyperscale (AWS, GCP, Azure).
+
+\subsection{Virtualisation Applicative et Postes de Travail (VDI)}
+
+La virtualisation applicative permet d’exécuter une application dans un environnement isolé, sans installation locale.
+Exemples : Citrix Virtual Apps, Microsoft App-V.
+
+La VDI (Virtual Desktop Infrastructure) consiste à héberger des bureaux virtuels sur un serveur distant.
+L’utilisateur accède à son poste depuis n’importe quel appareil.
+
+Cas d’usage :
+
+\begin{itemize}
+\item Universités
+\item Entreprises multi-sites
+\item Centres d’appel
+\end{itemize}
+
+\subsection{Conteneurs (Docker) vs Machines Virtuelles}
+
+Les conteneurs représentent une version plus légère de la virtualisation.
+Ils utilisent le même noyau du système d’exploitation mais isolent les applications.
+
+\begin{center}
+\begin{tabular}{|c|c|c|}
+\hline
+Critère & Machine Virtuelle (VM) & Conteneur (Docker) \\
+\hline
+Virtualisation & Matériel complet (OS + noyau) & Noyau partagé \\
+\hline
+Poids & Lourd (plusieurs Go) & Léger (quelques Mo) \\
+\hline
+Démarrage & Lent (secondes à minutes) & Très rapide (millisecondes) \\
+\hline
+Isolation & Très forte & Moyenne \\
+\hline
+Usage & Multisystèmes, forte sécurité & Développement, microservices \\
+\hline
+\end{tabular}
+\end{center}
+
+Les conteneurs sont essentiels dans les applications modernes.  
+Les VM restent indispensables pour les environnements isolés.
+
+\subsection{Orchestration : Kubernetes}
+
+Lorsque des centaines de conteneurs doivent fonctionner ensemble, leur gestion manuelle devient impossible.
+C’est pourquoi Kubernetes a été créé.
+
+Rôles de Kubernetes :
+
+\begin{itemize}
+\item Déployer automatiquement les conteneurs
+\item Gérer les pannes (auto-réparation)
+\item Répartir la charge réseau
+\item Ajuster automatiquement les ressources (autoscaling)
+\item Assurer des mises à jour continues (rolling updates)
+\end{itemize}
+
+Kubernetes est aujourd’hui la colonne vertébrale du cloud moderne.
+\newpage
+\section{Avantages et Limites de la Virtualisation}
+
+\subsection{Les Avantages de la Virtualisation}
+
+La virtualisation s’est imposée dans les infrastructures modernes grâce aux nombreux bénéfices qu’elle apporte, aussi bien sur le plan technique que financier. Son adoption massive par les entreprises, les centres de données et les fournisseurs de cloud témoigne de son importance stratégique.
+
+\subsection*{a) Optimisation et Rationalisation des Ressources}
+
+Dans une infrastructure traditionnelle, chaque serveur physique exécute une seule tâche ou un seul service, ce qui conduit à une sous-utilisation des ressources matérielles (CPU, RAM), souvent limitée à seulement 10 à 20 \% de leur capacité.
+
+La virtualisation permet de mutualiser ces ressources en hébergeant plusieurs machines virtuelles sur une seule machine physique, améliorant significativement le taux d’utilisation.
+
+Comme l’expliquent Rosenblum \& Garfinkel (2005), la virtualisation permet d’exploiter pleinement les capacités matérielles disponibles tout en assurant l’isolation des environnements.
+
+\subsection*{b) Réduction des Coûts (CAPEX \& OPEX)}
+
+La virtualisation permet de :
+
+\begin{itemize}
+\item Réduire le nombre de serveurs physiques à acheter (CAPEX)
+\item Diminuer la consommation électrique et le refroidissement des salles serveurs (OPEX)
+\item Simplifier la maintenance matérielle
+\end{itemize}
+
+Les entreprises peuvent ainsi réaliser des économies pouvant dépasser 40\% sur leurs coûts d’infrastructure.
+
+\subsection*{c) Flexibilité et Scalabilité}
+
+Grâce à la virtualisation, il devient possible de créer, cloner, sauvegarder ou supprimer une machine virtuelle en quelques secondes.
+
+Cela facilite :
+
+\begin{itemize}
+\item Le déploiement rapide de nouveaux services
+\item L’adaptation des ressources en fonction de la charge
+\item Les environnements de test et de développement
+\end{itemize}
+
+Ce principe est à la base du cloud computing, où les ressources sont disponibles à la demande.
+
+\subsection*{d) Isolation et Sécurité}
+
+Chaque machine virtuelle fonctionne de manière indépendante.
+
+Ainsi :
+
+\begin{itemize}
+\item Une panne sur une machine n’affecte pas les autres
+\item Un piratage reste généralement contenu dans une seule VM
+\item Les environnements peuvent être testés sans risque pour le système hôte
+\end{itemize}
+
+Selon Silberschatz \& Galvin (2018), cette isolation constitue un pilier essentiel de la sécurité des systèmes virtualisés.
+
+\subsection*{e) Haute Disponibilité et Continuité de Service}
+
+La virtualisation permet des fonctionnalités avancées telles que :
+
+\begin{itemize}
+\item La migration à chaud (Live Migration) : déplacement d’une VM d’un serveur à un autre sans l’arrêter
+\item Snapshot / sauvegarde rapide : restauration immédiate en cas de problème
+\item Répartition automatique de charge
+\end{itemize}
+
+Ces fonctionnalités renforcent la résilience des infrastructures informatiques.
+
+\subsection*{f) Standardisation et Automatisation}
+
+La virtualisation facilite :
+
+\begin{itemize}
+\item L’homogénéisation des environnements
+\item Le déploiement automatique via des scripts (Ansible, Terraform, etc.)
+\item La gestion centralisée
+\end{itemize}
+
+Ces aspects sont fondamentaux dans les architecture DevOps modernes.
+
+\subsection{Les Limites de la Virtualisation}
+
+Malgré ses nombreux avantages, la virtualisation présente certaines limites.
+
+\subsection*{a) Surcoût de Performance}
+
+La virtualisation introduit une couche intermédiaire (l’hyperviseur), ce qui peut créer une perte de performance, notamment :
+
+\begin{itemize}
+\item Sur les calculs intensifs
+\item Sur les traitements graphiques
+\item Dans les environnements en temps réel
+\end{itemize}
+
+\subsection*{b) Complexité de Gestion}
+
+Installer et administrer une infrastructure virtualisée nécessite :
+
+\begin{itemize}
+\item Des compétences spécialisées
+\item Des outils de supervision avancés
+\item Une stratégie de sécurité précise
+\end{itemize}
+
+Plus l’infrastructure est grande, plus la gestion devient complexe.
+
+\subsection*{c) Dépendance aux Logiciels et Fournisseurs}
+
+Lorsqu’une entreprise adopte une plateforme comme VMware, Hyper-V ou une solution cloud, elle devient dépendante :
+
+\begin{itemize}
+\item Des licences
+\item Des mises à jour
+\item Du support du fournisseur
+\end{itemize}
+
+Ce phénomène est appelé Vendor Lock-in.
+
+\subsection{Études de Cas d’Entreprises}
+
+\subsection*{OVHcloud}
+
+OVH utilise massivement la virtualisation pour proposer :
+
+\begin{itemize}
+\item Des serveurs cloud modulaires
+\item La réplication des données
+\item Le stockage distribué (Ceph, vRack)
+\end{itemize}
+
+La virtualisation permet à OVH de garantir flexibilité et haute disponibilité.
+
+\subsection*{Google Cloud Platform}
+
+Google a développé ses propres technologies de virtualisation basées sur KVM, puis sur les conteneurs Linux.
+
+Google est également à l’origine de Kubernetes, devenu le standard mondial de l’orchestration.
+
+Le \textit{Journal of Cloud Computing} (2019) souligne que Google a optimisé son architecture autour de la conteneurisation afin d’augmenter l’efficacité énergétique de ses datacenters.
+
+
+
+
+
+
+
+\newpage
+\section{Tendances et Futur de la Virtualisation}
+
+La virtualisation continue de se développer et de se diversifier, répondant à des besoins croissants en flexibilité, performance et automatisation, tant dans le cloud que dans les infrastructures distribuées. Les innovations récentes permettent le déploiement d'environnements virtualisés, allant des centres de données aux objets connectés. Les tendances suivantes illustrent les évolutions significatives de ce domaine.
+
+\subsection{Virtualisation dans l’Edge Computing}
+
+Le Edge Computing vise à rapprocher les ressources de calcul des utilisateurs ou des capteurs, réduisant ainsi la latence et évitant des transferts massifs de données vers le cloud. Dans ce cadre, la virtualisation facilite le déploiement rapide d'environnements isolés, sécurisés et adaptés aux dispositifs à ressources limitées.
+
+Des technologies telles qu'\textbf{AWS Firecracker} (micro-machines virtuelles) ou \textbf{KVM embarqué} sont couramment utilisées dans les passerelles IoT, les micro-serveurs ou les équipements industriels. Elles permettent également un déploiement à grande échelle et une mise à jour centralisée de milliers de nœuds distribués.
+
+\subsection{Virtualisation et Internet des Objets (IoT)}
+
+Dans le domaine de l’IoT, la virtualisation propose des solutions aux défis liés à la sécurité, à la maintenance et à la montée en charge. Elle permet d’isoler des services, de protéger les communications et de simplifier les mises à jour logicielles dans des réseaux pouvant contenir plusieurs centaines de milliers d’objets.
+
+Les principaux avantages incluent :
+\begin{itemize}
+    \item une sécurisation accrue des systèmes,
+    \item une maintenance et un déploiement simplifiés,
+    \item une gestion plus flexible permettant de s’adapter rapidement à l’augmentation du nombre d’objets.
+\end{itemize}
+
+\subsection{Cloud Hybride et Multi-Cloud}
+
+Un nombre croissant d’organisations adoptent des stratégies hybrides (alliant serveurs internes et cloud public) ou multi-cloud (recours à plusieurs fournisseurs). La virtualisation facilite la portabilité des applications entre ces environnements, que ce soit par le biais de machines virtuelles ou de conteneurs.
+
+Cela permet :
+\begin{itemize}
+    \item d'éviter une dépendance à un unique fournisseur,
+    \item de réduire les coûts d’infrastructure,
+    \item de sélectionner l'environnement le plus adapté selon les contraintes (performance, sécurité, conformité, localisation des données).
+\end{itemize}
+
+\subsection{Virtualisation et Intelligence Artificielle}
+
+L’intelligence artificielle requiert des ressources considérables, notamment en ce qui concerne le calcul sur GPU. La \textbf{virtualisation des GPU} permet de partager ces ressources coûteuses entre plusieurs utilisateurs ou applications, améliorant ainsi leur taux d’utilisation.
+
+Parallèlement, l’IA contribue à l’optimisation des infrastructures virtualisées, en permettant par exemple :
+\begin{itemize}
+    \item de prévoir les défaillances,
+    \item de réguler automatiquement la consommation énergétique,
+    \item d’adapter dynamiquement l’allocation des ressources en fonction de la charge.
+\end{itemize}
+
+\subsection{Vers des Infrastructures 100\% Logicielles (SDDC)}
+
+L’évolution naturelle de la virtualisation conduit au concept de \textbf{SDDC} (\textit{Software-Defined Data Center}). Dans ce modèle, les serveurs, le stockage, le réseau et l'orchestration sont entièrement définis et contrôlés par logiciel.
+
+\begin{center}
+\begin{tabular}{|c|c|c|}
+\hline
+\textbf{Composant} & \textbf{Virtualisation associée} & \textbf{Résultat} \\
+\hline
+Serveurs & Hyperviseur & Machines virtuelles flexibles \\
+\hline
+Applications & Conteneurs & Rapidité de déploiement, isolation \\
+\hline
+Stockage & SDS (ex : Ceph, vSAN) & Résilience et élasticité \\
+\hline
+Réseau & SDN & Contrôle centralisé \\
+\hline
+Datacenter & SDDC & Infrastructure totalement automatisée \\
+\hline
+\end{tabular}
+\end{center}
+
+Ce type d'architecture permet d'accroître l'agilité, d'accélérer les déploiements et de réduire les coûts opérationnels.
+
+La virtualisation est aujourd’hui indispensable dans les infrastructures modernes. Elle optimise les ressources, réduit les coûts, améliore la sécurité et constitue la base du cloud computing, des conteneurs et des systèmes distribués.
+\newpage
+\printbibliography
 \end{document}
