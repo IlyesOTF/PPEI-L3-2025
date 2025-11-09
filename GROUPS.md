@@ -17,6 +17,16 @@ Le groupe _Exemple_ (sous-répertoire `Exemple`) est composé de :
 
 Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
 
+## EKIP
+
+Le groupe _EKIP_ (sous-répertoire `EKIP`) est composé de :
+
+- Ilyes Ayad [ilyesotf](https://codeberg.org/ilyesotf)
+- Edris Youssef [EdrisYoussef](https://codeberg.org/EdrisYoussef)
+- Julien Gomes [JulienG](https://codeberg.org/JulienG)
+
+Nous avons traité _Les systèmes de stockage du futur basées sur l'ADN humain_
+
 ## Astra
 
 Le groupe _Astra_ (sous-répertoire `Astra`) est composé de :
@@ -218,6 +228,17 @@ le groupe _AllezLOM_ (sous répertoire `AllezLOM`) est composé de :
 
 Nous avons traité _la cybersécurité à travers la cryptographie et le hachage md5_
 
+## Poltergeist
+
+Le groupe _Poltergeist_ (sous répertoire `Poltergeist`) est composé de :
+
+- Riwan Laghsal [riwanlagh](https://codeberg.org/riwanlagh)
+- Yacine Ouilledirne [yacOu](https://codeberg.org/yacOu)
+- Ilyes Mehnana [ilyesmeh](https://codeberg.org/ilyesmeh)
+- Yassine Bakadir [yassbaka](https://codeberg.org/yassbaka)
+
+Nous avons traité _L'envers des jeux vidéos multijoueurs en ligne : ce qui se passe derrière nos parties en temps réel._
+
 ## Obsidian
 
 le groupe _Obsidian_ (sous répertoire `Obsidian`) est composé de :
@@ -227,3 +248,86 @@ le groupe _Obsidian_ (sous répertoire `Obsidian`) est composé de :
 - Foudil Hocini [foudil0](https://codeberg.org/foudil0)
 
 Nous avons traité le thème de l’Infrastructure as Code (IaC), une méthode qui permet d’automatiser et de gérer l’infrastructure informatique via des fichiers de configuration.
+
+## Groupe StackUnderflow
+
+Le groupe _StackUnderflow_ (sous-répertoire StackUnderflow) est composé de :
+
+- Rayane Aitbraham [rayanecode](https://codeberg.org/rayanecode)
+- Salah Benrabah [salah06](https://codeberg.org/salah06)
+- Meziane Nouali [MEZIANE](https://codeberg.org/MEZIANE)
+- Lina Ouallam [ouallamLina](https://codeberg.org/ouallamLina)
+- Karine Sena [karineeeeee0](https://codeberg.org/karineeeeee0)
+
+Nous avons traité la _technologie Blockchain, un système décentralisé permettant d’échanger et de stocker des données de manière sécurisée et transparente_
+
+## dernieresNouvelles
+
+Le groupe _dernieresNouvelles_ (sous répertoire `dernieresNouvelles`) est composé de :
+
+- IKHLEF CELINA [CelinaIkhlef](https://codeberg.org/CelinaIkhlef)
+- DJELLAB HAMOU [Hamou](https://codeberg.org/Hamou)
+- GALOU MOHAND LARBI [mohandgalou06](https://codeberg.org/mohandgalou06)
+- NAIT KACI ANIS [naitkaci_anis](https://codeberg.org/naitkaci_anis)
+
+Nous avons traité _l’évolution de l’informatique en 2025, en mettant l’accent sur l’intelligence artificielle et la cybersécurité, deux domaines en pleine évolution._
+
+## Vigilance
+
+Le groupe _Vigilance_ (sous-répertoire `vigilance`) est composé de :
+
+- Wissam Boulzazen [wissam_boulzazen](https://codeberg.org/wissam_boulzazen)
+- Baya Berber [Baya-Berber](https://codeberg.org/Baya-Berber)
+- Hamdis Liticia [Liticia](https://codeberg.org/Liticia)
+- Lilia Harrouche [Lilia_harrouche123](https://codeberg.org/Lilia_harrouche123)
+
+Nous avons traité _(Les dangers du phishing et comment les reconnaître)_
+
+## Automatech
+
+Le groupe _Automatech_ (sous-répertoire `Automatech`) est composé de :
+
+- Zineddine Mezeghrane [zineddine_mn](https://codeberg.org/zineddine.mn)
+- Juba Halzoun [juba_halzoun](https://codeberg.org/juba_halzoun)
+- Jeannot Rakotobe [J-Rakotob](https://codeberg.org/J-Rakotob)
+
+Nous avons traité _le thème de l’automatisation dans les entreprises modernes, qui montre comment les technologies facilitent le travail et améliorent la productivité._
+
+## Groupe ARSP
+
+Le groupe _ASRP_ (sous-répertoire `ASRP`) est composé de :
+
+- Ahmed Benammar [BenammarAhmed](https://codeberg.org/BenammarAhmed)
+- Rathissan Civaneswaran [MERUEM](https://codeberg.org/MERUEM)
+- Sriram-Easwar Pouvaradje [Sriram-easwar](https://codeberg.org/Sriram-easwar)
+
+Nous avons traité _L’histoire du système d’exploitation Linux._
+
+## Motion-Capture
+
+Le groupe _Motion-Capture_ (sous-répertoire `Motion-Capture`) est composé de :
+
+- Ninon Caristan [Ninon_Caristan](https://codeberg.org/Ninon_Caristan)
+- Ameylia Clement [Ameylia_Clt](https://codeberg.org/Ameylia_Clt)
+
+Nous avons traité _La motion capture : Un outil révolutionnant la conception audio-visuelle._
+
+## Osint
+
+Le groupe _Osint_ (sous-répertoire `Osint`) est composé de :
+
+- Matteo Soumeillan [matteo_soumeillan](https://codeberg.org/matteo_soumeillan)
+- Adam Oualla Le Menec [Adam_Oualla_Le_Menec](https://codeberg.org/Adam_Oualla_Le_Menec)
+
+Nous avons traité _L'Osint appliqué à la cybersécurité_
+
+## HSET
+
+Le groupe _HSET_ (sous-répertoire `HSET`) est composé de :
+
+- Thomas Galinier [Thomas_g](https://codeberg.org/Thomas_g)
+- Hani Hettak [hani_htk](https://codeberg.org/Hani_htk)
+- Enzo Zekhmi [EZK](https://codeberg.org/EZK)
+- Said Guermour [Said_77](https://codeberg.org/Said_77)
+
+Nous avons traité _Virtualisation Passe et Futur_
