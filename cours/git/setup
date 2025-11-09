@@ -1,0 +1,17 @@
+source ../../../../.venv/bin/activate
+
+EDIT_PY=$(realpath edit.py)
+edit_py () {
+  mkdir -p $(dirname $1)
+  python $EDIT_PY >>$1
+}
+alias edit="edit_py <<EOF"
+
+unalias cat
+unalias rm
+unalias ls
+
+export GIT_CONFIG_SYSTEM=$(pwd)/gitconfig
+alias git='git -c color.ui=always'
+
+export BAT_STYLE="plain"
