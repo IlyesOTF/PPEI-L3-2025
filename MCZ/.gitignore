@@ -1,2 +1,19 @@
+# Fichiers générés par la compilation LaTeX
 *.aux
 *.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Fichiers de Biber/BibTeX
+*.bcf
+*.run.xml
+
+# Normalement, on ignore aussi le PDF final,
+# mais votre tâche 4 demande de l'ajouter.
+# Si vous ne vouliez PAS l'ajouter, vous décommenteriez la ligne ci-dessous :
+# *.pdf
