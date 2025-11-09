@@ -83,7 +83,7 @@ Contrairement à la cryptographie symétrique, chaque individu possède deux cl�
 Alice chiffre un message avec la clé publique de Bob. Seule la clé privée de Bob peut le déchiffrer, assurant la confidentialité et la sécurité de la communication.
 
 \begin{center}
-\begin{tikzpicture}[node distance=3.5cm, auto]
+\begin{tikzpicture}[node distance=4cm, auto]
 \node (alice) [draw, rectangle] {Alice};
 \node (encrypt) [draw, rectangle, right of=alice] {Message chiffré (clé publique de Bob)};
 \node (bob) [draw, rectangle, right of=encrypt] {Bob};
@@ -91,7 +91,6 @@ Alice chiffre un message avec la clé publique de Bob. Seule la clé privée de 
 \draw[->] (encrypt) -- (bob);
 \end{tikzpicture}
 \end{center}
-
 \section{Cryptographie aujourd’hui}
 Aujourd’hui, la cryptographie se divise en deux grands domaines :  
 
