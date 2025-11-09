@@ -8,7 +8,7 @@ Lorsqu’un joueur effectue une action dans un jeu en ligne, qu'il s'agisse de t
 
 Ces paquets contiennent généralement les informations essentielles : position du joueur, direction du regard, vitesse de déplacement, ou encore état d’une arme. Une fois créés, ils sont envoyés vers un serveur afin d’être vérifiés, traités et redistribués aux autres joueurs. Ce fonctionnement permet d’éviter le chaos : sans échange constant de données, chaque joueur verrait une version différente de la partie.
 
-Le transport de ces données repose principalement sur deux protocoles réseau : TCP (Transmission Control Protocol) et UDP (User Datagram Protocol). TCP garantit la livraison exacte des informations, mais au prix d’un léger délai. À l’inverse, UDP est plus rapide, car il ne vérifie pas chaque paquet envoyé. Pour les jeux multijoueurs en temps réel, qui exigent de la rapidité, UDP est privilégié. Il vaut mieux perdre un paquet de données occasionnel qu’attendre trop longtemps une confirmation, surtout dans un jeu de tir ou de course où chaque milliseconde compte.
+Le transport de ces données repose principalement sur deux protocoles réseau : TCP (Transmission Control Protocol) et UDP (User Datagram Protocol). TCP garantit la livraison exacte des informations, mais au prix d’un léger délai. À l’inverse, UDP est plus rapide, car il ne vérifie pas chaque paquet envoyé. Pour les jeux multijoueurs en temps réel, qui exigent de la rapidité, UDP est privilégié (voir Figures~\ref{fig:figure-tcp} et \ref{fig:figure-udp}). Il vaut mieux perdre un paquet de données occasionnel qu’attendre trop longtemps une confirmation, surtout dans un jeu de tir ou de course où chaque milliseconde compte.
 
 \subsection{Le rôle des serveurs}
 
@@ -20,4 +20,18 @@ Par exemple, \textit{Counter-Strike: Global Offensive} utilise des serveurs fonc
 Mais tous les jeux ne communiquent pas de la même manière. Selon leur conception, l’architecture réseau peut changer radicalement
 
 }
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{assets/figure-tcp.png}
+    \caption{Le protocole TCP utilise un processus en trois étapes pour établir (et maintenir) une connexion entre un appareil et un serveur. Source : \url{https://www.avast.com/fr-fr/c-tcp-vs-udp-difference}}
+    \label{fig:figure-tcp}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{assets/figure-udp.png}
+    \caption{Le protocole UDP fonctionne en envoyant rapidement des données de l’expéditeur au destinataire, jusqu’à ce que le transfert soit terminé ou interrompu. Source : \url{https://www.avast.com/fr-fr/c-tcp-vs-udp-difference}}
+    \label{fig:figure-udp}
+\end{figure}
 
