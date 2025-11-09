@@ -9,7 +9,7 @@
 \usepackage{tikz}
 \usepackage{geometry}
 \usepackage{setspace}
-\usepackage{csquotes} % utile pour babel + biblatex
+\usepackage{csquotes} 
 \usepackage{hyperref}
 \usepackage{url}      
 
@@ -83,15 +83,14 @@ Contrairement à la cryptographie symétrique, chaque individu possède deux cl�
 Alice chiffre un message avec la clé publique de Bob. Seule la clé privée de Bob peut le déchiffrer, assurant la confidentialité et la sécurité de la communication.
 
 \begin{center}
-\begin{tikzpicture}[node distance=3.5cm, auto]
+\begin{tikzpicture}[node distance=4cm, auto]
 \node (alice) [draw, rectangle] {Alice};
 \node (encrypt) [draw, rectangle, right of=alice] {Message chiffré (clé publique de Bob)};
 \node (bob) [draw, rectangle, right of=encrypt] {Bob};
-\draw[->] (alice) -- (encrypt) node[midway, above]{Message clair};
+\draw[->] (alice) -- (encrypt) node[midway, above, xshift=1pt, yshift=4pt]{Message clair};
 \draw[->] (encrypt) -- (bob);
 \end{tikzpicture}
 \end{center}
-
 \section{Cryptographie aujourd’hui}
 Aujourd’hui, la cryptographie se divise en deux grands domaines :  
 
@@ -116,6 +115,22 @@ Le hachage transforme une donnée de taille variable en une \textbf{empreinte nu
 \end{itemize}
 
 Même si MD5 est vulnérable aux collisions, il illustre le rôle du hachage dans la cybersécurité moderne.
+
+\textbf{Schéma simplifié du fonctionnement du hachage :}
+\begin{center}
+\begin{tikzpicture}[node distance= 6cm, auto]
+\node (Entrée) [draw, rectangle, rounded corners] {Entrée};
+\node (encrypt) [draw, rectangle, rounded corners,  right=of Entrée, xshift=4cm] {Empreinte (128 bits)};
+\draw[->] (Entrée) -- (encrypt) node[midway, above, xshift=1pt, yshift=4pt]{Fonction de hachage};
+\end{tikzpicture}\\
+\vspace{0.5cm}
+\textbf{Exemple :}\\
+\vspace{0.2cm}
+Entrée : "Bonjour"\\
+\vspace{0.2cm}
+MD5 : d1adee7eeb04f9b0e29f5e3e2d73a8b8
+\end{center}
+
 
 \section{Applications et défis actuels}
 La cryptographie protège :  
@@ -150,4 +165,6 @@ et une ressource web illustrant les applications contemporaines de la cryptograp
 \bibliography{rapport}
 
 \end{document}
+
+
 
