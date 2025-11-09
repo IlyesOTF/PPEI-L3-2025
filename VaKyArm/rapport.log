@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.22.0 (MiKTeX 25.4) (format=lualatex 2025.10.29)  9 NOV 2025 15:28
+This is LuaHBTeX, Version 1.22.0 (MiKTeX 25.4) (format=lualatex 2025.10.29)  9 NOV 2025 16:48
  restricted system commands enabled.
 **rapport.tex
 (./rapport.tex
@@ -514,40 +514,40 @@ Package hyperref Info: Link coloring OFF on input line 17.
 <images/logo_univ.png, id=31, 1027.84pt x 516.93124pt>
 File: images/logo_univ.png Graphic file (type png)
 <use images/logo_univ.png>
-Package luatex.def Info: images/logo_univ.png  used on input line 19.
+Package luatex.def Info: images/logo_univ.png  used on input line 21.
 (luatex.def)             Requested size: 205.56436pt x 103.38441pt.
 LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 2
-4.
+6.
 
 (C:/Users/lili6/AppData/Local/Programs/MiKTeX/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OML+lmm on input line 2
-4.
+6.
 
 (C:/Users/lili6/AppData/Local/Programs/MiKTeX/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
-24.
+26.
 
 (C:/Users/lili6/AppData/Local/Programs/MiKTeX/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-24.
+26.
 
 (C:/Users/lili6/AppData/Local/Programs/MiKTeX/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 24.
+(Font)              <12> on input line 26.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 24.
+(Font)              <8> on input line 26.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 24.
+(Font)              <6> on input line 26.
 
-Overfull \hbox (13.45221pt too wide) in paragraph at lines 24--24
+Overfull \hbox (13.45221pt too wide) in paragraph at lines 26--26
  [][] 
  []
 
@@ -567,19 +567,40 @@ univ.png>]
 <images/ken_dennis.jpg, id=53, 298.716pt x 193.6836pt>
 File: images/ken_dennis.jpg Graphic file (type jpg)
 <use images/ken_dennis.jpg>
-Package luatex.def Info: images/ken_dennis.jpg  used on input line 47.
+Package luatex.def Info: images/ken_dennis.jpg  used on input line 49.
 (luatex.def)             Requested size: 149.35762pt x 96.84155pt.
 
 
 [2<./images/ken_dennis.jpg>]
-Overfull \hbox (10.02231pt too wide) in paragraph at lines 94--96
+Overfull \hbox (10.02231pt too wide) in paragraph at lines 96--98
 \TU/lmr/m/n/10.95 On peut ci-ter l’en-semble des lan-gages ”C”, comme le 
 C++ , le C# , l’Objective-
  []
 
 
 
-[3] (./rapport.bbl)
+[3] (./rapport.bbl
+Underfull \hbox (badness 3514) in paragraph at lines 4--7
+\TU/lmr/m/n/10.95 Dis-po-nible via []$\TU/lmtt/m/n/10.95 https://archive.wikiwix
+.com/cache/index2.php?
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4--7
+\TU/lmtt/m/n/10.95 url=http%3A%2F%2Fcm.bell-[]labs.com%2Fwho%2Fdmr%2Fhist.html#
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 9--12
+[]$\TU/lmtt/m/n/10.95 https://archive.wikiwix.com/cache/index2.php?url=http%3A%
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 9--12
+\TU/lmtt/m/n/10.95 2F%2Fcm.bell-[]labs.com%2Fwho%2Fdmr%2Fhist.html#federation=
+ []
+
+)
 
 [4] (./rapport.aux)
  ***********
@@ -591,27 +612,28 @@ Package rerunfilecheck Info: File `rapport.out' has not changed.
 )
 
 Here is how much of LuaTeX's memory you used:
- 13098 strings out of 476290
+ 13102 strings out of 476290
  100000,794899 words of node,token memory allocated
- 640 words of node memory still in use:
-   4 hlist, 1 vlist, 1 rule, 12 glue, 3 kern, 1 penalty, 2 glyph, 43 attribute, 
-59 glue_spec, 10 attribute_list, 1 write nodes
-   avail lists: 2:816,3:205,4:17,5:304,6:49,7:6850,8:1,9:299,10:11,11:568
- 35070 multiletter control sequences out of 65536+600000
- 39 fonts using 3014247 bytes
+ 712 words of node memory still in use:
+   4 hlist, 1 vlist, 1 rule, 12 glue, 3 kern, 1 penalty, 2 glyph, 63 attribute, 
+59 glue_spec, 14 attribute_list, 1 write, 4 pdf_action nodes
+   avail lists: 2:832,3:297,4:17,5:304,6:45,7:6850,8:141,9:299,10:15,11:568
+ 35074 multiletter control sequences out of 65536+600000
+ 40 fonts using 3140399 bytes
  73i,7n,75p,697b,351s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/users/lili6/appdata/local/programs/miktex/fonts/opentype/public/lm/lmroman10
 -italic.otf><c:/users/lili6/appdata/local/programs/miktex/fonts/opentype/public/
-lm/lmromancaps10-regular.otf><c:/users/lili6/appdata/local/programs/miktex/fonts
-/opentype/public/lm/lmroman12-bold.otf><c:/users/lili6/appdata/local/programs/mi
-ktex/fonts/opentype/public/lm/lmroman10-regular.otf><c:/users/lili6/appdata/loca
-l/programs/miktex/fonts/opentype/public/lm/lmroman10-bold.otf><c:/users/lili6/ap
-pdata/local/programs/miktex/fonts/opentype/public/lm/lmroman12-regular.otf><c:/u
-sers/lili6/appdata/local/programs/miktex/fonts/opentype/public/lm/lmroman17-regu
-lar.otf>
-Output written on rapport.pdf (4 pages, 153532 bytes).
+lm/lmmono10-regular.otf><c:/users/lili6/appdata/local/programs/miktex/fonts/open
+type/public/lm/lmromancaps10-regular.otf><c:/users/lili6/appdata/local/programs/
+miktex/fonts/opentype/public/lm/lmroman12-bold.otf><c:/users/lili6/appdata/local
+/programs/miktex/fonts/opentype/public/lm/lmroman10-regular.otf><c:/users/lili6/
+appdata/local/programs/miktex/fonts/opentype/public/lm/lmroman10-bold.otf><c:/us
+ers/lili6/appdata/local/programs/miktex/fonts/opentype/public/lm/lmroman12-regul
+ar.otf><c:/users/lili6/appdata/local/programs/miktex/fonts/opentype/public/lm/lm
+roman17-regular.otf>
+Output written on rapport.pdf (4 pages, 163351 bytes).
 
-PDF statistics: 133 PDF objects out of 1000 (max. 8388607)
+PDF statistics: 152 PDF objects out of 1000 (max. 8388607)
  23 named destinations out of 1000 (max. 131072)
  57 words of extra memory for PDF output out of 10000 (max. 100000000)
 
