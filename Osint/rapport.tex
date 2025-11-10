@@ -6,6 +6,7 @@
 \usepackage{tcolorbox}
 \usepackage{listings}
 \usepackage{xcolor}
+\usepackage{hyperref} 
 
 \lstset{ %% permet de mettre en forme le cadre du code
   basicstyle=\ttfamily\small,
@@ -22,6 +23,7 @@
 }
 \renewcommand{\lstlistingname}{Code}
 
+
 \title{\textbf{Introduction à l'OSINT}}
 \author{Osint : Mattéo Soumeillan, Adam Oualla Le Menec}
 \date{Année universitaire : 2025/2026}
@@ -29,18 +31,23 @@
 \begin{document}
 
 \maketitle
+\begin{figure}[h]
+ \centering
+\includegraphics[width=4cm,keepaspectratio=true]{ueve}
+\end{figure}
 
 \begin{abstract}
   L’OSINT (\textit{Open Source Intelligence}) consiste à collecter, analyser et exploiter des informations publiques afin de produire un renseignement exploitable. Ce rapport présente les fondements informatiques de l’OSINT, des outils et une méthodologie, puis montre des applications concrètes de ce domaine pour enfin mettre en perspective ses usages dans trois parcours universitaires : MIAGE, CILS et ASR.
 \end{abstract}
 
-
 \def\contentsname{Sommaire}
 \tableofcontents
+
 \newpage
 
 \section{Introduction}
-L'OSINT (\textit{Open Source Intelligence}), ou ROSO (\textit{ Renseignement d'Origine Sources Ouvertes}) est une méthode de renseignement utilisant les diverses sources d'information publiques. Cela consiste à collecter, analyser et exploiter des données qui proviennent de sources ouvertes : sites web, réseaux sociaux, publications officielles, images satellites, etc. 
+L'OSINT (\textit{Open Source Intelligence}), ou ROSO (\textit{ Renseignement d'Origine Sources Ouvertes}) \cite{def}est une méthode de renseignement utilisant les diverses sources d'information publiques. Cela consiste à collecter, analyser et exploiter des données qui proviennent de sources ouvertes : sites web, réseaux sociaux, publications officielles, images satellites, etc. 
+
 
 Ces informations sont obtenues : 
 \begin{itemize}
@@ -55,7 +62,7 @@ l'analyse de tablettes d'argile servant l'administration et la stratégie d'Etat
 A partir du XIX\textsuperscript{e} siècle et tout au long du XX\textsuperscript{e} siècle, l'usage des sources ouvertes s'est structuré et normalisé, notamment
 durant les conflits mondiaux grâce à l'usage des journaux et de la radio exploités par le renseignement.
 Mais c'est surtout durant la guerre froide et l'arrivée d'Internet que l'OSINT s'est démocratisée, avec l'apparition de l"\textit{OSINT
-citoyen}", avec des informations disponibles en ligne et sur les réseaux sociaux.
+citoyen}", avec des informations disponibles en ligne et sur les réseaux sociaux.\cite{OSINTArticle}
 
 
 \section{Les grandes étapes d’une démarche OSINT}
@@ -68,7 +75,7 @@ Les sources d'informations publiques peuvent provenir de différents flux d'info
 \item \textbf{Données gouvernementales publiques} : rapports, budgets, auditions, conférences de presse;
 \item \textbf{Publications professionnelles et académiques} : revues scientifiques, thèses, documents publics;
 \item \textbf{Données économiques, industrielles et géospatiales} : imagerie satellite, évaluations financières, bases de données;
-\item \textbf{Documents techniques} : brevets, document de travail, documents commerciaux.
+\item \textbf{Documents techniques} : brevets, document de travail, documents commerciaux.\cite{USIC}
 \end{itemize}
 
 Ces sources peuvent parfois s'articuler avec d'autres types de renseignement, comme l'HUMINT \footnote{Renseignement d'Origine Humaine} qui utilise des sources non clandestines.
@@ -86,9 +93,9 @@ Le processus OSINT suit un cycle précis :
 
 \subsection{Cadre juridique}
 
-L'utilisation des techniques d'OSINT est totalement légale mais attention : ce n'est pas parce qu'une donnée personnelle est publique qu'elle vous autorise à la réutiliser pour n'importe quelle finalité. La collecte et l'usage d'informations en ligne sont strictement encadrés par la loi, afin de garantir la protection des données personnelles et la vie privée. Faites-en bon usage !
+L'utilisation des techniques d'OSINT est totalement légale mais attention : ce n'est pas parce qu'une donnée personnelle est publique qu'elle vous autorise à la réutiliser pour n'importe quelle finalité. La collecte et l'usage d'informations en ligne sont strictement encadrés par la loi, afin de garantir la protection des données personnelles et la vie privée. Faites-en bon usage ! \cite{droit}
 \begin{tcolorbox}[colback=red!5!white,colframe=red!50!black,title=Article 223-1-1 du Code pénal]
-\textit{Le fait de révéler, de diffuser ou de transmettre, par quelque moyen que ce soit, des informations relatives à la vie privée, familiale ou professionnelle d'une personne permettant de l'identifier ou de la localiser aux fins de l'exposer ou d'exposer les membres de sa famille à un risque direct d'atteinte à la personne ou aux biens que l'auteur ne pouvait ignorer est puni de trois ans d'emprisonnement et de 45 000 euros d'amende.}
+\textit{Le fait de révéler, de diffuser ou de transmettre, par quelque moyen que ce soit, des informations relatives à la vie privée, familiale ou professionnelle d'une personne permettant de l'identifier ou de la localiser aux fins de l'exposer ou d'exposer les membres de sa famille à un risque direct d'atteinte à la personne ou aux biens que l'auteur ne pouvait ignorer est puni de trois ans d'emprisonnement et de 45 000 euros d'amende.\cite{codepenal}}
 \end{tcolorbox}
 
 \section{Outils et dimension informatique}
@@ -140,7 +147,7 @@ for title in soup.find_all("h3")[:10]:
 \item \textbf{WEBINT} (Web Intelligence) : exploration de données sur le web;
 \item \textbf{GEOINT} (Geospatial Intelligence) : analyse d'informations géographiques et satellites;
 \item \textbf{IMINT} (Imagery Intelligence) : analyse d'images et  de vidéos;
-\item \textbf{CYBINT} (Cyber Intelligence) : veille et analyse des cybermenaces sur le dark web.
+\item \textbf{CYBINT} (Cyber Intelligence) : veille et analyse des cybermenaces sur le dark web.\cite{OSINTVersailles}
 \end{itemize}
 
 \subsection{Domaines}
@@ -154,6 +161,9 @@ for title in soup.find_all("h3")[:10]:
 
 
 \section{Lien avec les parcours universitaires}
+
+
+
 
 \subsection{MIAGE - Méthodes Informatiques Appliquées à la Gestion des Entreprises}
 
