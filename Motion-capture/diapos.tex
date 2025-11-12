@@ -1,28 +1,232 @@
 \documentclass[aspectratio=169]{beamer}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\usepackage[french]{babel}    
+\usepackage[T1]{fontenc}      
+\usepackage[utf8]{inputenc}   
 \usepackage{graphicx}
+\usetheme{Boadilla}
 
-%%
-%%
 
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+
+\title{La motion capture : Un outil révolutionnant la conception audiovisuelle.}
+\author{CARISTAN Ninon-CLEMENT Ameylia}
+\institute{Motion-Capture}
+\date{2025--2026}
+
+\titlegraphic{%
+  \vspace{0.5em}%
+  \hfill% 
+  \includegraphics[height=1.8cm,keepaspectratio]{Logo_univ.png}%
+}
+
+\setbeamertemplate{footline}{%
+  \leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.45\paperwidth,ht=2.5ex,dp=1ex,left]{author in head/foot}%
+      \hspace{1em}\scriptsize\insertshortauthor
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.15\paperwidth,ht=2.5ex,dp=1ex,center]{title in head/foot}%
+      \scriptsize\textbf{Motion-capture}
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.40\paperwidth,ht=2.5ex,dp=1ex,right]{date in head/foot}%
+      \scriptsize\insertdate\hspace{1em}
+    \end{beamercolorbox}%
+  }%
+}
 
 \begin{document}
 
-%%
-%%
+
 
 \begin{frame}
   \titlepage
 \end{frame}
 
-%%
-%%
+%-----Sommaire-----%
 
+\section*{Sommaire}
+\begin{frame}{Sommaire}
+  {\color{blue}\rule{\textwidth}{1pt}}
+  \tableofcontents[sectionstyle = show,subsectionstyle = shaded/hide]
+\end{frame}
+\setcounter{section}{0}
+
+\AtBeginSection[]{
+  \begin{frame}{Partie : \thesection{} - \insertsection}
+  {\color{blue}\rule{\textwidth}{1pt}}
+  \tableofcontents[
+    currentsection,
+    currentsubsection,
+    sectionstyle = show/shaded
+    ]
+  \end{frame}
+}
+
+
+%----Sections et sous-sections----%
+\section{Introduction}
+
+\begin{frame}{Introduction : Définition de la motion capture}
+  {\color{blue}\rule{\textwidth}{1pt}}
+  \begin{columns}
+  \column{0.6\textwidth}
+        La motion capture est un procédé artistique et technologique qui vise à aider au réalisme des mouvements d'éléments en 3D au sein d'animation ou de simulations, par la pose de capteurs sur des comédiens.
+  \column{0.4\textwidth}
+  \includegraphics[width=0.95\linewidth]{motion_capture_Intro.png}
+  \end{columns}
+\end{frame}
+
+\section{L'histoire de la motion capture}
+
+\begin{frame}{L'histoire de la motion capture : de la rotoscopie à la motion capture}
+  {\color{blue}\rule{\textwidth}{1pt}}
+  \begin{center}
+  \textbf{La motion capture se présente en une forme améliorée de la rotoscopie.} 
+
+  \vspace{0.5cm}
+
+  L'amélioration de la rotoscopie : Absence de réalisation de multiple dessins
+  \end{center}
+\end{frame}
+
+\begin{frame}{L'histoire de la motion capture : les débuts de la motion capture}
+  {\color{blue}\rule{\textwidth}{1pt}}
+  \begin{columns}
+  \column{0.4\textwidth}
+
+  \vspace{0.3cm}
+
+  \includegraphics[width=\linewidth]{motion-capture-human.png}
+
+  \vspace{0.5cm}
+
+  \includegraphics[width=\linewidth]{motion-capture-animal.png}
+  \column{0.6\textwidth}
+  La motion capture a été créée dans les années 70 notamment pour la science et l'armée. 
+  Les sciences biomédicales utilisaient la motion capture pour l'analyse de mouvements d'êtres vivants afin de faire progresser la compréhension du mouvements des êtres vivants.
+  \end{columns}
+\end{frame}
+
+\begin{frame}{L'histoire de la motion capture : les débuts de la motion capture}
+  {\color{blue}\rule{\textwidth}{1pt}}
+  \begin{columns}[T]
+  \column{0.5\textwidth}
+  Par la suite, la motion capture est utilisée dans d'autres domaines, tel que, le cinéma et les films d'animation.
+
+  \vspace{0.5cm}
+
+  \begin{itemize}
+    \item Gollum - Le Seigneur des Anneaux
+    \item Jar Jar Binks - Starwars
+    \item Final Fantasy : Les Créatures de l'esprit
+    \item La Momie - Stenven Sommers
+    \item Le Pôle Express
+  \end{itemize}
+
+  \column{0.28\textwidth}
+  \centering
+  \begin{minipage}{0.48\linewidth}
+    \includegraphics[width=\linewidth]{motion-capture-gollum.png}\\[0.2cm]
+    \includegraphics[width=\linewidth]{motion-capture-poleexpress.png}
+  \end{minipage}
+  \hfill
+  \begin{minipage}{0.48\linewidth}
+    \includegraphics[width=\linewidth]{motion-capture-jarjar.png}\\[0.2cm]
+    \includegraphics[width=\linewidth]{motion-capture-momie.png}
+  \end{minipage}
+  \end{columns}
+\end{frame}
+
+\section{Fonctionnement de la motion capture}
+
+\begin{frame}{Fonctionnement de la motion capture}
+  {\color{blue}\rule{\textwidth}{1pt}}
+  La motion capture peut être utilisée de différentes manières : 
+
+  \vspace{0.3cm}
+
+  \begin{itemize}
+    \item \underline{Par des potentiomètres :} potentiomètres placés sur un exosquellette.
+    \item \underline{Par des traceurs optiques :} traceurs optiques lumineux ou réfléchissants posés sur une combinaison.
+  \end{itemize}
+
+  \vspace{0.2cm}
+
+  Pour la réalisation de la triologie Arthur et les minimoys : dernière méthode utilisant seulement des caméras.
+
+  \vspace{0.2cm}
+
+  \underline{Difficultés des deux dernières méthodes :} qualité de prise de vidéo, les animateurs doivent donc combler les déficits. Cependant cette difficultés est corrigée par la mise en place de nouvelles caméras d'une qualité extrêmement élevée.
+\end{frame}
+
+\begin{frame}{Fonctionnement de la motion capture : évolutions}
+  {\color{blue}\rule{\textwidth}{1pt}}
+  \begin{columns}
+  \column{0.5\textwidth}
+  La motion capture a connu de nombreuses évolutions. 
+  Notamment avec la performance capture permettant de capter les mouvements des joues, lèvres, yeux ainsi que ceux des sourcils.
+
+ \vspace{0.4cm}
+
+  Plus récemment, la motion capture à pu être utilisée pour des scènes filmées sous l'eau. C'est le créateur du film Avatar qui a crée une nouvelle technologique permettant de pallier ces problèmes.
+  
+  \column{0.5\textwidth}
+
+  \vspace{0.1cm}
+
+  \includegraphics[width=0.95\linewidth]{motion-capture-avatar-expr.png}
+
+  \vspace{0.1cm}
+
+  \includegraphics[width=0.95\linewidth]{motion-capture-avatar-eau.png}
+  \end{columns}
+\end{frame}
+
+\section{Applications de la motion capture}
+
+\begin{frame}{Applications de la motion capture : Cinéma et jeux vidéo\dots}
+  {\color{blue}\rule{\textwidth}{1pt}}
+  \begin{columns}[T]
+  \column{0.5\textwidth}
+  La motion capture est principalement utilisée dans le cinéma et les jeux vidéo ainsi que dans d'autres domaines : 
+
+  \vspace{0.8cm}
+
+  \begin{itemize}
+    \item Cinéma : Avatar.
+    \item Jeux vidéo : Assassin's Creed.
+    \item Concerts : Hastune Miku et Gorillaz.
+  \end{itemize}
+  \column{0.30\textwidth}
+  \centering
+  \begin{minipage}{0.48\linewidth}
+    \includegraphics[width=\linewidth]{motion-capture-gr-exe.png}\\[0.2cm]
+    \includegraphics[width=\linewidth]{motion-capture-HM-exe.png}
+  \end{minipage}
+  \hfill
+  \begin{minipage}{0.48\linewidth}
+    \includegraphics[width=\linewidth]{motion-capture-AC-exe.png}\\[0.2cm]
+    \includegraphics[width=\linewidth]{motion-capture-avatar-exe.png}
+  \end{minipage}
+  \end{columns}
+\end{frame}
+
+\section{Conclusion}
+\begin{frame}{Conclusion}
+  {\color{blue}\rule{\textwidth}{1pt}}
+  La motion capture tranforme le processus d'animation, permettant de capturer les mouvements d'acteurs réels sur des modèles 3D.
+
+  \vspace{0.5cm}
+
+\underline{Avantages :}
+\begin{itemize}
+  \item Réduction du travail manuel plan par plan
+  \item Gain de temps dans la production
+  \item Réalisme et fluidité des mouvements
+\end{itemize}
+
+  \vspace{0.3cm}
+
+  Une technologie qui continue de repousser les limites de la créativité dans le divertissement et au-délà.
+\end{frame}
 \end{document}
