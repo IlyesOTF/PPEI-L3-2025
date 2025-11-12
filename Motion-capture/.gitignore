@@ -10,3 +10,5 @@
 *.snm
 *.toc
 *.png
+*.synctex.gz
+*.txt
