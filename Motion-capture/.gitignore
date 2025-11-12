@@ -1,0 +1,12 @@
+*.aux
+*.log
+*.bbl
+*.log
+*.blg
+*.fdb_latexmk
+*.fls
+*.nav
+*.out
+*.snm
+*.toc
+*.png
