@@ -1,0 +1,133 @@
+\documentclass[xcolor=dvipsnames,11pt]{beamer}
+
+\usepackage[francais]{babel}
+\usepackage[no-math]{fontspec}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{float}
+\usepackage[table]{xcolor}
+
+\title{Le cycle de développement logiciel : le modèle en cascade}
+\author{Métus Gbogbohoundada, Youssef Kassou, Abdelmalik Mezaour}
+\institute{Université Évry Paris-Saclay}
+\date{24 Novembre 2025}
+
+\begin{document}
+
+\frame{\titlepage}
+
+\begin{frame}{Plan de la présentation}
+\tableofcontents
+\end{frame}
+
+\section{Introduction}
+\begin{frame}{Introduction}
+\begin{itemize}
+    \item Le développement logiciel : processus complexe nécessitant méthode et rigueur.
+    \item Le \textbf{modèle en cascade} : première formalisation claire du cycle de développement.
+    \item Succession de phases séquentielles, sans retour en arrière.
+    \item Référence historique et pédagogique.
+\end{itemize}
+\end{frame}
+
+\section{Historique}
+\begin{frame}{Historique du modèle en cascade}
+\begin{itemize}
+    \item Bases dans les années 1950 avec Herbert D. Benington.
+    \item Description formelle : Winston W. Royce, 1970.
+    \item Première structuration claire des phases de développement.
+\end{itemize}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.7\textwidth]{diapos.nav.png}
+\caption{Modèle en cascade}
+\end{figure}
+\end{frame}
+
+\section{Phases principales}
+\begin{frame}{Analyse des besoins}
+\begin{itemize}
+    \item Recueil, clarification et formalisation des besoins.
+    \item Rédaction du cahier des charges.
+    \item Toute ambiguïté peut engendrer des erreurs coûteuses.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Conception}
+\begin{itemize}
+    \item Traduction des besoins en architecture technique.
+    \item Définition des modules, interfaces et flux d’information.
+    \item Deux niveaux :
+        \begin{itemize}
+            \item Conception générale : architecture globale.
+            \item Conception détaillée : fonctionnement interne des modules.
+        \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Implémentation et tests}
+\begin{itemize}
+    \item \textbf{Implémentation} : codage et intégration des modules.
+    \item \textbf{Tests et validation} :
+        \begin{itemize}
+            \item Unitaires, intégration, système.
+            \item Vérification de la conformité au cahier des charges.
+        \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Déploiement et maintenance}
+\begin{itemize}
+    \item Livraison et mise en exploitation.
+    \item Maintenance corrective, adaptative et évolutive.
+    \item Étape continue souvent la plus longue.
+\end{itemize}
+\end{frame}
+
+\section{Avantages et limites}
+\begin{frame}{Avantages}
+\begin{itemize}
+    \item Planification claire et suivi rigoureux.
+    \item Documentation complète.
+    \item Répartition nette des responsabilités.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Limites}
+\begin{itemize}
+    \item Difficile de revenir en arrière.
+    \item Faible implication du client.
+    \item Long délai avant un prototype.
+\end{itemize}
+\end{frame}
+
+\section{Comparaison avec les modèles modernes}
+\begin{table}[H]
+\centering
+\rowcolors{2}{gray!10}{white}
+\begin{tabular}{>{\bfseries}m{4cm} m{2.8cm} m{2.9cm}}
+\toprule
+Critère & Modèle en cascade & Modèles modernes (Itératif, Agile, V) \\
+\midrule
+Cycle de développement & Linéaire, séquentiel & Cyclique, itératif, avec sprints \\
+Flexibilité & Faible & Forte \\
+Implication du client & Début seulement & Continue \\
+Documentation & Très détaillée & Souvent minimale \\
+Livraison du produit & En fin de cycle & Partielle et fréquente \\
+\bottomrule
+\end{tabular}
+\caption{Comparaison entre le modèle en cascade et les modèles modernes}
+\end{table}
+
+
+\section{Conclusion}
+\begin{frame}{Conclusion}
+\begin{itemize}
+    \item Modèle en cascade : étape clé dans la formalisation du développement logiciel.
+    \item Rigoureux et clair : outil pédagogique indispensable.
+    \item Supplanté aujourd’hui par des méthodes plus adaptatives.
+\end{itemize}
+\end{frame}
+
+\end{document}
