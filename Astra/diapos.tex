@@ -1,28 +1,182 @@
-\documentclass[aspectratio=169]{beamer}
+\documentclass{beamer}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\usetheme{Madrid}
+\usecolortheme{default}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage[utf8]{inputenc}
 \usepackage{graphicx}
+\usepackage{hyperref}
 
-%%
-%%
+\title[L’IA : usages et perspectives]{\textbf{L’intelligence artificielle : usages actuels et perspectives futures}}
+\author[Équipe Astra]{\textbf{Astra:}\\
+  Oumou Bailo BARRY \\ Mohamed Fazul RAISSA \\ Abdoulaye SOW \\ Moufid ADISSA \\ Ahmed DELHOUM}
+\date{}  % La date ne s'affiche pas
 
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
 
 \begin{document}
 
-%%
-%%
-
+% =====================================
 \begin{frame}
   \titlepage
+  \centering
+  \includegraphics[width=0.3\textwidth]{images/logo-univ-evry.png}
+\end{frame}
+\date{13 novembre 2025}
+% =====================================
+\begin{frame}{Plan}
+\tableofcontents 
+\end{frame} 
+
+\section{Introduction}
+\begin{frame}{\Large Quand la science-fiction devient réalité}
+\begin{columns}[T] % alignement en haut
+    \column{\textwidth}
+        \begin{block}{\textbf{L’intelligence artificielle, c’est…}}
+            La capacité des machines à \textbf{apprendre}, \textbf{raisonner} et \textbf{comprendre} comme un humain.
+        \end{block}
+\end{columns}
+        \vspace{0.3cm}
+        \begin{itemize}
+            \item Voitures qui se conduisent toutes seules
+            \item Robots qui soignent les malades
+            \item IA qui comprend vos émotions et dialogue avec vous
+        \end{itemize}
+        \begin{figure}
+           \centering
+        \includegraphics[width=0.5\textwidth]{images/cerveauAI.jpg}
+        {\tiny \\Source: auteur inconnu, via \href{https://www.sharing.agency/7-outils-ia-a-connaitre-absolument-pour-votre-site-internet/}{sharing.agency}}
+
+        \end{figure}
 \end{frame}
 
-%%
-%%
+
+
+\section{Évolution récente} 
+\begin{frame}{\Large De la machine au cerveau numérique }
+
+\begin{itemize}
+  \item \textbf{Années 1950 — L’idée naît :}  
+  Alan Turing se demande si une machine peut penser.  
+ 
+
+  \item \textbf{1960–1980 — Premiers pas et désillusions :}  
+  Apparition d’\textbf{ELIZA} (1966), premier chatbot.   
+  Mais les limites techniques provoquent le premier « hiver de l’IA ».
+
+  \item \textbf{1990–2010 — Le réveil :}  
+  En 1997, \textbf{Deep Blue} bat Kasparov : la machine dépasse l’homme sur un jeu stratégique.  
+
+  \item \textbf{Depuis 2010 — La révolution du Deep Learning :}  
+  Les machines apprennent seules à partir de milliards de données.  
+  \textbf{Watson}, \textbf{AlphaGo}, \textbf{GPT} marquent une nouvelle ère :  
+  l’IA devient un \textbf{cerveau numérique collectif}, capable de créer et raisonner.
+\end{itemize}
+
+\end{frame}
+
+% =====================================
+\section{Usages actuels de l'IA}
+\begin{frame}{Usages actuels de l’IA}
+  \begin{columns}
+    \column{0.5\textwidth}
+      \textbf{Santé} : diagnostic, imagerie \\
+      \textbf{Finance} : fraude, prévisions \\
+      \textbf{Éducation} : tuteurs virtuels
+    \column{0.5\textwidth}
+      \textbf{Industrie} : maintenance prédictive, robotisation \\
+      \textbf{Environnement} : suivi, optimisation \\
+      \textbf{Médias} : création de contenu
+  \end{columns}
+
+  \vspace{0.3cm}
+
+  \begin{figure}
+      \centering
+      \includegraphics[width=0.75\textwidth]{images/usagesIA.jpg}
+\vfill
+{\tiny Source : 
+\href{https://espaces-numeriques.org/observatoire-des-usages-de-lia/}{espaces-numeriques.org}}
+  \end{figure}
+\end{frame}
+
+
+% =====================================
+\section{Technologies émergentes}
+\begin{frame}{\Large Les machines qui voient, parlent et ressentent}
+
+\textbf{Technologies émergentes de l’IA :}
+
+\begin{itemize}
+  \item \textbf{Vision} : les machines voient grâce à la vision par ordinateur.
+  \item \textbf{Ouïe} : reconnaissance vocale pour comprendre le langage humain.
+  \item \textbf{Parole} : traitement du langage naturel pour répondre ou dialoguer.
+  \item \textbf{Émotions} : IA émotionnelle capable de détecter tristesse, colère ou joie.
+  \item \textbf{Robots empathiques} : comme \textit{Pepper}, qui peuvent sourire ou compatir.
+\end{itemize}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.4\textwidth]{images/pepper-robot.png} % Image du robot Pepper
+   {\tiny \\Source : Loïc Becquet, via 
+\href{https://lespritsorcier.org/blogs-membres/1573/}{lespritsorcier.org}}
+\end{figure}
+\end{frame}
+
+% =====================================
+\section{Impact sur la société}
+\begin{frame}{Impact sur la société -- Entre fascination et inquiétude}
+  \begin{itemize}
+    \item L’IA transforme le monde : crée de nouveaux emplois mais en supprime aussi.
+    \item Elle simplifie nos vies, mais peut rendre dépendant.
+    \item Questions fondamentales :
+    \begin{itemize}
+        \item Si une machine pense, qu’est-ce qu’être humain ?
+        \item Si une IA écrit une œuvre, à qui appartient-elle ?
+    \end{itemize}
+    \item Gouvernements en action : régulations pour éviter les abus.
+    \item Exemple : l’Europe a adopté une loi sur l’IA en 2024 pour protéger la vie privée.
+    \item Mais l’IA avance plus vite que les lois.
+\end{itemize}
+\end{frame}
+
+% =====================================
+\section{Perspectives futures}
+\begin{frame}{\Large Les perspectives futures de l’IA}
+
+\begin{itemize}
+    \item \textbf{IA accessible à tous} : chacun pourra bientôt créer sa propre IA, même sans programmer.
+    \item \textbf{IA multimodale} : compréhension de la voix, du texte, des images, de la vidéo et des émotions.
+    \item \textbf{IA verte} : modèles plus rapides, moins énergivores et plus écologiques (ex. BitNet, IA quantiques).
+    \item \textbf{IA agentique} : les IA agiront de manière autonome, planifiant et accomplissant des tâches.
+    \item \textbf{Project Astra} : assistant universel en développement par Google DeepMind :
+    \begin{itemize}
+        \item voit, entend, comprend et garde la mémoire du contexte
+        \item parle plusieurs langues et interagit avec différents appareils
+        \item prototype symbolisant le futur de l’IA intégrée au quotidien
+    \end{itemize}
+\end{itemize}
+
+\end{frame}
+
+
+% =====================================
+\section{Conclusion}
+\begin{frame}{Conclusion}
+  \begin{block}{Bilan}
+    \begin{itemize}
+      \item L’intelligence artificielle est un moteur majeur d’innovation et de transformation.
+      \item Ses enjeux : éthique, sécurité, contrôle humain.
+      \item L’enjeu clé : maintenir un équilibre entre progrès technologique et valeurs humaines.
+    \end{itemize}
+  \end{block}
+
+  \vspace{0.5cm}
+
+  \begin{block}{Ouverture}
+    \centering
+    {\large\itshape Jusqu’où serons-nous prêts à laisser l’IA façonner notre monde ?}
+  \end{block}
+\end{frame}
 
 \end{document}
