@@ -1,0 +1,109 @@
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{graphicx}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
+\usepackage[no-math]{fontspec}
+\usepackage[french]{babel}
+\usepackage{hyperref}
+%%
+%%
+
+\title{Le Langage C}
+\author{VaKyArm: Valentin Dauge, Kylian Rigault, Armand Pluvinet-Viaene}
+\date{2025/2026}
+
+\begin{document}
+
+%%Logo de l'université
+\begin{figure}[t]
+	\includegraphics[scale=0.2]{images/logo_univ.png}
+\end{figure}
+
+
+\maketitle
+
+
+\begin{abstract}
+Nous avons parlé du langage C, en évoquant son histoire et les raisons de sa création; ses caractéristiques; ce pour quoi est utilisé le langage C aujourd'hui; son héritage, c'est à dire les marques qu'a pu laisser ce langage dans le monde de l'informatique; et ce que l'on peut attendre du C à l'avenir.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+%%On marque dans chaque section le texte du rapport (on peut créer des
+%%sous-sections si nécessaire)
+
+\section{L'histoire du langage}
+\subsection{UNIX}
+En 1969, les laboratoires Bell se retirent du projet Multics visant à développer un système d'exploitation du même nom, le jugeant cher et peu efficace pour leurs besoins. Suite à cet évènement, deux informaticiens travaillant sur ce projet, Dennis Ritchie et Kenneth Thompson, se mirent à travailler à l'élaboration d'un système d'exploitation pour remplacer Multics, système qui deviendra par la suite Unix\cite{UnixHistory}.
+\\
+Jusqu'en 1971, le système était écrit en assembleur PDP-11 et en langage B (une version allégée du langage BCPL), mais trouvant que le B n'était pas adapté pour écrire un système d'exploitation (difficile à utiliser et lent), il a été décidé de créer un nouveau langage plus performant, pouvant rivaliser avec l'assembleur.
+Ce langage, d'abord baptisé "New B" puis rapidement "C", vu son développement initial terminé en 1973, et Unix pu être réécrit en C l'été de cette même année. 
+
+%% Image centrée de Ken Thompson et Dennis Ritchie
+
+\begin{figure}[h]
+	\centering
+	\includegraphics[scale=0.5]{images/ken_dennis.jpg}
+	\label{fig:kt_dr}
+	\caption{Ken Thompson et Dennis Ritchie}
+\end{figure}
+
+\subsection{Les évolutions du C}
+Le C connut par la suite différents ajouts et améliorations:
+\begin{itemize}
+	\item Aux environs de 1977 jusqu'à 1979, le C a été rendu plus portables pour d'autres machines au travers de diverses modifications du langage et la création d'un nouveau compilateur\cite{CHistory}.
+	\item En 1978 sort "The C Programming Language" de Brian Kernighan et Dennis Ritchie, un premier livre popularisant le langage C en en apportant une description complète et servant de premier standard pour ce langage\cite{cproglg}.
+	\item En 1987 sort GCC (pour "GNU C Compiler"), un compilateur pour le langage C qui est encore aujourd'hui l'un des plus utilisés.
+	\item Le premier standard ISO du C paraît en 1989, et sera suivi par plusieurs autres standards au cours des années, les plus importants étant le C99 implémentant notamment de nouveaux types et des tableaux à tailles variables et le C11 implémentant les types génériques.
+\end{itemize}
+
+
+
+\section{Caractéristiques}
+\paragraph{}
+Le C est un langage dit de “bas niveau d’abstraction”, c’est à dire que sa
+syntaxe et son mode d’exécution sont assez proche du langage
+assembleur, en comparaison d’autres langages comme le Java ou le
+Python qui gèrent de manière automatique des fonctionnalités que l’on
+doit gérer “à la main” en C.
+Notamment, le C fait un usage fréquent des pointeurs, qui sont un type
+de variable permettant de contenir explicitement une adresse mémoire et de pouvoir
+modifier directement les données se trouvant à cette adresse. Cela fait
+du C un langage parfois difficile à manipuler, car il est assez facile de
+pouvoir surcharger la mémoire de son ordinateur en cas d’erreur.\newline
+Le C est un langage de programmation impératif et procédural, chaque
+instruction s'exécutant l’une après l’autre et utilisant des fonctions. La
+programmation orientée objet n’est pas possible dans ce langage
+(contrairement à son cousin le C++), mais il est possible de créer des
+structures pour regrouper sous une même étiquette différents objets
+de types différents, permettant entre autres la création de listes
+chaînées.\newline
+Ce langage ne permet pas nativement la gestion d’erreur comme dans
+certains langages plus modernes, il est donc nécessaire de s’assurer
+manuellement que tous les cas pouvant conduire à une erreur
+d’exécution soient traités.
+
+
+\section{Applications}
+La proximité du C avec le langage machine en fait un langage très apprécié pour la programmation système, la raison de son existence en premier lieu. Il est utilisé majoritairement au coeur des principaux systèmes d'exploitation (macOS, Linux et Windows), notamment dans les noyaux mais aussi pour l'écritures de pilotes.\newline
+Il est également un langage de choix pour la programmation sur systèmes embarqués (sur Arduino par exemple), ces derniers étant souvent des systèmes autonomes nécessitant une bonne réactivité.
+
+
+\section{Héritage}
+Âgé de plus de 50 ans, le C a pu inspirer, de manière directe ou indirecte, beaucoup d'autres langages de programmation.\newline
+On peut citer l'ensemble des langages "C", comme le C++ , le C\# , l'Objective-C\ldots \space mais également le Java, le Javascript, le Rust ou le PHP. Le C++ est par exemple très marqué par cette inspiration, s'étant appelé à l'origine "C with classes" et était un projet visant à rajouter la programmation orientée objet en C\cite{c++diff}. D'autres langages plus haut niveaux s'inspirent plutôt partiellement du C, notamment via sa syntaxe. 
+
+
+\section{Avenir}
+Le C est encore aujourd'hui l'un des langages les plus utilisés. Il est, en octobre 2025, le deuxième langage en terme de popularité selon l'index TIOBE, après Python\cite{Tiobe}. Cette popularité s'explique par l'omniprésence du langage dans le monde informatique comme vu plus haut, omniprésence qui ne semble pas vouloir faiblir malgré les plus de 50 ans du langage. Connaître le langage C est un pré-requis pour toute personne souhaitant travailler proche de la machine, et il semble donc très improbable que le C disparaisse un jour au profit d'un autre langage.\newline
+Il convient cependant de mentionner que le C n'est pas sans concurrent, et qu'il est parfois utilisé conjointement avec d'autres langages. On peut mentionner le langage Rust, un langage récent de bas niveau dont une des particularité les plus remarquable est sa sécurité (variables non-mutables par défaut, typage strict...). Ses propriétés l'ont rendu rapidement populaire, au point de lui permettre de rejoindre le C et l'assembleur dans la liste très restreinte des langages supportés officiellement par le noyau Linux, depuis sa version 6.1\cite{lnxchlg} (le C reste, selon le repos GitHub de Linux, de très loin le langage majoritaire\cite{GitLinux}).
+
+% Bibliographie 
+
+\bibliographystyle{ieeetr}
+\bibliography{rapport}
+
+\end{document}

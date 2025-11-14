@@ -1,0 +1,41 @@
+\documentclass[a4paper,11pt]{article}
+
+% package importés
+\usepackage[french]{babel}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\usepackage{float}
+
+\setcounter{tocdepth}{2}
+
+\title{L’envers des jeux multijoueurs en ligne : ce qui se passe derrière nos parties en temps réel}
+\author{Poltergeist : Riwan Laghsal, Yassine Bakadir, Yacine Ouilledirne, Ilyes Mehnana}
+\date{Novembre 2025}
+
+\input{ressources/style}
+\begin{document}
+
+% table des matières
+\maketitle
+
+\renewcommand{\contentsname}{\textcolor{purple}{\textbf{Table des matières}}}
+\tableofcontents
+\newpage
+
+\include{ressources/intro}
+
+\include{ressources/part1}
+
+\include{ressources/part2}
+
+\include{ressources/part3}
+
+\include{ressources/conclusion}
+
+\bibliographystyle{plain}
+\bibliography{rapport}
+
+\end{document}

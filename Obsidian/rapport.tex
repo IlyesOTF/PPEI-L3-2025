@@ -1,0 +1,110 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage[style=numeric,sorting=none,backend=biber]{biblatex}
+\usepackage{csquotes}
+
+\geometry{margin=2.5cm}
+\addbibresource{rapport.bib}
+
+\title{
+\vspace{-1cm}
+\includegraphics[width=3.5cm]{paris_saclay.png}\\[0.5cm]
+\textbf{Infrastructure as Code (IaC)}
+}
+
+\author{
+Messadi Mounir \\ 
+Salah Idir \\ 
+Fodil Hocini \\[0.3cm]
+Université Paris-Saclay \\ 
+L3 Informatique - PPEI 2025 \\[0.2cm]
+\texttt{messadimounir5@gmail.com}
+}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{center}
+\vspace{1cm}
+Encadrant : Franck Pommereau \\[0.3cm]
+Date : \today
+\end{center}
+
+\tableofcontents
+\newpage
+
+\section{Introduction}
+L'\textit{Infrastructure as Code} (IaC) est une méthode moderne qui permet de gérer les ressources informatiques à l’aide de code, plutôt que par des actions manuelles.  
+Cette approche s’inscrit dans la philosophie DevOps, dont le but est de rendre les déploiements plus rapides, fiables et reproductibles.  
+Selon \cite{humboldt2021}, l’IaC représente une étape essentielle vers l’automatisation complète de la gestion d’infrastructure dans le cloud.
+
+\section{Principe de fonctionnement}
+Le principe de l’IaC consiste à décrire chaque composant d’une infrastructure — serveurs, bases de données, réseaux — dans des fichiers de configuration versionnés.  
+Grâce à cela, les équipes peuvent créer, modifier et déployer des environnements complets à tout moment, sans intervention manuelle.  
+Comme le rappelle \cite{brikman2020}, l’objectif de Terraform et d’autres outils similaires est de transformer la gestion d’infrastructure en un processus déclaratif et reproductible.
+
+\section{Schéma explicatif}
+\begin{center}
+\includegraphics[width=0.85\textwidth]{iac-schema.png}
+\end{center}
+\textit{Figure 1 : Processus général de l’Infrastructure as Code (IaC).}
+
+\section{Outils utilisés}
+Les principaux outils de l’IaC sont :
+\begin{itemize}
+    \item \textbf{Terraform} : outil open source développé par HashiCorp, utilisé pour la gestion multi-cloud~\cite{brikman2020}.
+    \item \textbf{Ansible} : solution d’automatisation qui applique des configurations sur des serveurs distants.
+    \item \textbf{CloudFormation} : service AWS permettant de déployer des architectures cloud via des modèles JSON ou YAML.
+    \item \textbf{Kubernetes} : pour orchestrer et gérer les conteneurs à grande échelle~\cite{burns2022}.
+\end{itemize}
+
+\section{Avantages de l'IaC}
+L’Infrastructure as Code présente plusieurs avantages majeurs :
+\begin{itemize}
+    \item \textbf{Automatisation} : tout déploiement devient reproductible et rapide.
+    \item \textbf{Cohérence} : les environnements de développement, test et production sont identiques.
+    \item \textbf{Traçabilité} : grâce à Git, chaque changement est versionné et documenté.
+\end{itemize}
+Comme le souligne \cite{beyer2020}, la fiabilité des systèmes modernes repose sur l’automatisation et la standardisation des processus d’exploitation.
+
+\section{Exemple Terraform}
+Voici un exemple simple de code Terraform qui crée une instance virtuelle sur AWS :
+\begin{verbatim}
+provider "aws" {
+  region = "eu-west-3"
+}
+
+resource "aws_instance" "example" {
+  ami           = "ami-0c55b159cbfafe1f0"
+  instance_type = "t2.micro"
+}
+\end{verbatim}
+Ce code illustre la simplicité et la puissance de la configuration déclarative décrite dans \cite{brikman2020}.
+
+\section{Limites et bonnes pratiques}
+Malgré ses nombreux avantages, l'IaC présente certaines limites :
+\begin{itemize}
+    \item Une mauvaise gestion du code peut entraîner des erreurs massives dans les environnements cloud.
+    \item Les fichiers de configuration doivent être sécurisés pour éviter la fuite de données sensibles.
+    \item Il est recommandé d’intégrer l’IaC dans un pipeline CI/CD afin de contrôler et valider chaque déploiement.
+\end{itemize}
+Comme indiqué dans \cite{humboldt2021}, les équipes doivent suivre des pratiques de revue de code et d’automatisation des tests pour garantir la stabilité du système.
+
+\section{Conclusion}
+L'Infrastructure as Code transforme la manière dont les entreprises conçoivent et gèrent leurs infrastructures.  
+Elle offre une meilleure cohérence, réduit les coûts opérationnels et facilite la collaboration entre les équipes.  
+Grâce à des outils comme Terraform~\cite{brikman2020} et Kubernetes~\cite{burns2022}, l’IaC est aujourd’hui un pilier central des architectures modernes.  
+Elle s’impose comme une compétence essentielle pour toute organisation cherchant à adopter les principes DevOps.
+
+\newpage
+\printbibliography
+
+\end{document}

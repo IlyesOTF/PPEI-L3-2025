@@ -1,0 +1,28 @@
+# Fichiers auxiliaires LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex
+*.nav
+*.snm
+*.vrb
+*.bbl
+*.blg
+
+# Fichiers générés par BibLaTeX / Biber
+*.bcf
+*.run.xml
+
+# Fichiers temporaires
+*.tmp
+*.bak
+
+# Dossiers compilés
+build/
+output/

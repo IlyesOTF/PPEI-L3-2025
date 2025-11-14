@@ -1,0 +1,117 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\addto\captionsfrench{\renewcommand{\contentsname}{Sommaire}}
+\usepackage{mathpazo}
+\usepackage{graphicx} 
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.5cm]{geometry}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=blue,
+    urlcolor=blue
+}
+
+
+%%
+%%
+\newpage
+
+\title{\textbf{L’IA dans la détection du cancer:}\\
+\Large ses avantages, ses limites et ses enjeux \\}
+\author{\textbf{DevStorm:} réalisé par:\\[0.5cm]
+YAHMI Katia\\
+IDJOURDIKAN Ania\\
+GHELANI Samir\\
+FAREZ Melissa\\[1cm]}
+\date{Année universitaire: 2025-2026\\[0.5cm]
+Université d'Évry Val d'Essonne\\
+L3 Informatique}
+
+
+
+\begin{document}
+\maketitle
+\vspace{1cm}
+\begin{center}
+  \includegraphics[width=8cm]{images/logo.jpg}
+\end{center}
+\newpage
+\begin{center}
+  \Large \textbf{Résumé}
+\end{center}
+\vspace{1cm}
+\begin{large}
+  La détection précoce du cancer constitue un défi majeur pour la médecine moderne, car elle conditionne fortement le succès des traitements et la survie des patients. L'intelligence artificielle (IA), en particulier les méthodes d'apprentissage automatique et les réseaux de neurones profonds, offre aujourd'hui des outils puissants pour l'analyse automatique des images médicales, telles que les radiographies, les scanners, les IRM ou les mammographies. Ces techniques permettent de détecter des anomalies subtiles souvent invisibles à l'œil humain, d'évaluer la taille et la progression des tumeurs, et de fournir aux radiologues un support décisionnel objectif et rapide.  
+
+Cependant, l'utilisation de l'IA dans ce domaine comporte également plusieurs limites et enjeux importants. Les modèles d'IA nécessitent des bases de données volumineuses et annotées avec précision pour garantir des performances fiables, ce qui n'est pas toujours disponible. La variabilité des images entre différents établissements et appareils peut affecter la robustesse des algorithmes. De plus, des questions éthiques et réglementaires se posent, notamment sur la responsabilité en cas de diagnostic erroné et sur la transparence des décisions prises par des systèmes automatisés.  
+
+Ce rapport examine donc les avantages indéniables de l'IA dans la détection du cancer rapidité, précision et assistance aux professionnels de santé tout en mettant en lumière ses limites techniques, ses contraintes éthiques et les perspectives d'évolution nécessaires pour son intégration sécurisée dans la pratique clinique.
+\end{large}
+\vspace{3cm}
+\begin{center}
+  \includegraphics[width=14cm]{images/resume.png}
+\end{center}
+%%
+%%
+\newpage
+
+\addcontentsline{toc}{section}{}
+\tableofcontents
+
+\newpage
+
+\section{Introduction}
+Le cancer reste l'une des principales causes de mortalité dans le monde. Selon l'Organisation mondiale de la Santé (WHO), environ un individu sur six est décédé d'un cancer en 2020 \cite{who2020}. 
+
+Face à ce défi, la détection précoce du cancer est essentielle : elle permet d'améliorer les chances de guérison, de réduire la complexité des traitements et d'améliorer la qualité de vie des patient·e·s. Ces dernières années, l'intelligence artificielle (IA) s'est imposée comme un outil prometteur dans l'analyse automatique d'images médicales (radiographies, scanners, IRM, histopathologie, etc.) \cite{biomedcentral2021}. Elle offre une aide complémentaire aux médecins et radiologues pour détecter des anomalies, quantifier des tumeurs, et accélérer le diagnostic.
+
+\section{Apports de l'IA dans la détection du cancer}
+L'IA, notamment grâce aux méthodes de deep learning (réseaux de neurones convolutifs, etc.), permet d'analyser rapidement un grand volume d'images et de repérer des anomalies invisibles à l'oeil humain. Par exemple, l'imagerie numérique permet à l'algorithme de détecter des différences de texture, de forme ou de densité dans les tissus — un domaine appelé radiomics \cite{arxiv2021}.  
+
+Ces outils peuvent traiter simultanément des centaines voire des milliers d'images, ce qui réduit significativement le temps nécessaire pour le dépistage comparé à l'analyse humaine seule. Par ailleurs, l'IA permet de quantifier avec précision la taille des tumeurs, de suivre leur évolution dans le temps et d'identifier des caractéristiques subtiles associées à un pronostic particulier, améliorant ainsi la personnalisation des traitements.  
+
+Des études montrent que l'IA peut atteindre des performances très élevées : la revue de Koh et al. (2022) note que l'IA appliquée aux images médicales oncologiques présente des opportunités majeures de diagnostic plus rapide et efficace \cite{koh2022}. Dans certains cas, elle peut égaler ou dépasser la performance de radiologues, par exemple dans la mammographie ou la tomodensitométrie, réduisant le risque d'erreurs humaines et améliorant la détection précoce.  
+
+Enfin, l'IA permet de standardiser l'analyse des images et d'intégrer différentes modalités (CT, IRM, échographie), offrant des diagnostics plus précoces pour les cancers à progression rapide \cite{plos2020}. De plus, elle peut faciliter le suivi longitudinal des patients et la recherche clinique en fournissant des données quantitatives robustes sur les tumeurs.
+
+\section{Limites et enjeux de l'IA}
+Malgré ses atouts, l'IA présente des contraintes techniques et éthiques qui doivent être prises en compte pour une intégration sécurisée dans la pratique clinique.  
+
+\subsection{Contraintes techniques}
+\begin{itemize}
+  \item Besoin de bases de données volumineuses et annotées avec précision \cite{arxiv2021}, ce qui est parfois difficile à obtenir, surtout pour des cancers rares.  
+  \item Opacité de certains modèles de deep learning, rendant difficile la justification des décisions automatisées \cite{goodfellow2016}. Cela peut compliquer la confiance des médecins et patients envers les recommandations générées par l'IA.  
+  \item Sensibilité à la qualité et à l'hétérogénéité des images : des variations dans les appareils ou les protocoles d'imagerie peuvent affecter les performances des algorithmes.
+\end{itemize}
+
+\subsection{Enjeux éthiques et réglementaires}
+\begin{itemize}
+  \item Protection de la vie privée et sécurité des données médicales \cite{who2020}, notamment lors de la constitution de bases de données partagées entre différents établissements.  
+  \item Acceptation par les professionnels et formation nécessaire \cite{goodfellow2016} : il est crucial que les médecins comprennent les limites et le fonctionnement des algorithmes pour les utiliser correctement.  
+  \item Responsabilité et cadre légal : en cas de diagnostic erroné, il faut déterminer qui est responsable — le concepteur de l'IA, l'établissement médical ou le médecin.
+\end{itemize}
+
+
+\section{Perspectives et recommandations}
+Pour exploiter pleinement l'IA:
+
+\begin{enumerate}
+  \item Créer des bases de données anonymisées et diversifiées \cite{biomedcentral2021}, afin que les modèles d'IA soient entraînés sur des images représentatives de différents profils de patients et équipements, ce qui améliore la robustesse et la précision des diagnostics.
+  \item Standardiser les protocoles d'imagerie \cite{arxiv2021}, notamment les paramètres de prise de vue et les formats de fichiers, pour réduire la variabilité inter‑appareils et garantir des résultats fiables et comparables entre différents établissements.
+  \item Former les professionnels à l'utilisation de l'IA, avec des programmes pédagogiques intégrant la compréhension des algorithmes, l'interprétation des résultats et les limites des systèmes automatisés.
+  \item Assurer transparence et collaboration interdisciplinaire \cite{goodfellow2016}, en impliquant médecins, data scientists et chercheurs pour développer des systèmes explicables et responsables, tout en favorisant l'acceptation de l'IA dans le parcours de soin.
+\end{enumerate}
+
+
+\section{Conclusion}
+L'utilisation de l'IA pour la détection du cancer à partir d'images médicales représente un progrès majeur pour la médecine moderne. Elle permet d'améliorer la rapidité et la précision du diagnostic tout en apportant un soutien aux professionnels de santé. Néanmoins, des limites techniques, des enjeux éthiques et des contraintes réglementaires subsistent. Une adoption sûre et efficace nécessite des bases de données robustes, des protocoles standardisés et une formation appropriée des professionnels. L'IA doit être considérée comme un outil complémentaire et non comme un remplacement du jugement médical humain \cite{plos2020}.
+
+
+\newpage
+\bibliographystyle{unsrt}
+\bibliography{rapport}
+
+\end{document}
+

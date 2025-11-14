@@ -1,0 +1,140 @@
+\documentclass[a4paper,12pt]{article}
+
+
+
+\usepackage{fontspec}         
+\usepackage[french]{babel}    
+\usepackage{lmodern}          
+\usepackage{geometry}         
+\geometry{top=2cm,bottom=2cm,left=2cm,right=2cm}
+
+\usepackage{hyperref}           
+\usepackage{graphicx}          
+\usepackage{float}
+
+
+
+\title{L’Automatisation dans les Entreprises Modernes : Enjeux, Avantages et Limites}
+\author{Automatech: Zineddine Mezeghrane, Juba Halzoun, Jeannot Rakotobe}
+\date{2025-2026}
+\renewenvironment{abstract}
+ {
+  \begin{center}
+    \bfseries\LARGE Résumé
+  \end{center}
+  \vspace{0.5em}
+ }
+ {
+ }
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+
+L’automatisation a révolutionné le fonctionnement des entreprises modernes. Elle consiste à laisser des programmes, systèmes ou robots exécuter automatiquement des tâches répétitives, avec un minimum d’intervention humaine. Elle permet de gagner du temps, de réduire les erreurs et d’améliorer la productivité, tout en libérant les employés pour des missions à plus forte valeur ajoutée.
+
+Aujourd’hui, face à la concurrence accrue sur le marché numérique, les entreprises cherchent à automatiser leurs processus pour optimiser leurs ressources et renforcer leur efficacité. Ce rapport présente les différents types d’automatisation, analyse leur impact dans divers secteurs d’activité, et expose leurs limites.
+
+L’étude souligne l’importance d’une intégration réfléchie et progressive des systèmes automatisés afin de maximiser les bénéfices pour l’entreprise tout en préservant le bien-être et le développement des compétences des employés.
+\end{abstract}
+
+\vspace{2em}
+\tableofcontents
+\newpage
+
+\section{Introduction}
+L’automatisation est aujourd’hui présente dans la majorité des entreprises, quel que soit leur taille ou leur secteur d’activité. Elle ne date pas d’hier : depuis la Révolution industrielle, les machines ont progressivement remplacé certaines tâches manuelles afin de produire plus vite et à moindre coût. Avec l’essor de l’informatique, d’Internet et du numérique, cette automatisation a pris une nouvelle dimension. Désormais, les logiciels et les systèmes informatiques sont capables d’exécuter des tâches complexes qui nécessitaient auparavant une intervention humaine.
+
+Pour les entreprises, l’automatisation représente un enjeu majeur : elle permet de gagner du temps, de réduire les erreurs et d’améliorer la productivité. Cependant, elle présente également certaines limites, notamment le coût des technologies, la nécessité de formation, ou encore l’impact sur l’emploi. Il est donc essentiel de comprendre ces avantages et ces contraintes afin de mettre en place une automatisation efficace et durable.
+
+Ce rapport a pour objectif de présenter les différents types d’automatisation en entreprise, d’analyser leur impact sur le travail et la productivité, et d’examiner leurs principales limites. Pour illustrer ces aspects, des exemples concrets seront fournis dans divers secteurs, allant de la production industrielle aux services, en passant par la bureautique. 
+Cette étude vise à offrir une compréhension globale des enjeux liés à l’automatisation, tout en mettant en lumière les opportunités et les défis qu’elle soulève pour les organisations modernes.
+Enfin, ce rapport donnera une vision claire et détaillée de ce que l’automatisation apporte aujourd’hui aux entreprises, comment elle fonctionne, et comment en tirer le meilleur bénéfice.
+
+\section{Historique et évolution} 
+Le terme « automatisation » apparaît dans les années 1940, lorsqu’un ingénieur de l’entreprise Ford l’utilise pour décrire la mécanisation accrue des chaînes de montage automobiles. Toutefois, le concept d’automatisation existait déjà bien avant cette date.
+
+Depuis l’Antiquité, certains mécanismes autoguidés étaient conçus, mais c’est surtout au Moyen Âge et à la Renaissance que des inventeurs tels qu’Ismail al-Jazari ou Léonard de Vinci ont imaginé et réalisé des dispositifs permettant de mécaniser des tâches manuelles, comme les systèmes de pompage d’eau ou les machines à mouvement régulier.
+
+Cependant, l’automatisation prend véritablement de l’ampleur lors de la Révolution industrielle. Dans l’industrie textile, par exemple, l’invention de la spinning jenny (machine à filer), du métier à tisser mécanique ou encore du métier Jacquard a permis de remplacer progressivement une grande partie du travail manuel. Ces machines augmentent la rapidité de production, réduisent l’effort physique nécessaire et modifient profondément l’organisation du travail. Ce secteur devient ainsi l’un des premiers à montrer comment la mécanisation transforme les métiers et la société  \cite{ovhcloud2025}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{spinning_jenny.jpg}
+    \caption{La spinning jenny, machine à filer inventée au XVIIIᵉ siècle  \cite{faribaultSpinning}.}
+    \label{fig:spinning_jenny}
+\end{figure}
+
+Par la suite, les progrès de l’énergie hydraulique, de la vapeur, puis de l’acier favorisent l’essor de machines toujours plus performantes. Aux XIXᵉ et XXᵉ siècles, l’électronique puis l’informatique ouvrent la voie à une automatisation plus précise et plus flexible, améliorant la productivité dans de nombreux domaines.
+
+Aujourd’hui, nous vivons la quatrième révolution industrielle, marquée par une automatisation « intelligente » reposant sur la robotique avancée, les systèmes cyber-physiques et l’intelligence artificielle. L’automatisation ne se limite plus à exécuter des tâches répétitives : elle analyse, apprend et s’adapte.
+
+\section{Définitions et concepts clés} 
+De nos jours, en entreprise, l’automatisation désigne l’ensemble des moyens techniques permettant de faire fonctionner des logiciels et des systèmes sans intervention humaine constante. L’objectif est de rendre les tâches plus rapides, plus fiables et plus efficaces. On la retrouve dans les services administratifs, la production, la gestion des données, la cybersécurité ou encore le marketing digital \cite{redhat}.
+
+La productivité correspond à la capacité d’une entreprise à produire davantage avec autant, voire moins, de ressources. L’automatisation contribue à cette productivité en réduisant les erreurs humaines et en accélérant l’exécution des processus. Grâce aux outils numériques et aux logiciels d’analyse, les entreprises peuvent suivre leurs performances en temps réel et ajuster rapidement leurs stratégies.
+
+L’intelligence artificielle joue aujourd’hui un rôle central dans cette évolution. Elle permet aux systèmes d’apprendre à partir de données, de reconnaître des modèles ou même de prendre des décisions simples sans reprogrammation humaine. On la retrouve par exemple dans les assistants virtuels, les systèmes de recommandation, les filtres anti-fraude ou encore la maintenance prédictive, qui permet d’anticiper les pannes des machines et des serveurs  \cite{francestrategieAI2025} .
+
+La robotique vient compléter cet ensemble pour les tâches physiques ou répétitives nécessitant précision et endurance. Dans certaines entreprises, des robots collaboratifs, appelés « cobots », travaillent directement aux côtés des employés afin d’améliorer la qualité, réduire les efforts physiques et assurer une production plus stable.
+
+Les notions présentées dans cette section prennent pleinement leur sens lorsqu’elles sont examinées à travers des applications concrètes. La section suivante illustrera donc leur mise en œuvre dans différents secteurs d’activité.
+
+\section{Exemples concrets et études de cas} 
+L’automatisation est aujourd’hui présente dans la majorité des secteurs. Elle transforme profondément la manière dont les entreprises travaillent, produisent et interagissent avec leurs clients. Dans le secteur des services, par exemple, les entreprises utilisent des logiciels et des systèmes automatisés pour gérer un grand nombre de tâches répétitives et chronophages. Les chatbots et les systèmes CRM (Customer Relationship Management) ne se contentent pas d’envoyer des e-mails ou de suivre des demandes : ils peuvent analyser les interactions clients pour anticiper des besoins, proposer des produits adaptés, générer automatiquement des devis ou encore détecter des problèmes avant qu’ils ne deviennent critiques \cite{salesforceCRM}. Cela permet non seulement de gagner du temps, mais aussi d’améliorer la qualité du service et l’expérience client, tout en réduisant la charge mentale des employés.
+
+Dans la logistique, l’automatisation va bien au-delà de la simple planification des itinéraires ou du suivi des stocks. Certaines entreprises, comme Amazon ou DHL, utilisent des robots dans leurs entrepôts pour trier, déplacer et préparer les colis. Des systèmes de gestion automatisés surveillent les niveaux de stocks en temps réel et déclenchent automatiquement les commandes de réapprovisionnement. Les véhicules autonomes et les drones expérimentaux commencent également à être intégrés pour les livraisons, ce qui pourrait transformer radicalement la rapidité et l’efficacité du transport de marchandises.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{dhl_robots.jpg}
+    \caption{Robots autonomes de DHL conçus par Locus Robotics pour la gestion des entrepôts \cite{dhlRobots}.}
+    \label{fig:dhl_robots}
+\end{figure}
+
+
+En bureautique, les outils de Robotic Process Automation (RPA) permettent de reproduire les actions humaines pour automatiser des tâches administratives. Ces logiciels peuvent extraire des informations depuis différents systèmes, générer des rapports financiers, transférer des données entre applications, ou encore envoyer des notifications aux bonnes personnes. Par exemple, dans les services de comptabilité ou de ressources humaines, un RPA peut traiter des centaines de factures ou des demandes de congés automatiquement, réduisant ainsi les erreurs et libérant du temps pour des tâches nécessitant réflexion et analyse \cite{ibmRPA}.
+
+Dans le secteur informatique, l’automatisation est omniprésente et indispensable. Les systèmes de surveillance des serveurs détectent les anomalies, redémarrent les services ou isolent les problèmes sans intervention humaine. Les scripts de déploiement automatisent la mise à jour d’applications sur des centaines, voire des milliers de machines simultanément. Les outils de cybersécurité analysent en continu les flux réseau pour détecter et bloquer automatiquement des menaces. L’intelligence artificielle, quant à elle, est utilisée pour analyser de grandes quantités de données, détecter des fraudes financières, recommander des produits personnalisés aux clients ou prédire des besoins logistiques avant même qu’ils ne surviennent.
+
+L’automatisation touche également le secteur industriel traditionnel. Dans l’automobile, des robots assemblent des véhicules avec précision, soudent les pièces, appliquent des peintures et contrôlent la qualité à toutes les étapes \cite{jrauto}. Dans l’agroalimentaire, des machines trient, emballent et étiquettent les produits, garantissant rapidité, hygiène et uniformité. Même dans les laboratoires pharmaceutiques, l’automatisation permet de préparer des échantillons, analyser des données et vérifier la qualité de manière rapide et fiable.
+
+Ainsi, l’automatisation ne se contente pas d’accélérer les processus ou de réduire les coûts : elle transforme les métiers, les organisations internes et les compétences requises. Toutefois, cette transformation n’est pas sans conséquences, ce qui nous amène à étudier ses limites.
+
+
+\section{Limites} 
+L’automatisation apporte de nombreux bénéfices, mais elle comporte également des limites qu’il est nécessaire de prendre en compte. Si elle permet de réduire les coûts, d’augmenter la rapidité d’exécution et d’améliorer la précision, elle peut aussi transformer profondément les conditions de travail et l’organisation des entreprises.
+
+Tout d’abord, l’automatisation peut entraîner une perte d’autonomie pour les employés. Lorsque les tâches sont supervisées ou coordonnées par des logiciels, des interfaces ou des robots, le rôle du salarié se limite parfois à surveiller le système ou à intervenir en cas d’erreur. Cette réduction de la marge de décision peut provoquer un sentiment de dévalorisation ou d’isolement.
+
+De plus, l’introduction de systèmes automatisés peut augmenter le stress au travail. Dans certains secteurs, notamment la logistique ou les centres d’appels, des outils numériques mesurent la productivité en temps réel (temps de réponse, rythme de préparation, nombre d’actions par minute, etc.). Cela peut entraîner une intensification des tâches, les salariés se sentant constamment évalués et sous pression pour maintenir ou dépasser des objectifs parfois difficiles à tenir.
+
+D’un autre côté, l’automatisation exige l’acquisition de nouvelles compétences : savoir paramétrer les machines, interpréter des données, résoudre des problèmes techniques. Pour les travailleurs peu familiers avec l’informatique ou les outils numériques, cette transition peut être difficile, voire source d’inquiétude face à la peur de « ne pas être à la hauteur ». Dans certains cas, l’absence de formation adaptée peut créer des inégalités entre salariés  \cite{StrategiePlan2016}.
+
+Enfin, l’automatisation peut conduire à une dépendance excessive aux technologies. Lorsque l’entreprise repose entièrement sur des systèmes automatisés, une panne ou une cyberattaque peut paralyser l’activité. De plus, certaines tâches manuelles ou savoir-faire traditionnels disparaissent progressivement, pouvant entraîner des pertes d’emplois ou une restructuration des métiers.
+
+Pour limiter ces effets négatifs, il est essentiel d’accompagner les salariés : mise en place de formations adaptées, introduction progressive des outils, contrôle humain conservé dans les décisions importantes, et réflexion sur l’organisation du travail afin d’éviter la surcharge ou la surveillance excessive.
+
+Ainsi, l’automatisation peut profiter à l’entreprise tout en préservant la qualité de vie au travail, à condition qu’elle soit intégrée de manière équilibrée et réfléchie.
+
+\section{Conclusion}
+L’automatisation est aujourd’hui un levier stratégique essentiel pour les entreprises. Elle permet d’améliorer l’efficacité des processus, d’optimiser la productivité, de réduire les erreurs et de libérer du temps pour les employés, afin qu’ils puissent se concentrer sur des tâches à plus forte valeur ajoutée. Avec les outils numériques, la robotique et certaines solutions d’intelligence artificielle, elle transforme la manière dont on travaille, produit et fournit des services, offrant de nouvelles opportunités pour renforcer la compétitivité des entreprises.
+
+Cependant, elle n’est pas sans limites. L’automatisation peut réduire l’autonomie des salariés, générer du stress, demander l’acquisition de nouvelles compétences et, dans certains cas, modifier la nature des emplois. Pour qu’elle soit réellement efficace, il est donc essentiel de combiner technologie et accompagnement humain, notamment par la formation, une mise en place progressive des systèmes automatisés et le maintien d’une supervision humaine dans les processus critiques.
+
+En résumé, l’automatisation n’est pas seulement un outil technique : c’est un facteur de transformation organisationnelle et sociale. Lorsqu’elle est bien pensée et correctement intégrée, elle contribue non seulement à la performance et à la productivité, mais aussi au développement des compétences et au bien-être des salariés. Elle prépare ainsi les entreprises à relever les défis de la quatrième révolution industrielle, tout en leur permettant d’innover de manière responsable et durable.
+
+\bibliographystyle{plain}
+\bibliography{rapport}
+
+\end{document}
+
+
+
+
+
+
+
+

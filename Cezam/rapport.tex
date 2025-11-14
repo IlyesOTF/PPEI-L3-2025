@@ -1,0 +1,368 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage[backend=bibtex,style=numeric,citestyle=numeric,sorting=none]{biblatex}
+\addbibresource{rapport.bib} 
+
+\geometry{margin=2.5cm}
+\setstretch{1.3}
+
+
+%%
+%%
+
+
+\title{\textbf{Les technologies de communication et d’identification}\\[1cm]
+\includegraphics[width=10cm]{logoevry.png}}
+\author{Cezam\\[0.3cm]
+    ADJAZ Ryma\\
+    BELHABIB Chaneze\\
+    OUHOCINE Fatima\\
+    HAMADACHE Nada\\[0.8cm]
+}
+\date{\textbf{Année universitaire 2025/2026}}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{empty}
+
+\clearpage
+\begin{abstract}
+Les technologies de communication et d’identification sont au cœur de la transformation numérique actuelle.
+Ce projet présente leurs principes de fonctionnement, leurs principaux types et leurs applications dans divers domaines.
+Il met en lumière leur rôle dans la société moderne ainsi que les défis liés à la sécurité, à la confidentialité et à l’éthique.
+L’objectif est de comprendre comment ces technologies contribuent à un monde plus connecté, intelligent et sécurisé.
+\end{abstract}
+\thispagestyle{empty}
+
+
+\clearpage
+\pagenumbering{gobble}
+\thispagestyle{empty}
+\tableofcontents
+\clearpage{}
+
+\clearpage
+\addcontentsline{toc}{section}{Table des figures}  
+\listoffigures
+%%
+%%
+
+
+\clearpage
+\thispagestyle{empty}
+\section*{Introduction}
+\addcontentsline{toc}{section}{Introduction}
+La communication et l’identification jouent un rôle essentiel dans le monde moderne.
+Les technologies de communication permettent l’échange rapide d’informations entre les individus, les machines et les organisations. Quant aux technologies d’identification, elles assurent la reconnaissance des personnes, des objets et des systèmes, garantissant la sécurité et la traçabilité.
+Ces deux domaines sont étroitement liés : la communication transmet les données, tandis que l’identification vérifie l’identité de ceux qui les envoient ou les reçoivent 
+
+Ce projet a pour objectif de présenter les principales technologies de communication et d’identification, leur fonctionnement, leurs applications concrètes, ainsi que les enjeux liés à leur sécurité et à leur évolution future.
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+%%
+%%
+
+% d'autres sections
+\section{Les technologies de communication}
+\subsection{Définition et évolution}
+Les technologies de la communication servent à créer, traiter et transmettre des informations.  
+Elles combinent l’informatique et les télécommunications.  
+Elles facilitent les échanges grâce à Internet et aux ordinateurs. 
+Leur évolution s’est faite en plusieurs grandes étapes.\cite{castells2010communication}.
+\\
+\\
+\begin{tabular}{|p{3cm}|p{8cm}|p{4cm}|}
+\hline
+\textbf{Période} & \textbf{Caractéristiques} & \textbf{Exemples de technologies} \\
+\hline
+L’ère pré-électrique & 
+La transmission des messages se faisait par des moyens physiques ou visuels. &
+Messagers, pigeons voyageurs, signaux de fumée. \\
+\hline
+L’ère analogique &
+Les sons et images sont représentés par des signaux électriques continus, transmis directement sans conversion numérique. &
+Télégraphe Morse, téléphone, télévision analogique. \\
+\hline
+L’ère numérique &
+Les informations sont codées en 0 et 1 (binaire), ce qui permet une transmission et un traitement rapides et fiables. &
+Ordinateurs, Internet, smartphones. \\
+\hline
+L’ère connectée &
+L’accès à l’information, la communication et les services est instantané et continu grâce à Internet et aux réseaux intelligents. &
+Smartphones, Internet, 5G, objets connectés. \\
+\hline
+\end{tabular}
+\\
+\\
+La communication est passée de lente à rapide et mondiale.  
+L’ère numérique a tout changé.  
+Les informations peuvent être stockées, traitées et partagées partout.  
+Aujourd’hui, les technologies sont présentes partout et tout le temps.  
+Elles permettent d’échanger instantanément.  
+La société est désormais interconnectée.
+
+
+
+\subsection{Les principaux types de technologies de communication}
+Les technologies de la communication se divisent en deux catégories :  
+les réseaux filaires et les réseaux sans fil.  
+Les réseaux filaires utilisent des câbles pour transmettre les informations.  
+Les réseaux sans fil utilisent des ondes électromagnétiques.
+
+\subsubsection{Réseaux filaires}Les réseaux filaires utilisent des câbles pour transmettre les informations.
+Les données circulent sous forme d’électricité ou de lumière, selon le type de câble.
+\begin{itemize}
+    \item \textbf{Paire torsadée :}Deux fils de cuivre sont enroulés l’un autour de l’autre.
+Ils transportent des signaux électriques numériques.
+Les torsades réduisent les interférences.
+La qualité du signal est améliorée.
+Ce type de câble est utilisé dans la plupart des connexions Internet domestiques (Ethernet).
+  
+    \item \textbf{Fibre optique :} Les données voyagent sous forme de lumière.
+Un laser envoie de minuscules éclairs lumineux dans un fil de verre très fin.
+La lumière rebondit à l’intérieur du câble jusqu’au récepteur.
+Cette technologie offre une très grande vitesse de transmission.
+La qualité du signal est excellente. 
+  \end{itemize}
+  \begin{figure}[h]
+\centering
+
+\begin{minipage}[b]{0.45\textwidth}
+\centering
+\includegraphics[width=\textwidth]{torsade.png}
+\caption{Paire torsadée}\cite{belden2025}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.45\textwidth}
+\centering
+\includegraphics[width=\textwidth]{fibreoptique.png}
+\caption{Fibre optique }\cite{fibre2025}
+\end{minipage}
+
+\end{figure}
+
+Les réseaux filaires offrent une grande fiabilité et une excellente qualité de signal, mais leur installation est coûteuse et peu flexible.
+
+
+\subsubsection{Réseaux sans fil} Les réseaux sans fil transmettent les données grâce aux ondes électromagnétiques, sans utiliser de câbles.
+\begin{itemize}
+   \item \textbf{Wi-Fi :}Fonctionne sur une zone limitée (quelques dizaines de mètres).
+Le routeur transforme les données numériques en ondes radio.
+Les appareils comme les ordinateurs ou téléphones décodent ces ondes.
+   \item \textbf{Bluetooth :} Utilise des ondes de faible puissance.
+Permet de relier deux appareils à courte distance.
+   \item \textbf{Les réseaux mobiles :}3G, 4G, 5G), Offrent un accès à Internet presque partout\cite{weinstein2022iot}.
+   \item \textbf{Satellites :}Assurent la communication sur de très longues distances.
+Les signaux voyagent entre la Terre et l’espace.
+\end{itemize}
+\textbf{Fonctionnement :}  
+L’appareil envoie un signal radio avec l’information.  
+Le récepteur capte, amplifie et décode le signal.  
+Ces technologies sont rapides et mobiles.  
+Elles restent vulnérables aux interférences et aux attaques.
+\subsection{L’impact sur la société}
+
+Les technologies de communication ont transformé la société.  
+
+\begin{itemize}
+    \item Elles facilitent le télétravail, l’enseignement en ligne et le commerce électronique.  
+    \item Elles rapprochent les individus grâce aux réseaux sociaux et à la messagerie instantanée.  
+    \item Elles améliorent l’efficacité économique et favorisent la diffusion du savoir.  
+\end{itemize}
+
+Cependant, elles présentent aussi des risques :  
+\begin{itemize}
+    \item dépendance numérique,  
+    \item fracture technologique entre les pays,  
+    \item atteintes à la vie privée.  
+\end{itemize}
+
+% -------------------- Chapitre 2 --------------------
+\section{Les technologies d’identification}
+
+\subsection{Introduction à l’identification numérique}
+
+L’identification permet de vérifier l’identité d’une personne ou d’un objet.\\
+Elle repose sur trois éléments :\\
+\textbf{Ce que l’on sait} : mot de passe, code PIN.\\
+\textbf{Ce que l’on possède} : carte, badge, téléphone.\\
+\textbf{Ce que l’on est} : empreinte, visage, voix.\\
+Les systèmes modernes combinent souvent plusieurs de ces éléments.\\
+C’est ce qu’on appelle \textbf{l’authentification multifactorielle}.
+
+
+\subsection{Les principales méthodes d’identification}
+\subsubsection{Cartes à puce}
+Une carte à puce contient un petit circuit électronique.\\
+Ce circuit stocke et protège les données.\cite{rfidhandbook2020}.
+Quand on insère la carte dans un lecteur, la puce échange des informations de façon sécurisée.\\
+\textbf{Fonctionnement :}\\
+-- La carte vérifie le code PIN.\\
+-- Elle chiffre (encode) les données.\\
+-- Elle envoie les informations sous forme d’impulsions électriques.\\
+Ce système garantit la confidentialité et la sécurité des données.
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.2\textwidth]{puce.png}
+\caption{puce intégré dans une carte à puce }\cite{puce2025}
+\end{figure}
+
+
+\subsubsection{La RFID (Radio Frequency Identification)}
+La RFID permet d’identifier un objet ou une personne à distance.  
+Elle utilise des \textbf{ondes radio} pour échanger des informations entre un lecteur et une \textbf{étiquette électronique}.  
+
+\textbf{Fonctionnement :}  
+\begin{itemize}
+    \item Le lecteur envoie un signal radio.
+    \item La puce RFID capte ce signal.
+    \item Elle renvoie son identifiant unique.
+\end{itemize}
+
+Aucun contact physique n’est nécessaire.  
+\begin{itemize}
+\item Les badges d'accès et les cartes de transport.
+\item Les passeports électronique.
+\item la gestion logistique et suivi des produits dans les entrepot.
+\end{itemize}
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.2\textwidth]{RFID.png}
+\caption{une étiquette RFID utilisée pour l'identification sans contact }\cite{rfid2025}
+\end{figure}
+
+Parmis ces avantages on trouve : la lecture rapide, sans contact, et possibilité d'identifier plusieurs objets en meme temps.\\
+les inconvénients: certaines puces sont vulnérables à la lecture non autorisée, ce qui peut poser des problèmes de confidentialité.
+\subsubsection{Codes-barres et QR codes}
+Ces codes contiennent des informations visuelles (barres ou carrés).\\
+\textbf{Fonctionnement :}\\
+Un lecteur optique, ou la caméra d’un téléphone, analyse le motif.\\
+Il décode ensuite les données numériques qu’il contient.\\
+Les QR codes sont très utilisés pour :\\
+-- Les paiements mobiles.\\
+-- L’accès à des sites web.\\
+-- L’identification des produits.
+ \textbf{Avantages:} Simple, repide, peu couteux et largement compatible avec les smartephones. 
+ \textbf{Inconvénients:} Nécessite un lecteur adapté et peut etre falsifié si mal sécurisé.
+ \begin{figure}[h]
+\centering
+\includegraphics[width=0.2\textwidth]{code.png}
+\caption{la différence entre un code QR (à gauche) et un code barre (à droite) }\cite{qrcode2025}
+\end{figure}
+\subsubsection{Biométrie}
+La biométrie identifie une personne grâce à ses caractéristiques uniques  
+(empreintes digitales, visage, voix, etc.). \\ 
+\textbf{Fonctionnement :}  
+La biométrie identifie une personne grâce à ses caractéristiques uniques.\\
+Elle est rapide, pratique et fiable.\\
+Mais si une donnée biométrique est volée, elle ne peut pas être remplacée\cite{biometrie2023}.
+ \begin{figure}[h]
+\centering
+\includegraphics[width=0.2\textwidth]{empreinte.png}
+\caption{Reconnaissance d'identité par empreinte digitale }\cite{biometrie2025}
+\end{figure}
+
+\subsection{Sécurité et confidentialité}
+
+Les technologies d’identification présentent certains risques :  
+\begin{itemize}
+    \item Clonage de cartes ou de badges RFID.  
+    \item Interception de signaux RFID.   
+    \item Fuite de données biométriques.  
+\end{itemize}
+Pour se protéger :  
+\begin{itemize}
+    \item Utiliser le chiffrement des données.  
+    \item Mettre en place la double authentification\cite{anssi2024identite}. 
+    \item Sensibiliser les utilisateurs à la sécurité numérique.  
+\end{itemize}
+Ces mesures renforcent la fiabilité et la confidentialité des systèmes d’identification.
+
+% -------------------- Chapitre 3 --------------------
+\section{Applications concrètes}
+
+\subsection{Dans les entreprises et administrations}
+Ces technologies améliorent la sécurité, la productivité et la gestion de l’information.  
+\begin{itemize}
+    \item Contrôle des accès grâce aux badges RFID et à la biométrie.  
+    \item Suivi des stocks et des marchandises avec les codes-barres et les puces RFID.  
+    \item Signature électronique pour sécuriser les documents et réduire l’usage du papier.  
+\end{itemize}
+\subsection{Dans le domaine de la santé et du transport}
+Dans la santé, elles garantissent la sécurité des patients.  
+\begin{itemize}
+    \item Les bracelets RFID identifient et suivent les patients à l’hôpital.  
+\end{itemize}
+
+Dans les transports, elles facilitent les déplacements.  
+\begin{itemize}
+    \item Les cartes électroniques et les tickets numériques réduisent les files d’attente.  
+\end{itemize}
+
+Ces innovations rendent les services plus efficaces, plus sûrs et mieux adaptés aux besoins des usagers.
+
+% -------------------- Chapitre 4 --------------------
+\section{Enjeux et perspectives futures}
+
+\subsection{Enjeux actuels}
+Les principaux défis sont : 
+
+\begin{itemize}
+    \item La \textbf{sécurité} des données face aux cyberattaques.
+    \item La \textbf{protection de la vie privée.}   
+    \item La \textbf{compatibilité} entre les différents systèmes (interopérabilité).
+    \item et la \textbf{durabilité} écologique des équipements numériques.
+\end{itemize}
+
+\subsection{Perspectives}
+L’avenir de ces technologies est très prometteur.  
+
+\begin{itemize}
+    \item La \textbf{6G} et les \textbf{communications quantiques}  
+    \item La \textbf{cryptographie post-quantique}   
+    \item L’\textbf{identité numérique décentralisée} 
+    \item Les \textbf{systèmes biométriques}  
+\end{itemize}
+
+Ces évolutions permettront des échanges plus rapides, plus sûrs et plus intelligents.  
+Elles nécessitent toutefois un cadre juridique et éthique solide pour garantir une utilisation responsable.
+
+
+
+%%
+%%
+
+\clearpage
+\pagenumbering{gobble}
+\thispagestyle{empty}
+\section*{Conclusion}
+\addcontentsline{toc}{section}{Conclusion}
+
+Les technologies de communication et d’identification sont aujourd’hui indispensables.  
+Elles simplifient la vie quotidienne, renforcent la sécurité et améliorent l’efficacité.  
+
+Cependant, elles présentent aussi des risques pour la confidentialité et l’éthique.  
+Le véritable enjeu est de trouver un équilibre entre \textbf{innovation}, \textbf{sécurité}  
+et \textbf{respect des libertés individuelles}.
+
+\clearpage 
+
+%%
+%%
+
+\section*{Références} 
+\addcontentsline{toc}{section}{Références} 
+\printbibliography[heading=none]  
+\end{document}

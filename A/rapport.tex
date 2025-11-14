@@ -1,0 +1,105 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{setspace}
+\usepackage{geometry}
+\usepackage{cite}
+\usepackage{url}
+
+\geometry{margin=2.5cm}
+\onehalfspacing
+
+
+\title{\textbf{L'exploitation de l'IA pour manipuler les seniors sur les réseaux sociaux}}
+\author{Nuno Goncalves\\Thomas Clement-Manent\\Quentin Nguyen\\Salim Madani\\Jeff Bernabeo}
+\date{Novembre 2025}
+
+\begin{document}
+
+\maketitle
+\newpage
+
+\tableofcontents
+\newpage
+
+\section{Introduction}
+
+Les réseaux sociaux comptent aujourd'hui plus de 3 milliards d'utilisateurs dans le monde. La part des seniors qui utilise Internet est en forte croissance, mais est particulièrement vulnérable aux arnaques. Des enquêtes récentes révèlent que des pages Facebook utilisent massivement des images générées par intelligence artificielle pour créer de faux contenus émotionnels, ciblant spécifiquement les internautes les plus âgés~\cite{lemonde_ia_facebook2024}.
+
+L’arrivée de l'intelligence artificielle générative a grandement amplifié ces risques.
+L'IA permet désormais de créer des contenus ultra-convaincants tel que :
+\begin{itemize}
+    \item Textes sans fautes générés par ChatGPT
+    \item Deepfakes audio et vidéo
+    \item Chatbots capables de maintenir des conversations crédibles
+\end{itemize} 
+
+
+Ces récentes technologies ont transformé le paysage de la cybercriminalité.
+
+\newpage
+\section{Les mécanismes de manipulation sur les réseaux sociaux}
+
+Avant l'arrivée de l'IA, les arnaques reposaient sur le \textit{social engineering} : 
+\begin{itemize}
+    \item la capacité des arnaqueurs à convaincre
+    \item messages de phishing mal rédigés
+    \item messages de discussions pré-faits 
+\end{itemize} 
+Cela demandait une grande main d'œuvre et était facilement discernable, les arnaques sophistiquées étaient rares et destinées aux personnes riches ou célèbres.
+
+Depuis, les \textit{Large Language Models} comme ChatGPT permettent de générer des textes parfaitement rédigés, sans fautes. Les arnaqueurs exploitent l'IA pour générer des messages personnalisés et ciblés, automatiser les conversations avec des chatbots, et créer des deepfakes audio et vidéo imitant des proches ou des célébrités. Des pages Web ont même recours à des arnaques utilisant des images générées par l’IA pour créer de l'engagement et générer des revenus publicitaires~\cite{lemonde_ia_facebook2024}.
+
+Les \textit{deepfakes} représentent une menace particulièrement préoccupante. Ces contenus générés par IA utilisent des réseaux antagonistes génératifs (GANs) pour créer des vidéos ou audios hyperréalistes et sans filtre. Cette technologie est particulièrement risquée pour les seniors qui eux sont dépassés par l’informatique, n’étant pas familier avec toutes les technologies de ces dernières années.
+
+\newpage
+\section{Vulnérabilités spécifiques des seniors}
+
+Les seniors présentent des vulnérabilités spécifiques qui font d’eux les cibles parfaites. Malheureusement, ils ont une confiance accrue dans les institutions, sont plus isolés socialement (les \textit{escroqueries sentimentales} touchent particulièrement cette population), et ont moins développé les réflexes de méfiance des générations plus jeunes.
+
+Techniquement, les seniors sont moins familiers avec les signaux d'alerte et ont plus de difficultés à vérifier les sources en ligne (mémé qui clique sur toutes les pop-up et qui partage un peu trop sa vie privée). 
+
+\newpage
+\section{Étude de cas : L'arnaque au faux Brad Pitt}
+
+En 2023, une femme française de 68 ans a été victime d'une arnaque ciblée sur Facebook. Un faux profil usurpant l'acteur Brad Pitt l'a contactée, utilisant des deepfakes vidéo et audio pour créer l'illusion d'une conversation authentique avec la célébrité.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.5\textwidth]{bradpitt.jpg}
+\caption{Exemple d'arnaque utilisant l'identité de Brad Pitt sur les réseaux sociaux}
+\end{figure}
+
+Le profil utilisait des vidéos générées par IA où « Brad Pitt » s'adressait directement à la victime par son prénom, créant un sentiment de proximité et d'authenticité. Les messages étaient générés par ChatGPT pour imiter le style de communication de l'acteur, et des appels vidéo utilisant des deepfakes vocaux renforçant l'illusion.
+
+Après avoir établi une « relation » pendant 1 an, les demandes d'argent sont apparues : d'abord pour des « projets humanitaires », puis pour des « urgences personnelles », enfin pour financer un « voyage pour se rencontrer »~\cite{youtube_ia_arnaque}.
+
+La victime a transféré au total plus de 200 000 euros avant que sa famille ne découvre l'arnaque. L'enquête a révélé un réseau international utilisant des outils d'IA accessibles en ligne pour créer ces deepfakes. Cette arnaque illustre parfaitement comment l'IA permet de créer des illusions ultra-convaincantes qui exploitent la confiance et l'émotion des seniors~\cite{figaro_brad_pitt2025}. Plus récemment encore, une Américaine a perdu 360 000 euros en pensant entretenir une relation avec une fausse star de Netflix~\cite{figaro_brad_pitt2025}.
+
+\newpage
+\section{Enjeux de sécurité numérique}
+
+Face à cette menace, des sites gouvernementaux comme Cybermalveillance.gouv.fr~\cite{cybermalveillance2025} proposent des ressources de prévention et d'assistance. Les réseaux sociaux ont également leur rôle à jouer dans la détection et la prévention des arnaques.
+
+L'authentification à deux facteurs (2FA) reste l'une des protections les plus efficaces, mais elle est rarement utilisée par les seniors et reste inutile si la personne senior a déjà pris la décision de succomber à l’arnaque. Des solutions technologiques émergent : utilisation de l'IA pour détecter les fraudes, watermark sur les contenus générés par IA, ou encore des interfaces simplifiées et sécurisées pour seniors.
+
+Sur le plan légal, l'Union Européenne travaille sur un \textit{Artificial Intelligence Act} pour réguler l'utilisation malveillante de l'IA~\cite{cnil_ia2025}. Cela pousse les plateformes sociales à avoir une part de responsabilité, et fait l'objet de débats législatifs dans plusieurs pays.
+
+\newpage
+\section{Conclusion}
+
+L’intelligence artificielle évolue de façon quasi exponentielle, les vérités et limites sont repoussées tous les jours, ce qui rend ce rythme impossible à suivre pour les seniors. 
+
+À l’heure actuelle, une nouvelle IA permet désormais de changer son visage en temps réel à partir d’une seule image de la personne, tout cela de façon gratuite et pratiquement indiscernable. Cette technologie ouvre la voie à des arnaques encore plus crédibles et difficilement détectables.
+
+Ce qu’il faut retenir de cet exposé, c’est que c’est à notre tour de surveiller nos parents et grands-parents, de les sensibiliser et de les empêcher d'interagir avec ce type de contenu. Même si Brad Pitt leur envoie un message sur Facebook.
+
+
+\bibliographystyle{plain}
+\bibliography{rapport}
+
+\end{document}
