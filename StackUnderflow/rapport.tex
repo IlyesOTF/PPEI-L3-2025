@@ -1,41 +1,125 @@
 \documentclass[a4paper,11pt]{article}
 
-\usepackage[francais]{babel}
+
+\usepackage[french]{babel}
 \usepackage[no-math]{fontspec}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+
+\usepackage{hyperref}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
 
 %%
 %%
 
-\title{Titre du rapport}
-\author{Nom du groupe: liste de ses membres}
-\date{Année universitaire}
+\title{La Technologie Blockchain}
+\author{StackUnderflow : Rayane Aitbraham,Salah Benrabah,\\Meziane Nouali, Lina Ouallam, Karine Sena}
+\date{Année universitaire : 2025--2026}
 
 \begin{document}
 
 \maketitle
 
 \begin{abstract}
-  Résumé du rapport.
+Ce rapport présente les principes fondamentaux de la technologie \emph{blockchain}, 
+ses mécanismes de fonctionnement, ainsi que ses principales applications dans divers domaines tels que la finance,
+ la logistique et la cybersécurité. Chaque section inclut des références scientifiques ou techniques
+ pour approfondir la compréhension.
 \end{abstract}
 
 %%
 %%
+\tableofcontents
+\newpage
 
 \section{Introduction}
+La \textbf{blockchain} est une technologie de stockage et de transmission d’informations, transparente,
+ sécurisée et fonctionnant sans organe central de contrôle. Elle repose sur un registre distribué 
+ et un mécanisme de consensus permettant à plusieurs acteurs de valider des transactions de manière 
+ décentralisée \cite{nakamoto2008bitcoin}.  
+
+Cette technologie a été popularisée par la cryptomonnaie Bitcoin \cite{nakamoto2008bitcoin} 
+et s’est étendue à d’autres applications comme Ethereum \cite{buterin2014ethereum}. 
+La blockchain permet d’éviter les fraudes, d’assurer la traçabilité des informations 
+et de renforcer la confiance entre utilisateurs 
+d’un réseau décentralisé \cite{drescher2017basics,binanceacademy2021blockchain,coinbase2023blockchain}.
 
 %%
 %%
+\section{Fonctionnement de la Blockchain}
+\subsection{Le registre distribué}
+Le registre distribué est l’élément central de la blockchain.
+ Chaque bloc contient un ensemble de transactions validées,
+  chaînées entre elles grâce à des fonctions de hachage cryptographiques \cite{drescher2017basics}.
+ Chaque nœud du réseau possède une copie complète du registre, 
+ ce qui garantit la transparence et la sécurité des données.  
 
-% d'autres sections
+\subsection{Le mécanisme de consensus}
+Pour valider un bloc et le rajouter à la chaîne, les nœuds utilisent un mécanisme de consensus :  
+\begin{itemize}
+    \item \textit{Proof-of-Work (PoW)} : résolution de calculs complexes, 
+    utilisé notamment par Bitcoin \cite{nakamoto2008bitcoin}.  
+    \item \textit{Proof-of-Stake (PoS)} : validation basée sur la quantité de 
+    cryptomonnaie détenue, utilisé par Ethereum 2.0 \cite{buterin2014ethereum}.  
+\end{itemize}
 
 %%
 %%
+\subsection{La cryptographie et la sécurité}
+La sécurité de la blockchain repose sur :  
+\begin{itemize}
+    \item La cryptographie asymétrique : chaque utilisateur possède une clé publique 
+    et une clé privée. La clé privée sert à signer les transactions, tandis que la clé 
+    publique permet de vérifier ces signatures \cite{coinbase2023blockchain}.  
+    \item Les fonctions de hachage : chaque bloc contient le hachage du bloc précédent,
+     rendant impossible toute modification sans être détectée \cite{drescher2017basics}.  
+\end{itemize}
 
+%%
+%% d'autres sections 
+\section{Applications}
+\subsection{Finance et cryptomonnaies}
+Les cryptomonnaies comme Bitcoin et Ethereum sont les applications les plus connues de la blockchain \cite{nakamoto2008bitcoin,buterin2014ethereum}.
+ Elles permettent des transactions sécurisées entre pairs, sans intermédiaire bancaire, et offrent une transparence totale sur les flux financiers.  
+
+\subsection{Supply Chain et traçabilité}
+La blockchain est utilisée pour suivre les produits tout au long de leur chaîne d’approvisionnement \cite{binanceacademy2021blockchain}. 
+Elle permet de garantir la provenance, d’éviter la contrefaçon et d’améliorer l’efficacité des processus logistiques,
+ en assurant que chaque étape est enregistrée de façon immuable sur la blockchain.
+
+\subsection{Contrats intelligents (Smart Contracts)}
+Les \textit{smart contracts} automatisent l’exécution d’accords sans intermédiaire \cite{buterin2014ethereum}. 
+Ces programmes sont stockés sur la blockchain et s’exécutent automatiquement 
+lorsque les conditions définies sont remplies, ce qui réduit le risque d’erreurs humaines ou de fraude.
+
+%%
+%%
+\section{Limites et perspectives}
+\subsection{Scalabilité et consommation énergétique}
+Le PoW consomme beaucoup d’énergie, limitant la scalabilité \cite{nakamoto2008bitcoin}.
+ Des alternatives comme le PoS ou des blockchains hybrides sont explorées pour réduire l’impact environnemental,
+  tout en maintenant la sécurité et la décentralisation.
+
+\subsection{Interopérabilité et standardisation}
+Les blockchains sont souvent incompatibles entre elles, ce qui rend difficile la communication inter-réseaux \cite{drescher2017basics}. 
+Des projets comme Polkadot ou Cosmos tentent de résoudre ce problème en créant des passerelles et des protocoles communs.
+
+\subsection{Vers la blockchain 3.0}
+Les blockchains de nouvelle génération cherchent à améliorer vitesse, durabilité et compatibilité, 
+tout en supportant des smart contracts complexes \cite{buterin2014ethereum}. 
+Cela ouvre la voie à des applications plus ambitieuses dans la finance, la logistique ou encore la santé.
+
+%%
+%%
 \section{Conclusion}
+En conclusion, la blockchain constitue une innovation majeure promettant une plus grande transparence 
+et confiance dans les échanges numériques. Cependant, elle reste confrontée à des défis techniques, 
+économiques et réglementaires avant une adoption globale \cite{coinbase2023blockchain}.
 
 %%
 %%
-
 \bibliographystyle{plain}
 \bibliography{rapport}
 
