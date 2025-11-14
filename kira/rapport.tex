@@ -32,18 +32,45 @@ BENKHIDER Dina
 \date{\large Octobre 2025}
 
 \begin{document}
+\documentclass[a4paper,11pt]{article}
+
+% Encodage et langue
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+
+% Images / graphiques
+\usepackage{graphicx}
+\usepackage{wrapfig}
+\usepackage{hyperref}
+
+% Mise en forme
+\setlength{\parskip}{0.8em}
+\setlength{\parindent}{0pt}
 
 % ------------------------------
-% PAGE DE GARDE
+% MÉTADONNÉES DU DOCUMENT
 % ------------------------------
+\title{Le Dark Web}
+\author{}
+\date{}
+
+\begin{document}
 \begin{titlepage}
     \centering
-    \includegraphics[width=0.3\textwidth]{logoUniv.jpg}\\[1cm]
-    \vspace*{2cm}
+
+    % Logo
+    \includegraphics[width=0.3\textwidth]{logoUniv.jpg}\\[1.5cm]
+
+    % Titre
     {\Huge \textbf{LE DARK WEB} \par}
-      \vspace{1.5cm}
-    {\Large \textbf{Projet Personnel d'Etudes et d'Insertiont } \par}
+    \vspace{1.5cm}
+
+    % Sous-titre
+    {\Large Projet Personnel d'Études et d'Insertion \par}
     \vspace{2cm}
+
+    % Auteurs
     {\large
     Présenté par : \\
     AIT MEZIANE Amina \\
@@ -51,12 +78,16 @@ BENKHIDER Dina
     OUAZIB Lamia \\
     HADDOUCHE Melissa Ferroudja \\
     BENKHIDER Dina \par}
+
     \vspace{3cm}
+
     {\large Octobre 2025 \par}
+
     \vfill
-    {\large Licence3 CILS \\ 
-    Université Évry Paris Saclay  \par}
+    {\large Licence 3 CILS \\Université d’Évry Paris-Saclay \par}
+
 \end{titlepage}
+
 
 % ------------------------------
 % PAGE DU SOMMAIRE
@@ -155,7 +186,7 @@ Le Dark Web est également un espace pour des activités criminelles ou illégal
 \begin{figure}[h!]
     \centering
     \includegraphics[width=8cm,keepaspectratio=true]{page3_img1_clean.png}
-    \caption{Prix des données sur le Dark Web (2022)}
+    \caption{Prix des données sur le Dark Web~(2022)}
 \end{figure}
 
 \subsection*{Enjeux de sécurité et de société}
