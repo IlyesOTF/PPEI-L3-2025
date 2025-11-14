@@ -4,15 +4,12 @@
 \usepackage[hidelinks]{hyperref} % raccourcis à partir du sommaire
 \usepackage{url}
 \usepackage{tocloft}
-\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}% Ajoute des points de liaison dans la table des matières
-\setlength{\cftbeforesecskip}{5pt} %Ajuste l'espacement des lignes
 \renewcommand{\thesection}{\Roman{section}} %La numérotation des parties en chiffre Romain
 
 % Définir la police Arial
 \usepackage[no-math]{fontspec}
 \setmainfont{Arial}
-  \newcommand{\sectiontext}[1]{#1} %Pour gérer nos parapgraphe
 
-\newcommand{\minititre}[1]{\textbf{#1}}% Créer une commande les mini-titres [1] pour l'argument et #1 pour que ce soit en gras
+
 \usepackage[super]{natbib} %mettre les référence en exposant
 \usepackage{xcolor} %pour les couleurs
