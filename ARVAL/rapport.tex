@@ -1,5 +1,8 @@
 \documentclass[a4paper,11pt]{article}
 
+\usepackage[french]{babel}
+
+
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 
@@ -15,32 +18,23 @@
 \subsectionfont{\color{purple}}  % Sous-sections en violet
 
 \begin{document}
-\begin{titlepage}
-    \begin{flushright}
-        \includegraphics[width=0.2\textwidth]{logo.png} % Logo en haut à droite
-    \end{flushright}
 
-    \vspace*{4cm} % espace pour centrer verticalement le titre et les auteurs
+\title{
+\includegraphics[width=0.2\textwidth]{logo.png} \\[1cm]    
+\textbf{Dangers de l'IA Générative}}
 
-    \begin{center}
-        {\LARGE \textbf{Dangers de l'IA générative} \par}
-        \vspace{2cm}
+\author{
+ARVAL \\
+Aicha TAHAR BELLAR (20231526) \\
+Alicia MESTOUR (20245443) \\
+Viswadevi NARAYANA (20231925) \\
+Roland UNG (20231933) \\
+Lina EL HATHOUT (20231126)
+}
 
-        ARVAL\\
-        Aicha TAHAR BELLAR (20231526)\\
-        Alicia MESTOUR (20245443)\\
-        Viswadevi NARAYANA (20231925)\\
-        Roland UNG (20231933)\\
-        Lina EL HATHOUT (20231126)\\
+\date{Année universitaire 2025--2026}
 
-        \vspace{2cm}
-        Années 2025-2026
-
-        \begin{abstract}
-         Dans ce projet, nous verrons plusieurs effets négatifs de l’IA : la désinformation et la génération de contenu frauduleux, les discriminations engendrées et les données biaisées, la perte de créativité, la consommation excessive de ressources, et d’autres impacts encore.
-        \end{abstract}
-    \end{center}
-\end{titlepage}
+\maketitle
 
 
 
@@ -85,6 +79,7 @@ Exemple :
 \subsection{Deepfake}
 
 Le deepfake\footnote{vient de "deep learning" (apprentissage profond) et fake (faux)} aussi est dangereux, cela concerne les images, vidéos ou sons crées par l’IA pour tromper le public, créer des contenus malsains\footnote{déplacé et immoral}, arnaquer en se faisant passer pour d’autres personnes\dots 
+Comme montré sur la figure~\ref{fig:image_par_IA}, l’image semble réelle, mais elle a été entièrement créée par une IA.
 
 \begin{tabular}{|p{4cm}|p{4cm}|p{4cm}|}
     \hline
@@ -98,11 +93,14 @@ Le deepfake\footnote{vient de "deep learning" (apprentissage profond) et fake (f
 \end{tabular}
 
 \begin{figure}
-        \centering
-        \includegraphics[width=\linewidth]{image_par_IA.jpg}
-        \caption{image généré par l'IA}
-        \label{fig:imagre_par_IA}
+    \centering
+    \includegraphics[width=\linewidth]{image_par_IA.jpg}
+    \caption{Image générée par l’IA\protect\footnotemark}
+    \label{fig:image_par_IA}
 \end{figure}
+\footnotetext{Source : TF1 Info, "Catastrophes naturelles : les fausses images déferlent sur les réseaux", 26 août 2025, \url{https://www.tf1info.fr/high-tech/videos/video-catastrophes-naturelles-les-fausses-images-deferlent-sur-les-reseaux-48987-2390941.html}}
+
+
 
 \section{Les biais et les discriminations}
 
@@ -132,9 +130,15 @@ Les algorithmes de l’IA s’appuient sur des données humaines. Si ces donnée
 \begin{figure}
         \centering
         \includegraphics[width=\linewidth]{image2.jpg}
-        \caption{Discrimination par l'IA}
+        \caption{Discrimination par l'IA\protect\footnotemark}
         \label{fig:discrimination}
 \end{figure}
+\footnotetext{Source : Tailor Network, \url{https://tailor-network.eu/events/theme-development-workshop-ai-mitigating-bias-disinformation/}}
+
+Comme montré sur la figure~\ref{fig:discrimination}, l'IA peut reproduire des discriminations existantes.
+
+
+
 
 \section{Perte de la créativité humaine et crise de l’art}
 
@@ -145,15 +149,17 @@ Le processus de création inclut des erreurs, des explorations et des sentiments
 
 Autre que la simple reproduction, l’IA déchaine une crise économique et culturelle sérieuse, car, en plus de voler des œuvres et de nuire à la création ainsi qu’au travail d’artistes, elle nuit aussi à leur vie et motivation. Les artistes ont de plus en plus de mal à faire face à des images ou des musiques créées en un instant et pour presque rien, malgré le nombre d’heures et d’efforts investis dans leurs œuvres. Cela rabaisse la vraie valeur de leur labeur et met en péril l’existence de plein de professions artistiques.  
 
-Sur le plan éthique, c'est aussi un problème majeur. Les IA violent les droits d’auteurs et effacent la ligne entre une inspiration légitime et un plagiat pur et simple. On le voit désormais comme un simple output d'algorithme, standardisé et sans aucune émotion. Et donc, au lieu de booster la créativité, l’IA la détruit complètement. Elle remplace la recherche de sens profond par une efficacité technique froide et impersonnelle. 
+Sur le plan éthique, c'est aussi un problème majeur. Les IA violent les droits d’auteurs et effacent la ligne entre une inspiration légitime et un plagiat pur et simple. On le voit désormais comme un simple output d'algorithme, standardisé et sans aucune émotion. Et donc, au lieu de booster la créativité, l’IA la détruit complètement. Elle remplace la recherche de sens profond par une efficacité technique froide et impersonnelle. Comme nous pouvons le voir sur l'image en dessous (figure~\ref{fig:art_ia}), l'art généré par l'IA manque souvent de la profondeur émotionnelle et de l'originalité que l'on trouve dans l'art créé par des humains.
 
-\newpage
+
 \begin{figure}
-        \centering
-        \includegraphics[width=\linewidth]{image3.jpg}
-        \caption{Difference entre art humain et art par IA}
-        \label{fig:art_ia}
+    \centering
+    \includegraphics[width=\linewidth]{image3.jpg}
+    \caption{Différence entre art humain et art par IA\protect\footnotemark}
+    \label{fig:art_ia}
 \end{figure}
+\footnotetext{Source : Unbox / Facebook, "AI Art vs. Human Art", \url{https://www.facebook.com/unboxfactory/posts/ai-art-vs-human-artai-generated-art-is-fast-scalable-and-often-visually-stunning/714765090874544/}}
+
 
 \section{Impacts sur l’environnement}
 

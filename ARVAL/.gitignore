@@ -1,8 +1,13 @@
+
 *.aux
 *.log
-*.toc
 *.out
+*.toc
+*.gz
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.lof
+*.lot
 *.bbl
 *.blg
-*.synctex.gz
-*.pdf
