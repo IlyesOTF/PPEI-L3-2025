@@ -1,115 +1,203 @@
-\documentclass[aspectratio=169]{beamer}
+\documentclass{beamer}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\usetheme{Madrid}
+\usecolortheme{dolphin}
+
+
 \usepackage{graphicx}
-\usepackage{hyperref}
+\usepackage[absolute,overlay]{textpos}
 
+% --- LOGO HAUT DROITE ---
+\newcommand{\TopRightLogo}{%
+\begin{textblock*}{2cm}(0.93\textwidth,0.2cm)
+\includegraphics[height=0.5cm]{logo.png}
+\end{textblock*}
+}
+
+% --- FOOTER PERSONNALISÉ ---
+\setbeamertemplate{footline}{
+\begin{beamercolorbox}[wd=\paperwidth,ht=2.5ex,dp=1ex,center]{author in head/foot}
+\textbf{Technologie de la Blockchain}
+\end{beamercolorbox}
+}
+
+% --- INFO DOCUMENT ---
 \title{La Technologie Blockchain}
-\author{StackUnderflow : Rayane Aitbraham, Salah Benrabah, Meziane Nouali, Lina Ouallam, Karine Sena}
-\institute{Année universitaire : 2025–2026}
-\date{24/11/2025}
+\author{Rayane Aitbraham\\ Salah Benrabah \\
+Meziane Nouali\\ Lina Ouallam\\ Karine Sena}
+\institute{Année universitaire : 2025--2026}
+\date{}
 
 \begin{document}
 
-% Page de titre
+% ------------------------------------------------------
+% PAGE DE TITRE
+% ------------------------------------------------------
 \begin{frame}
-  \titlepage
+\TopRightLogo
+\titlepage
 \end{frame}
 
-% Slide 1 : Introduction
+% ------------------------------------------------------
+% TABLE DES MATIÈRES (CLICABLE)
+% ------------------------------------------------------
+\begin{frame}{Table des matières}
+\TopRightLogo
+\tableofcontents
+\end{frame}
+
+% ======================================================
+% 1 — INTRODUCTION
+% ======================================================
+\section{Introduction}
+
 \begin{frame}{Introduction}
+\TopRightLogo
+La blockchain est une technologie de stockage et de partage de données qui fonctionne sans autorité centrale. Elle permet à plusieurs utilisateurs de maintenir un registre commun, sécurisé et transparent.
+Grâce à sa structure décentralisée et à la cryptographie, elle assure l’intégrité des informations et rend les échanges fiables et difficiles à falsifier. Elle repose sur :
 \begin{itemize}
-    \item Technologie de stockage et de transmission d'informations, transparente et sécurisée.
-    \item Fonctionne sans organe central de contrôle.
-    \item Popularisée par Bitcoin et étendue à d'autres applications comme Ethereum.
-    \item Permet d'éviter les fraudes, d'assurer la traçabilité et de renforcer la confiance dans un réseau décentralisé.
+\item un registre distribué,
+\item un mécanisme de consensus,
+\item une forte sécurité cryptographique.
 \end{itemize}
 \end{frame}
 
-% Slide 2 : Fonctionnement - Registre distribué
-\begin{frame}{Fonctionnement - Registre distribué}
-\begin{itemize}
-    \item Chaque bloc contient un ensemble de transactions validées.
-    \item Les blocs sont chaînés grâce à des fonctions de hachage cryptographiques.
-    \item Chaque nœud du réseau possède une copie complète du registre.
-    \item Assure transparence et sécurité des données.
-\end{itemize}
-% \includegraphics[width=0.7\textwidth]{chaine_blocs.png} % Image illustrative optionnelle
-\end{frame}
+% ======================================================
+% 2 — FONCTIONNEMENT
+% ======================================================
+\section{Fonctionnement de la Blockchain}
 
-% Slide 3 : Fonctionnement - Mécanisme de consensus
-\begin{frame}{Fonctionnement - Mécanismes de consensus}
+% --- 2.1 ---
+\subsection{Le registre distribué}
+
+\begin{frame}{Le registre distribué}
+\TopRightLogo
 \begin{itemize}
-    \item \textbf{Proof-of-Work (PoW)} : résolution de calculs complexes (Bitcoin).
-    \item \textbf{Proof-of-Stake (PoS)} : validation basée sur la quantité de cryptomonnaie détenue (Ethereum 2.0).
-    \item Permet de valider un bloc et de l'ajouter à la chaîne de manière décentralisée.
+\item Chaque bloc contient des transactions validées.
+\item Les blocs sont liés par des fonctions de hachage.
+\item Chaque nœud possède une copie complète du registre.
 \end{itemize}
 \end{frame}
 
-% Slide 4 : Fonctionnement - Cryptographie et sécurité
-\begin{frame}{Fonctionnement - Cryptographie et sécurité}
+% --- 2.2 ---
+\subsection{Le mécanisme de consensus}
+
+\begin{frame}{Mécanismes de consensus}
+\TopRightLogo
+Deux principaux modèles :
 \begin{itemize}
-    \item Cryptographie asymétrique : clé privée pour signer, clé publique pour vérifier.
-    \item Chaque bloc contient le hachage du bloc précédent.
-    \item Modification d'un bloc = détection immédiate par le réseau.
+\item \textbf{Proof-of-Work (PoW)} : résolution de calculs complexes.
+\item \textbf{Proof-of-Stake (PoS)} : validation basée sur la mise sous séquestre.
 \end{itemize}
 \end{frame}
 
-% Slide 5 : Applications - Finance et cryptomonnaies
-\begin{frame}{Applications - Finance et Cryptomonnaies}
+% --- 2.3 ---
+\subsection{Cryptographie et sécurité}
+
+\begin{frame}{Cryptographie et sécurité}
+\TopRightLogo
 \begin{itemize}
-    \item Transactions sécurisées entre pairs.
-    \item Pas besoin d'intermédiaires bancaires.
-    \item Transparence totale sur les flux financiers.
+\item Cryptographie asymétrique (clé publique / clé privée)
+\item Fonctions de hachage : intégrité du chaînage des blocs
+\item Signature numérique pour la validation des transactions
 \end{itemize}
 \end{frame}
 
-% Slide 6 : Applications - Supply Chain et traçabilité
-\begin{frame}{Applications - Supply Chain et Traçabilité}
+% ======================================================
+% 3 — APPLICATIONS
+% ======================================================
+\section{Applications}
+
+% --- 3.1 ---
+\subsection{Finance et cryptomonnaies}
+
+\begin{frame}{Finance et cryptomonnaies}
+\TopRightLogo
 \begin{itemize}
-    \item Suivi des produits tout au long de la chaîne d'approvisionnement.
-    \item Garantie de provenance et lutte contre la contrefaçon.
-    \item Optimisation des processus logistiques grâce à l'enregistrement immuable des étapes.
+\item Bitcoin, Ethereum : paiement pair-à-pair sécurisé
+\item Pas d’intermédiaire bancaire
+\item Transparence totale des transactions
 \end{itemize}
 \end{frame}
 
-% Slide 7 : Applications - Smart Contracts
-\begin{frame}{Applications - Contrats intelligents (Smart Contracts)}
+% --- 3.2 ---
+\subsection{Supply Chain et traçabilité}
+
+\begin{frame}{Supply Chain et traçabilité}
+\TopRightLogo
 \begin{itemize}
-    \item Programmes auto-exécutables stockés sur la blockchain.
-    \item Exécution automatique lorsque les conditions définies sont remplies.
-    \item Réduction du risque d'erreurs humaines ou de fraude.
+\item Traçabilité complète des produits
+\item Lutte contre la contrefaçon
+\item Optimisation des chaînes logistiques
 \end{itemize}
 \end{frame}
 
-% Slide 8 : Limites et perspectives
-\begin{frame}{Limites et perspectives}
+% --- 3.3 ---
+\subsection{Contrats intelligents}
+
+\begin{frame}{Contrats intelligents (Smart Contracts)}
+\TopRightLogo
 \begin{itemize}
-    \item Scalabilité et consommation énergétique : PoW très énergivore.
-    \item Interopérabilité : blockchains souvent incompatibles entre elles.
-    \item Vers la blockchain 3.0 : vitesse, durabilité et smart contracts plus complexes.
+\item Exécution automatique d’accords
+\item Suppression des intermédiaires
+\item Réduction des erreurs humaines et fraudes
 \end{itemize}
 \end{frame}
 
-% Slide 9 : Conclusion
+% ======================================================
+% 4 — LIMITES ET PERSPECTIVES
+% ======================================================
+\section{Limites et perspectives}
+
+% --- 4.1 ---
+\subsection{Scalabilité et énergie}
+
+\begin{frame}{Scalabilité et consommation énergétique}
+\TopRightLogo
+\begin{itemize}
+\item PoW très énergivore
+\item Limite du nombre de transactions par seconde
+\item Solutions : PoS, sidechains, blockchains hybrides
+\end{itemize}
+\end{frame}
+
+% --- 4.2 ---
+\subsection{Interopérabilité}
+
+\begin{frame}{Interopérabilité et standardisation}
+\TopRightLogo
+\begin{itemize}
+\item Blockchains souvent incompatibles
+\item Besoin de protocoles communs
+\item Exemples : Polkadot, Cosmos
+\end{itemize}
+\end{frame}
+
+% --- 4.3 ---
+\subsection{Blockchain 3.0}
+
+\begin{frame}{Vers la Blockchain 3.0}
+\TopRightLogo
+\begin{itemize}
+\item Plus rapide
+\item Plus durable
+\item Smart contracts avancés
+\item Applications dans finance, logistique, santé
+\end{itemize}
+\end{frame}
+
+% ======================================================
+% 5 — CONCLUSION
+% ======================================================
+\section{Conclusion}
+
 \begin{frame}{Conclusion}
+\TopRightLogo
 \begin{itemize}
-    \item Blockchain = innovation majeure pour la transparence et la confiance numérique.
-    \item Défis : énergie, standardisation, adoption globale.
-    \item Perspectives : applications dans finance, logistique, santé et bien plus.
+\item Technologie prometteuse
+\item Renforce la transparence et la confiance
+\item Reste limitée par des défis techniques et réglementaires
 \end{itemize}
-\end{frame}
-
-% Slide 10 : Références
-\begin{frame}{Références}
-\begin{enumerate}
-    \item Binance Academy. What is blockchain and how does it work? 2023. \url{https://www.binance.com/en/academy/articles/what-is-blockchain-and-how-does-it-work}
-    \item Vitalik Buterin. Ethereum: A next-generation smart contract and decentralized application platform. 2014. \url{https://ethereum.org/en/whitepaper/}
-    \item Coinbase. What is a blockchain? 2023. \url{https://www.coinbase.com/en-fr/learn/crypto-basics/plp-what-is-a-blockchain}
-    \item Daniel Drescher. Blockchain Basics: A Non-Technical Introduction in 25 Steps. Apress, 2017.
-    \item Satoshi Nakamoto. Bitcoin: A peer-to-peer electronic cash system. 2008.
-\end{enumerate}
 \end{frame}
 
 \end{document}
