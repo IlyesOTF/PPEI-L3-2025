@@ -1,0 +1,57 @@
+\section{Les bases de la communication dans un jeu multijoueur}
+
+\begin{frame}
+    \frametitle{Les bases de la communication}
+
+    \begin{center}
+        \textbf{Du joueur au serveur — le voyage d’une donnée}
+    \end{center}
+
+    \vspace{0.3cm}
+
+    \begin{columns}
+        \begin{column}{0.55\textwidth}
+            \begin{center}
+                \includegraphics[width=\linewidth]{diapo_assets/data_transfer.jpg}
+            \end{center}
+        \end{column}
+
+        \begin{column}{0.45\textwidth}
+            Conversion d'action (tir, saut ou mouvement) en un paquet de données envoyé via Internet.\\[1em]
+
+            Deux protocoles assurent ce transport : 
+            \textbf{TCP}
+            \textbf{ET}
+            \textbf{UDP}
+        \end{column}
+    \end{columns}
+    
+\end{frame}
+
+\begin{frame}
+    \frametitle{Les bases de la communication}
+
+    \begin{center}
+        \large \textbf{Le rôle des serveurs}
+    \end{center}
+
+    \vspace{0.3cm}
+
+    \begin{columns}
+        \begin{column}{0.5\textwidth}
+            Les serveurs agissent comme arbitres.\\[1em]
+            
+            \textbf{Tick Rate} : une fréquence de mise à jour 
+            mesurée en «~ticks~» par seconde.\\[1em]
+
+            Exemple : \textit{CS:GO} fonctionne à 64 ticks/s (serveurs publics) 
+            et 128 ticks/s (compétitifs).
+        \end{column}
+
+        \begin{column}{0.5\textwidth}
+            \begin{center}
+                \includegraphics[width=\linewidth]{diapo_assets/csgo_logo.png}
+            \end{center}
+        \end{column}
+    \end{columns}
+\end{frame}
