@@ -17,9 +17,11 @@
 
 % SOMMAIRE
  
-\begin{frame}{Sommaire}
-    \tableofcontents
-\end{frame}
+\AtBeginSection[]{
+    \begin{frame}{Sommaire}
+        \tableofcontents[currentsection]
+    \end{frame}
+}
 
 \include{sections/partie1_diapo}
 \include{sections/partie2_diapo} 
