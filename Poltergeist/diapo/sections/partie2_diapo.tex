@@ -1,0 +1,128 @@
+\begin{frame}
+    \frametitle{Les architectures réseau dans les jeux multijoueurs}
+    \framesubtitle{Architecture client–serveur}
+
+    \begin{columns}[T]
+
+        % Image
+        \begin{column}{0.55\textwidth}
+            \vspace{-0.3cm}
+            \begin{center}
+                \includegraphics[width=0.88\linewidth]{diapo_assets/client_serveur.png}
+            \end{center}
+        \end{column}
+
+        % Texte
+        \begin{column}{0.52\textwidth}
+            {\footnotesize
+
+            \textbf{Principe}
+            \begin{itemize}
+                \item Un serveur central « autoritaire ».
+                \item Les clients envoient leurs actions au serveur.
+                \item Le serveur valide et renvoie l’état du jeu.
+            \end{itemize}
+
+            \vspace{0.4em}
+
+            \textbf{Avantages}
+            \begin{itemize}
+                \item Limite la triche.
+                \item Synchronisation homogène.
+            \end{itemize}
+
+            \vspace{0.4em}
+
+            \textbf{Limites}
+            \begin{itemize}
+                \item Forte dépendance réseau.
+                \item Risque de surcharge serveur.
+            \end{itemize}
+
+            }
+        \end{column}
+    \end{columns}
+\end{frame}
+% ---------------------- DIAPO 2
+\begin{frame}
+    \frametitle{Les architectures réseau dans les jeux multijoueurs}
+    \framesubtitle{Architecture peer–to–peer (P2P)}
+
+    \begin{columns}[T]
+        \begin{column}{0.48\textwidth}
+            \vspace{-0.3cm}
+            \begin{center}
+                \includegraphics[width=0.90\linewidth]{diapo_assets/peer_to_peer.png}
+            \end{center}
+        \end{column}
+
+        \begin{column}{0.52\textwidth}
+            {\footnotesize
+
+            \textbf{Principe}
+            \begin{itemize}
+                \item Communication directe entre joueurs.
+                \item Pas de serveur central.
+            \end{itemize}
+
+            \vspace{0.3em}
+
+            \textbf{Avantages}
+            \begin{itemize}
+                \item Coûts d’infrastructure réduits.
+                \item Faible consommation serveur.
+            \end{itemize}
+
+            \vspace{0.3em}
+
+            \textbf{Limites}
+            \begin{itemize}
+                \item Très vulnérable à la triche.
+                \item Qualité dépend du réseau des joueurs.
+                \item Forte désynchronisation possible.
+            \end{itemize}
+
+            }
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% ----------------------------- DIAPO 3
+
+\begin{frame}
+    \frametitle{Les architectures réseau dans les jeux multijoueurs}
+    \framesubtitle{Architectures hybrides}
+
+    \begin{columns}[T]
+        \begin{column}{0.50\textwidth}
+            \begin{center}
+                \includegraphics[width=0.50\linewidth]{diapo_assets/fortnite.png}
+
+                \vspace{0.3cm}
+
+                \includegraphics[width=0.50\linewidth]{diapo_assets/warzone.png}
+            \end{center}
+        \end{column}
+        
+        \begin{column}{0.50\textwidth}
+            {\footnotesize
+
+            \textbf{Principe}
+            \begin{itemize}
+                \item Serveur central pour valider les actions critiques.
+                \item Échanges directs entre joueurs pour réduire la latence.
+            \end{itemize}
+
+            \vspace{0.3em}
+
+            \textbf{Avantages}
+            \begin{itemize}
+                \item Performance améliorée.
+                \item Stabilité accrue.
+                \item Bonne protection contre la triche.
+            \end{itemize}
+
+            }
+        \end{column}
+    \end{columns}
+\end{frame}
