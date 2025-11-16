@@ -1,28 +1,100 @@
-\documentclass[aspectratio=169]{beamer}
-
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\documentclass{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
 \usepackage{graphicx}
 
-%%
-%%
+\usetheme{Warsaw}
+\usecolortheme{beaver}
 
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+\setbeamercolor{normal text}{fg=white}
+\setbeamercolor{frametitle}{bg=red, fg=white}
+\setbeamercolor{title}{bg=red, fg=white}
+\setbeamercolor{subtitle}{fg=white}
+\setbeamercolor{author}{fg=white}
+\setbeamercolor{institute}{fg=white}
+\setbeamercolor{date}{fg=white}
+
+\usebackgroundtemplate{%
+  \includegraphics[width=\paperwidth,height=\paperheight]{images/background.jpg}%
+}
+
+\title{Étude d'un Bitflip sur Super Mario 64}
+\subtitle{L'incident du rayon cosmique}
+\author{SYN : Samy Bounaga, Yanis Hadj Cherif et Nidal Fayed}
+\date{Novembre 2025}
+\institute{Université Évry Paris-Saclay}
 
 \begin{document}
 
-%%
-%%
-
+%PAGE 1
 \begin{frame}
-  \titlepage
+    \includegraphics[width=3cm]{images/logoUniv.png}
+    \titlepage
 \end{frame}
 
-%%
-%%
+% PAGE 2 
+\begin{frame}{Introduction}
+\small
+Les jeux vidéo sont devenus un pilier culturel majeur. Certains titres sont connus pour leurs mécaniques innovantes, d’autres pour leurs glitchs surprenants.
+
+\medskip
+
+\textbf{Glitch :} Bug provoquant un comportement inattendu.\newline  
+\textbf{Speedrun :} Finir un jeu le plus rapidement possible, parfois grâce aux glitchs.
+
+\centering
+\vspace{0.4cm}
+\includegraphics[width=0.7\textwidth]{images/jaquette.jpg}
+\end{frame}
+
+% PAGE 3
+\begin{frame}{Le mythe du speedrun sur Super Mario 64}
+\small
+En 2013, le streamer \textbf{DOTA\_Teabag} déclenche un glitch jamais vu : Mario est soudainement projeté beaucoup plus haut que prévu dans Tick Tock Clock.
+
+\medskip
+Un saut impossible à reproduire, qui devient un mythe du speedrun.
+
+\medskip
+
+\begin{columns}
+\column{0.5\textwidth}
+\includegraphics[width=\linewidth]{images/bug1.JPG}
+\column{0.5\textwidth}
+\includegraphics[width=\linewidth]{images/bug2.JPG}
+\end{columns}
+\end{frame}
+
+%PAGE 4 
+\begin{frame}{La théorie raisonnable du bit-flip}
+\small
+Le bit-flip correspond à l’inversion accidentelle d’un bit dans la RAM. Il pourrait expliquer la téléportation étrange observée.
+
+\medskip
+
+Causes probables : fuite de courant, variation de tension, usure matérielle, interférences électriques.
+
+\begin{columns}
+\column{0.5\textwidth}
+\includegraphics[width=\linewidth]{images/bitflip.JPG}
+\column{0.5\textwidth}
+\includegraphics[width=\linewidth]{images/causes_bitflip.png}
+\end{columns}
+\end{frame}
+
+% PAGE 5 
+\begin{frame}{La théorie du Cosmic Ray}
+\small
+Une hypothèse plus spectaculaire suggère qu’un \textbf{rayon cosmique} a frappé la console, ionisant le silicium et provoquant un bit-flip.
+
+\medskip
+Un événement extrêmement rare mais scientifiquement plausible.
+
+\medskip
+
+\centering
+\includegraphics[width=0.55\textwidth]{images/cosmic_rays_diagram.png}
+\end{frame}
 
 \end{document}
