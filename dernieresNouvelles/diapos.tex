@@ -1,28 +1,222 @@
-\documentclass[aspectratio=169]{beamer}
+\documentclass[french]{beamer}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\usetheme{Madrid}
+\setbeamertemplate{frametitle}[default][center]
+
+\date{Novembre 2025}  
+
+\setbeamertemplate{footline}{
+  \leavevmode%
+  \hbox{
+    \begin{beamercolorbox}[wd=0.33\paperwidth, ht=2.5ex, dp=1ex, leftskip=2mm]{author in head/foot}
+      \usebeamerfont{author in head/foot} Groupe « dernieresNouvelles »
+    \end{beamercolorbox}
+    \begin{beamercolorbox}[wd=0.34\paperwidth, ht=2.5ex, dp=1ex, center]{title in head/foot}
+      \usebeamerfont{title in head/foot} Les dernières avancées de l’informatique
+    \end{beamercolorbox}
+    \begin{beamercolorbox}[wd=0.33\paperwidth, ht=2.5ex, dp=1ex, rightskip=2mm]{date in head/foot}
+      \usebeamerfont{date in head/foot} \insertframenumber{} / \inserttotalframenumber
+    \end{beamercolorbox}
+  }
+  \vskip0pt
+}
+
+
+\setbeamertemplate{navigation symbols}{}
+
+\usepackage[french]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
 \usepackage{graphicx}
 
-%%
-%%
+\title{Les dernières avancées de l’informatique en 2025 :\\
+\small Intelligence artificielle et cybersécurité}
+\author{
+Groupe « dernieresNouvelles »\\[0.2cm]
+IKHLEF Celina\\
+DJELLAB Hamou\\
+GALOU Mohand Larbi\\
+NAIT KACI Anis
+}
 
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+\institute{Université d’Évry – Paris-Saclay\\
+Année universitaire 2025–2026}
+
 
 \begin{document}
 
-%%
-%%
-
+%--------------------------------------
 \begin{frame}
   \titlepage
 \end{frame}
 
-%%
-%%
+%--------------------------------------
+\begin{frame}{Sommaire}
+  \tableofcontents
+\end{frame}
+
+%--------------------------------------
+\section{Introduction}
+
+\begin{frame}{Introduction}
+\begin{columns}
+  \column{0.60\textwidth}
+    \begin{itemize}
+      \item L’année 2025 marque une forte accélération des innovations en informatique.
+            \vspace{0.5cm}
+
+      \item Deux domaines :
+      \begin{itemize}
+        \item Intelligence artificielle.
+        \item Cybersécurité.
+      \end{itemize}
+    
+    \end{itemize}
+
+  \column{0.38\textwidth}
+    \includegraphics[width=\linewidth]{IA.jpeg}
+\end{columns}
+\end{frame}
+
+%--------------------------------------
+\section{Les avancées en intelligence artificielle}
+
+\begin{frame}{IA :Agents Intelligents et Multimodale}
+\begin{center}
+\begin{minipage}{0.85\textwidth}
+    \begin{itemize}
+      \item \textbf{Agents conversationnels intelligents:}\\
+      Modèles comme \textit{ChatGPT-5} ou \textit{Gemini 2}, capables de comprendre, de raisonner et d’accomplir des tâches.
+            \vspace{0.5cm}
+
+      
+      \item \textbf{IA multimodale: }\\
+      Traitement simultané du texte, des images, de l’audio et de la vidéo  
+      (ex : \textit{Veo3}, \textit{Gemini Multimodal}).
+    \end{itemize}
+\end{minipage}
+\end{center}
+\end{frame}
+
+
+%--------------------------------------
+
+\begin{frame}{IA : autres avancées majeures}
+\begin{center}
+  \begin{minipage}{0.8\textwidth}
+    \begin{itemize}
+      \item \textbf{IA embarquée (Edge AI): } \\
+      Présente directement dans les appareils (smartphones, voitures, IoT). \\
+     
+
+      \vspace{0.5cm}
+
+      \item \textbf{IA éthique et réglementée: } \\
+      Le \textbf{règlement européen AI Act} encadre l’usage de l’IA : transparence, sécurité, responsabilité.
+    \end{itemize}
+  \end{minipage}
+\end{center}
+\end{frame}
+
+
+%--------------------------------------
+
+\section{Évolutions en cybersécurité}
+
+\begin{frame}{Cybersécurité basée sur IA}
+
+\begin{center}
+  \begin{minipage}{0.8\textwidth}
+    \begin{itemize}
+      \item \textbf{La cybersécurité basée sur l’intelligence artificielle:} \\
+            \vspace{0.5cm}
+
+      \item L’IA détecte en temps réel les anomalies dans les réseaux.
+      \item Elle identifie les comportements suspects et bloque automatiquement les attaques.
+      \item Exemples : \textit{Darktrace}, \textit{Microsoft Security Copilot}.
+    \end{itemize}
+  \end{minipage}
+\end{center}
+\end{frame}
+
+
+%--------------------------------------
+
+
+\begin{frame}{Blockchain, chiffrement quantique et normes}
+\begin{center}
+  \begin{minipage}{0.8\textwidth}
+    \begin{itemize}
+      \item \textbf{Blockchain} \\
+      Registre sécurisé et décentralisé utilisé pour les identités numériques, contrats et transactions.
+
+      \vspace{0.4cm}
+
+      \item \textbf{Chiffrement quantique} \\
+      Communications ultra-sécurisées basées sur la physique quantique. \\
+      Exemple : projet européen \textit{EuroQCI}.
+
+      \vspace{0.4cm}
+
+      \item \textbf{Normes internationales} \\
+      Renforcement des réglementations inspirées du RGPD pour protéger les données personnelles.
+    \end{itemize}
+  \end{minipage}
+\end{center}
+\end{frame}
+
+%--------------------------------------
+
+\section{Enjeux pour la société}
+
+\begin{frame}{Enjeux pour la société}
+\begin{columns}
+  \column{0.60\textwidth}
+    \begin{itemize}
+      \item Protection et confidentialité des données personnelles.
+            \vspace{0.5cm}
+
+      \item Risques liés à l’automatisation et à la dépendance numérique.
+            \vspace{0.5cm}
+
+      \item Nécessité d’un usage responsable et éthique des technologies.
+    \end{itemize}
+
+  \column{0.38\textwidth}
+    \includegraphics[width=\linewidth]{hacker.jpeg}
+\end{columns}
+\end{frame}
+
+%--------------------------------------
+
+\section{Conclusion}
+
+\begin{frame}{Conclusion}
+\begin{center}
+  \begin{minipage}{0.8\textwidth}
+    \begin{itemize}
+      \item IA et cybersécurité évoluent ensemble et transforment le numérique.
+                  \vspace{0.5cm}
+
+      \item Elles offrent des opportunités majeures, mais aussi des risques à maîtriser.
+            \vspace{0.5cm}
+
+      \item Les technologies doivent rester au service de l’humain.
+    \end{itemize}
+  \end{minipage}
+\end{center}
+\end{frame}
+
+
+
+%--------------------------------------
+
+\begin{frame}{Questions ?}
+  \vfill
+  \begin{center}
+    {\Huge \textbf{Merci pour votre attention !}}
+  \end{center}
+  \vfill
+\end{frame}
 
 \end{document}
