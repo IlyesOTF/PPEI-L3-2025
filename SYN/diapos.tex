@@ -1,100 +1,333 @@
-\documentclass{beamer}
-\usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
+\documentclass[aspectratio=169]{beamer}
+
 \usepackage[french]{babel}
+\usepackage{fontspec}  
 \usepackage{graphicx}
+\usepackage{fontawesome}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\usepackage{xcolor}
 
-\usetheme{Warsaw}
-\usecolortheme{beaver}
-
+% Couleur de fond et du texte
+\definecolor{bgcolor}{RGB}{7,22,69}
+\setbeamercolor{background canvas}{bg=bgcolor}
 \setbeamercolor{normal text}{fg=white}
-\setbeamercolor{frametitle}{bg=red, fg=white}
-\setbeamercolor{title}{bg=red, fg=white}
-\setbeamercolor{subtitle}{fg=white}
-\setbeamercolor{author}{fg=white}
-\setbeamercolor{institute}{fg=white}
-\setbeamercolor{date}{fg=white}
+\setbeamercolor{frametitle}{fg=white,bg=bgcolor}
 
-\usebackgroundtemplate{%
-  \includegraphics[width=\paperwidth,height=\paperheight]{images/background.jpg}%
-}
+% Définir la police Mario 64
+\newfontfamily\mariotitle{TypefaceMario64-ywA93.otf}[Path=./]
 
-\title{Étude d'un Bitflip sur Super Mario 64}
-\subtitle{L'incident du rayon cosmique}
-\author{SYN : Samy Bounaga, Yanis Hadj Cherif et Nidal Fayed}
+% Infos
+\title{Super Mario 64 - Le mystere non resolu}
+\author{Samy Bounaga, Yanis Hadj Cherif et Nidal Fayed}
+\institute{Groupe : SYN}
 \date{Novembre 2025}
-\institute{Université Évry Paris-Saclay}
 
 \begin{document}
 
-%PAGE 1
+
+% Numéros de page en bas à gauche
+\setbeamertemplate{footline}{
+  \begin{beamercolorbox}[wd=\paperwidth, ht=2.5ex, dp=1ex]{}
+    \hspace{1em}\insertframenumber{} / \inserttotalframenumber
+  \end{beamercolorbox}
+}
+
+
+% Désactiver numéro sur la page de titre
+\addtobeamertemplate{title page}{%
+  \setbeamertemplate{footline}{}%
+}{}
+
+
+% Page de garde avec police spéciale
+
 \begin{frame}
-    \includegraphics[width=3cm]{images/logoUniv.png}
-    \titlepage
+  \centering
+  \includegraphics[width=3cm]{images/Logo_blanc_centre.png} \\[1em]
+  
+  % Police Mario64 uniquement pour le titre
+  {\mariotitle
+    \inserttitle
+  }
+  \\[0.5em]
+  \vspace{0.8em}
+  \large \insertauthor \\
+  \small \insertinstitute \\
+  \insertdate
 \end{frame}
 
-% PAGE 2 
-\begin{frame}{Introduction}
-\small
-Les jeux vidéo sont devenus un pilier culturel majeur. Certains titres sont connus pour leurs mécaniques innovantes, d’autres pour leurs glitchs surprenants.
+%%
+%%
 
-\medskip
+\begin{frame}
+\begingroup
+  % forcer les couleurs du TOC localement
+  \setbeamercolor{section in toc}{fg=white}
+  \setbeamercolor{subsection in toc}{fg=white}
+  \setbeamercolor{section in toc shaded}{fg=white}
+  \setbeamercolor{subsection in toc shaded}{fg=white}
+  \setbeamercolor{toc}{fg=white} % couleur générale du TOC
 
-\textbf{Glitch :} Bug provoquant un comportement inattendu.\newline  
-\textbf{Speedrun :} Finir un jeu le plus rapidement possible, parfois grâce aux glitchs.
+  % forcer les couleurs de liens (hyperref)
+  \hypersetup{linkcolor=white, urlcolor=white}
 
-\centering
-\vspace{0.4cm}
-\includegraphics[width=0.7\textwidth]{images/jaquette.jpg}
+  % assurer que tout le frame est en blanc
+  \color{white}
+  \frametitle{Plan}
+  \vspace{0.6em}
+  \tableofcontents
+\endgroup
+\end{frame}
+%%
+%%
+
+\section{Introduction}
+
+\begin{frame}{Présentation Introduction}
+  \begin{center}
+    \begin{itemize}
+      \item Les jeux videos : un pillier culturel contemporain
+      \item L'évolution des jeux videos : des années 50 à aujourd'hui
+    \end{itemize}
+
+    \begin{columns}[T,onlytextwidth]
+      \column{0.5\textwidth}
+        \centering
+        \includegraphics[width=0.85\linewidth]{images/super-mario-bros-before.png}
+      \column{0.5\textwidth}
+        \centering
+        \includegraphics[width=0.85\linewidth]{images/super-mario-bros-today.png}
+    \end{columns}
+  \end{center}
+
+  \begin{itemize}
+    \item Qu'est-ce que les jeux video?
+    \item Qu'est-ce qu'un glitch?
+    \item Qu'est-ce qu'un speedrun?
+  \end{itemize}
 \end{frame}
 
-% PAGE 3
-\begin{frame}{Le mythe du speedrun sur Super Mario 64}
-\small
-En 2013, le streamer \textbf{DOTA\_Teabag} déclenche un glitch jamais vu : Mario est soudainement projeté beaucoup plus haut que prévu dans Tick Tock Clock.
+%%
 
-\medskip
-Un saut impossible à reproduire, qui devient un mythe du speedrun.
+\begin{frame}{Qu'est-ce que les jeux vidéos?}
+  \begin{itemize}
+    \item Les jeux vidéo sont définis comme des jeux électroniques impliquant une interaction avec une interface utilisateur par le biais d'un dispositif d'entrée tel qu'une manette, un clavier ou un dispositif infrarouge de détection de mouvement. Un retour visuel, sonore et haptique est généré et retranscrit sur les moyens mis à la disposition du joueur tels que la manette (avec la technologie haptique), des enceintes, un téléviseur, un moniteur ou un casque de réalité virtuelle.
+  \end{itemize}
 
-\medskip
-
-\begin{columns}
-\column{0.5\textwidth}
-\includegraphics[width=\linewidth]{images/bug1.JPG}
-\column{0.5\textwidth}
-\includegraphics[width=\linewidth]{images/bug2.JPG}
-\end{columns}
+  \begin{center}
+    \begin{columns}[T]
+      \column{0.5\textwidth}
+        \centering
+        \includegraphics[width=0.85\linewidth]{images/1751103322-5305-card.png}
+      \column{0.5\textwidth}
+        \centering
+        \includegraphics[width=0.85\linewidth]{images/chiffres-jeu-video-820x462.png}
+    \end{columns}
+  \end{center}
 \end{frame}
 
-%PAGE 4 
-\begin{frame}{La théorie raisonnable du bit-flip}
-\small
-Le bit-flip correspond à l’inversion accidentelle d’un bit dans la RAM. Il pourrait expliquer la téléportation étrange observée.
+%%
 
-\medskip
-
-Causes probables : fuite de courant, variation de tension, usure matérielle, interférences électriques.
-
-\begin{columns}
-\column{0.5\textwidth}
-\includegraphics[width=\linewidth]{images/bitflip.JPG}
-\column{0.5\textwidth}
-\includegraphics[width=\linewidth]{images/causes_bitflip.png}
-\end{columns}
+\begin{frame}{Qu'est-ce qu'un glitch?}
+  \begin{itemize}
+    \item Un glitch est un petit problème survenant dans le circuit électronique d'un ordinateur provoquant sa défaillance. On parle également de glitch dans l'univers des jeux vidéos lorsqu'un bug apparaît, par exemple la disparition d'un objet ou d’un personnage.
+  \end{itemize}
+  \begin{center}
+    \includegraphics[width=8cm]{images/glitch.png} \\[1em]
+  \end{center}
 \end{frame}
 
-% PAGE 5 
-\begin{frame}{La théorie du Cosmic Ray}
-\small
-Une hypothèse plus spectaculaire suggère qu’un \textbf{rayon cosmique} a frappé la console, ionisant le silicium et provoquant un bit-flip.
-
-\medskip
-Un événement extrêmement rare mais scientifiquement plausible.
-
-\medskip
-
-\centering
-\includegraphics[width=0.55\textwidth]{images/cosmic_rays_diagram.png}
+\begin{frame}{Qu'est-ce qu'un speedrun?}
+  \begin{columns}[T,onlytextwidth]
+      \column{0.5\textwidth}
+        \centering
+        \includegraphics[width=8.5cm]{images/speedrunCopie.png}
+      \column{0.4\textwidth}
+        \begin{itemize}
+          \item Le speedrun dans les jeux consiste à finir le jeu le plus vite possible afin de battre les records de temps déjà établis. Il en existe plusieurs catégories comme le run « any\% » où la seule règle est de finir le jeu sans aucune contrainte de complétion, ou encore le run « 100\% » qui dans ce cas, contraint le joueur à compléter la totalité du jeu.
+        \end{itemize}
+    \end{columns}
 \end{frame}
+
+%%
+%%
+
+\section{Le mythe du speedrun de Super Mario 64}
+
+\begin{frame}{Présentation du mythe}
+  \begin{itemize}
+    \item Le stream historique de "DOTA Teabag"
+    \item Le niveau "Tick Tock Clock"
+    \item La téléportation
+    \item La réaction de la communauté
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Le stream historique de "DOTA Teabag"}
+  \begin{center}
+    \begin{itemize}
+      \item Septembre 2013, DOTA Teabag lance un stream sur le jeu Super Mario 64 afin d'effectuer un speedrun. Il ne se doutait pas qu'une simple run banale allait devenir historique.
+    \end{itemize}
+    \includegraphics[width=6cm]{images/SPM64.png}
+  \end{center}
+  \begin{itemize}
+    \item Super Mario 64 est un jeu en 3D (3 dimensions), c’est à dire que l’espace est représenté par un système de coordonnées cartésien utilisant : X (axe des abscisses), Y (axe des ordonnées), Z (axe des profondeurs).
+    Donc lorsque le streamer se déplace dans le niveau verticalement, c’est la coordonnée de l’axe Y qui est modifiée. Il utilise donc la mécanisme de saut et ses différentes variantes qui sont absolument indispensable à sa progression.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Le niveau "Tick Tock Clock"}
+  \begin{columns}[T,onlytextwidth]
+      \column{0.5\textwidth}
+        \centering
+        \includegraphics[width=5cm]{images/niveau.png}
+      \column{0.5\textwidth}
+        \begin{itemize}
+          \item Tick Tock Clock: une véritable course d’obstacle dans lequel le joueur progresse à la verticale, et c’est en arrivant tout en haut de ce niveau que l’on complète ce dernier.
+          \item Et c’est en effectuant l’un des nombreux sauts du niveau que le mythe est né. Le personnage de Mario a été téléporté à une hauteur bien plus élevée que prévu. Un glitch totalement inconnu, inattendu, lui permettant de contourner une grande partie de ce niveau, et de gagner un temps considérable dans sa run.
+        \end{itemize}
+    \end{columns}
+\end{frame}
+
+\begin{frame}{La téléportation}
+  \begin{columns}[T,onlytextwidth]
+      \column{0.5\textwidth}
+        \includegraphics[width=6cm]{images/Capture_decran.png}
+      \column{0.5\textwidth}
+        \begin{itemize}
+          \item C’est en effectuant l’un des nombreux sauts du niveau que le mythe est né. Le personnage de Mario a été téléporté à une hauteur bien plus élevée que prévu.
+        \end{itemize}
+    \end{columns}
+    \url{https://www.youtube.com/watch?v=bhBf5crp0i8}
+\end{frame}
+
+\begin{frame}{La réaction de la communauté}
+  \begin{itemize}
+    \item Le ras-de-marrée a eu lieu lorsque, malgré d’innombrables essais effectués par des joueurs du monde entier, personne n’a réussi à reproduire ce saut. Certains speedrunners affutés et « glitch-hunters » proposaient des même des primes de plusieurs milliers de dollars pour quiconque reproduirait ce bug. 
+    \item Malheureusement tous les efforts demeurèrent vains.
+    \item Mais de ces échecs en est ressorti une explication sur laquelle s’accorde la majorité s’accorde, celle du « bit-flip ».
+  \end{itemize}
+\end{frame}
+
+%%
+%%
+
+\section{L'explication raisonnable : le bit-flip}
+
+\begin{frame}{Présentation du bit-flip}
+  \begin{itemize}
+    \item Qu'est-ce qu'un bit-flip?
+    \item Les causes possibles d'un bit-flip
+    \item Interprétation : la console = système de communication
+  \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Qu'est-ce qu'un bit-flip?}
+  \begin{itemize}
+    \item En informatique classique, un bit-flip change la valeur d’un bit (« digit binaire ») de 0 à 1 et de 1 à 0.
+    Une telle modification d’état binaire dans un jeu se produit dans la mémoire vive (RAM) de la console, et a, dans le cas de DOTA Teabag, altéré directement l’adresse mémoire relative à la position verticale de Mario.
+  \end{itemize}
+  \centering
+  \includegraphics[width=5cm]{images/bitflip.png}
+\end{frame}
+
+\begin{frame}{Interprétation : la console = système de communication}
+  \begin{itemize}
+    \item Interprétons la console comme étant un système de communication à part entière. 
+    Par communication, on entend la transmission de messages binaires par des canaux, au sein d’un même système. Toutefois, des modifications de bits peuvent être causées par le bruit.
+    \item Le bruit est un concept désignant, dans un système de communication, les perturbations lors de la transmission d’un message et pouvant entraîner la dégradation de la réception du message. Les bruits sont de natures diverses : comportement de l’émetteur et du récepteur, incompréhension sémantique, problème technique telles que des interférences, etc.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Les causes possibles d'un bit-flip}
+  \begin{columns}[T,onlytextwidth]
+      \column{0.5\textwidth}
+        \centering
+        \includegraphics[width=7cm]{images/causes_bitflip.png}
+      \column{0.4\textwidth}
+        \begin{itemize}
+          \item Cause électrique : fuite de courant provoquant altérant la valeur d’un bit, variation de tension faisant basculter le transistor d’un état à un autre.
+          \item Cause materielle : vieillissement des composants, défauts de fabrication, choc physique, alteration logicielle.
+        \end{itemize}
+    \end{columns}
+\end{frame}
+
+%%
+%%
+
+\section{La théorie du Cosmic Ray}
+
+\begin{frame}{Présentation de la théorie}
+  \begin{itemize}
+    \item Les rayons cosmiques
+    \item Comment un rayon cosmique peut causer un bit-flip?
+    \item Une théorie improbable mais possible
+  \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Les rayons cosmiques}
+  \centering
+  \begin{itemize}
+    \item Un bug aussi soudain, inattendu, et improbable, ne pouvait être causé que par un élément extérieur qui l’était tout autant. Un rayon cosmique serait rentré en contact avec la console.
+  \end{itemize}
+  \includegraphics[width=7cm]{images/rayons.png}
+  \begin{itemize}
+    \item Les rayons cosmiques sont des particules subatomiques à énergie extrêmement élevée – principalement des protons et des noyaux atomiques accompagnés d’émissions électromagnétiques – qui se déplacent dans l’espace et finissent par bombarder la surface de la Terre.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Comment un rayon cosmique peut causer un bit-flip?}
+  \centering
+  \includegraphics[width=6cm]{images/ions.png}
+  \begin{itemize}
+    \item La composition chimique du rayon cosmique ne constitue pas une cause à cette altération. En rentrant dans l’atmosphère terrestre, ils rentrent en contact avec d’autres particules secondaires comme les ions, qui, en entrant en contact avec Silicium (présent dans la Nintendo 64), vont provoquer une ionisation (les électrons sont arrachés donc des charges libres pouvant s’accumuler dans la mémoire tout en modifiant les tensions locales (bit-flip)).
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Une théorie improbable mais possible}
+  \begin{itemize}
+    \item Bien que l'événement soit totalement fantaisiste, la probabilité que le rayon cosmique frappe la console et que cela entraînant un bit-flip est quasi-nulle.
+    \item Cependant, un événement quasi-nul ne l'est pas pour autant.
+    \item C'est cette infime frontière entre l'improbable et l'impossible qui fait naître une telle fascination pour un glitch tellement rare, qu'il aurait pu ne jamais arriver.
+  \end{itemize}
+\end{frame}
+
+%%
+%%
+
+\section{Conclusion}
+
+\begin{frame}{Conclusion}
+  \begin{itemize}
+    \item Une histoire enclin à la formalisation de théories aussi intéressantes les unes que les autres nous poussent à nous pencher sur l’aspect scientifique de la raison pour laquelle un bit-flip peut avoir lieu. 
+    \item Certains raisonnent avec pragmatisme, et donnent des explications concrètes sur l’origine du glitch. 
+    \item D’autres se confortent dans l’aspect mythique, donnant lieu ainsi à la très célèbre théorie du Cosmic Ray. 
+    \item Quoi qu’il en soit, en l’absence de conclusion concrète, faisons place aux théories au penchant chimériques, afin de préserver le mythe qui a tant boulversé d’innombrables joueurs.
+  \end{itemize}
+\end{frame}
+
+%%
+%%
+
+\begin{frame}{Références}
+  \scriptsize
+  \begin{itemize}
+    \item \url{https://www.futura-sciences.com/tech/definitions/technologie-jeux-video-19987/}
+    \item \url{https://www.linternaute.fr/dictionnaire/fr/definition/glitch/}
+    \item \url{https://alice-bob.com/glossary/bit-flips/}
+    \item \url{https://www.wearecom.fr/dictionnaire/bruit/}
+    \item \url{https://www.lenovo.com/fr/fr/glossary/what-is-a-transistor/}
+    \item \url{https://www.iaea.org/fr/newscenter/news/rayonnement-cosmique-pourquoi-nous-ne-devrions-pas-nous-inquieter}
+    \item \url{https://www.bbc.com/future/article/20221011-how-space-weather-causes-computer-errors/}
+    \item \url{https://bigthink.com/hard-science/cosmic-rays-computer-crash/}
+    \item \url{https://www.thegamer.com/how-ionizing-particle-outer-space-helped-super-mario-64-speedrunner-save-time/}
+    \item \url{https://www.reddit.com/r/speedrun/comments/kin8mm/are_singleevent_upsets_cosmic_ray_bit_flips_legal/}
+    \item \url{https://blog.robertelder.org/causes-of-bit-flips-in-computer-memory/}
+  \end{itemize}
+\end{frame}
+
 
 \end{document}
