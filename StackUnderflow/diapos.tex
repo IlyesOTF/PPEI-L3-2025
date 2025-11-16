@@ -1,203 +1,317 @@
-\documentclass{beamer}
-
+\documentclass[aspectratio=169]{beamer}
 \usetheme{Madrid}
-\usecolortheme{dolphin}
+\usecolortheme{whale}
 
-
+\usepackage[french]{babel}
+\usepackage{fontspec} % XeLaTeX
 \usepackage{graphicx}
-\usepackage[absolute,overlay]{textpos}
+\usepackage{tikz}
+\usetikzlibrary{shapes,positioning,calc}
+%dossier de photos
+\graphicspath{{pics/}}
+% --- Couleurs ---
+\definecolor{mainblue}{RGB}{0, 102, 204}
+\definecolor{darkblue}{RGB}{0, 51, 102}
+\definecolor{lightblue}{RGB}{230, 240, 255}
+\definecolor{accentorange}{RGB}{255, 140, 0}
 
-% --- LOGO HAUT DROITE ---
-\newcommand{\TopRightLogo}{%
-\begin{textblock*}{2cm}(0.93\textwidth,0.2cm)
-\includegraphics[height=0.5cm]{logo.png}
-\end{textblock*}
+
+\setbeamercolor{structure}{fg=mainblue}
+\setbeamercolor{frametitle}{bg=darkblue,fg=white}
+\setbeamercolor{title}{fg=darkblue}
+% --- Frametitres avec logo ---
+\setbeamertemplate{frametitle}{%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=5ex,dp=1ex,leftskip=0.3cm,rightskip=0.3cm]{frametitle}
+    \usebeamerfont{frametitle}\insertframetitle
+    \hfill
+    \includegraphics[height=1cm]{logo.png} % logo en haut à droite
+  \end{beamercolorbox}%
 }
 
-% --- FOOTER PERSONNALISÉ ---
+% --- Footer avec logo ---
 \setbeamertemplate{footline}{
-\begin{beamercolorbox}[wd=\paperwidth,ht=2.5ex,dp=1ex,center]{author in head/foot}
-\textbf{Technologie de la Blockchain}
+\begin{beamercolorbox}[wd=\paperwidth,ht=2.5ex,dp=1ex,right]{author in head/foot}
+  \textbf{Technologie Blockchain} | StackUnderflow | 2025-2026
+  \hfill
+  \includegraphics[height=1.3cm]{Logo_univ.png} % logo en bas à droite
 \end{beamercolorbox}
 }
 
-% --- INFO DOCUMENT ---
-\title{La Technologie Blockchain}
-\author{Rayane Aitbraham\\ Salah Benrabah \\
-Meziane Nouali\\ Lina Ouallam\\ Karine Sena}
-\institute{Année universitaire : 2025--2026}
-\date{}
+\setbeamertemplate{navigation symbols}{}
+
+% --- Commande pour insérer les images ---
+\newcommand{\insererimage}[2][0.8\textwidth]{%
+\begin{center}
+\includegraphics[width=#1,height=0.5\textheight,keepaspectratio]{#2}
+\end{center}
+}
+
+% --- Informations ---
+\title{\textbf{La Technologie Blockchain}}
+\subtitle{Principes, Applications et Perspectives}
+\author{StackUnderflow}
+\institute{Rayane Aitbraham, Salah Benrabah, Meziane Nouali, Lina Ouallam, Karine Sena}
+\date{Année universitaire 2025--2026}
 
 \begin{document}
 
-% ------------------------------------------------------
+% ============================================
 % PAGE DE TITRE
-% ------------------------------------------------------
-\begin{frame}
-\TopRightLogo
-\titlepage
+% ============================================
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+% Fond dégradé simple
+\fill[darkblue] (current page.north west) rectangle (current page.south east);
+\fill[mainblue,opacity=0.3] (current page.north east) -- (current page.south east) -- (current page.south west) -- cycle;
+
+% Quelques blocs décoratifs
+\foreach \i in {0,1,2} {
+    \draw[white,opacity=0.2,line width=2pt,rounded corners] 
+        ($(current page.north east) + (-2-\i*1.5,-1.5-\i*0.5)$) rectangle ++(1.2,0.8);
+}
+\end{tikzpicture}
+
+\vspace{2.5cm}
+\begin{center}
+{\Huge\textcolor{white}{\textbf{La Technologie}}}\\[0.2cm]
+{\Huge\textcolor{white}{\textbf{Blockchain}}}\\[0.8cm]
+{\large\textcolor{lightblue}{Principes, Applications et Perspectives}}\\[1.5cm]
+{\textcolor{white}{\textbf{StackUnderflow}}}\\[0.3cm]
+{\small\textcolor{lightblue}{Rayane Aitbraham · Salah Benrabah · Meziane Nouali\\Lina Ouallam · Karine Sena}}\\[0.5cm]
+{\footnotesize\textcolor{lightblue}{Année universitaire 2025--2026}}
+\end{center}
 \end{frame}
 
-% ------------------------------------------------------
-% TABLE DES MATIÈRES (CLICABLE)
-% ------------------------------------------------------
+% ============================================
+% TABLE DES MATIÈRES
+% ============================================
 \begin{frame}{Table des matières}
-\TopRightLogo
 \tableofcontents
 \end{frame}
 
-% ======================================================
-% 1 — INTRODUCTION
-% ======================================================
+% ============================================
 \section{Introduction}
-
 \begin{frame}{Introduction}
-\TopRightLogo
-La blockchain est une technologie de stockage et de partage de données qui fonctionne sans autorité centrale. Elle permet à plusieurs utilisateurs de maintenir un registre commun, sécurisé et transparent.
-Grâce à sa structure décentralisée et à la cryptographie, elle assure l’intégrité des informations et rend les échanges fiables et difficiles à falsifier. Elle repose sur :
+\begin{block}{Définition}
+La \textbf{blockchain} est une technologie de stockage et de transmission d’informations, transparente,
+sécurisée et fonctionnant sans organe central de contrôle.
+\end{block}
+
+\vspace{0.5cm}
+\textbf{Popularisation :} Bitcoin, Ethereum.
+
+\vspace{0.5cm}
+\begin{columns}
+\column{0.55\textwidth}
 \begin{itemize}
-\item un registre distribué,
-\item un mécanisme de consensus,
-\item une forte sécurité cryptographique.
+\item Évite les fraudes
+\item Assure la traçabilité
+\item Renforce la confiance
 \end{itemize}
+
+%photo traiter seule car besoin de manipulation
+\begin{tikzpicture}[remember picture,overlay]
+\node[anchor=north west] at (5.5,3) {\includegraphics[width=5cm]{biteth.png}};
+\end{tikzpicture}
+
+\end{columns}
 \end{frame}
 
-% ======================================================
-% 2 — FONCTIONNEMENT
-% ======================================================
+% ============================================
 \section{Fonctionnement de la Blockchain}
 
-% --- 2.1 ---
 \subsection{Le registre distribué}
-
 \begin{frame}{Le registre distribué}
-\TopRightLogo
+\begin{columns}
+\column{0.55\textwidth}
 \begin{itemize}
-\item Chaque bloc contient des transactions validées.
-\item Les blocs sont liés par des fonctions de hachage.
-\item Chaque nœud possède une copie complète du registre.
+\item Chaque bloc contient un ensemble de transactions validées
+\item Blocs chaînés par hachage cryptographique
+\item Chaque nœud possède une copie complète
+\item Transparence et sécurité garanties
 \end{itemize}
+
+\column{0.4\textwidth}
+\insererimage{image_registre.png}
+\end{columns}
 \end{frame}
 
-% --- 2.2 ---
-\subsection{Le mécanisme de consensus}
-
+\subsection{Mécanisme de consensus}
 \begin{frame}{Mécanismes de consensus}
-\TopRightLogo
-Deux principaux modèles :
+\begin{columns}
+\column{0.5\textwidth}
+\begin{block}{Proof-of-Work (PoW)}
 \begin{itemize}
-\item \textbf{Proof-of-Work (PoW)} : résolution de calculs complexes.
-\item \textbf{Proof-of-Stake (PoS)} : validation basée sur la mise sous séquestre.
+\item Résolution de calculs complexes
+\item Sécurisé mais énergivore
+\item Exemple : Bitcoin
 \end{itemize}
+\end{block}
+
+\column{0.5\textwidth}
+\begin{block}{Proof-of-Stake (PoS)}
+\begin{itemize}
+\item Validation basée sur la mise
+\item Économe en énergie
+\item Exemple : Ethereum 2.0
+\end{itemize}
+\end{block}
+\end{columns}
+\insererimage{consensus_mechanisms.png}
+
 \end{frame}
 
-% --- 2.3 ---
 \subsection{Cryptographie et sécurité}
-
 \begin{frame}{Cryptographie et sécurité}
-\TopRightLogo
-\begin{itemize}
-\item Cryptographie asymétrique (clé publique / clé privée)
-\item Fonctions de hachage : intégrité du chaînage des blocs
-\item Signature numérique pour la validation des transactions
-\end{itemize}
+\begin{columns}
+\column{0.5\textwidth}
+\begin{block}{Cryptographie asymétrique}
+Clé publique : vérification \\
+Clé privée : signature \\
+Authentification garantie
+\end{block}
+
+\column{0.5\textwidth}
+\begin{block}{Fonctions de hachage}
+Hash du bloc précédent \\
+Immuabilité et détection des modifications
+\end{block}
+\end{columns}
+
+\vspace{0.3cm}
+\insererimage{image_cryptographie.png}
 \end{frame}
 
-% ======================================================
-% 3 — APPLICATIONS
-% ======================================================
+% ============================================
 \section{Applications}
 
-% --- 3.1 ---
 \subsection{Finance et cryptomonnaies}
-
 \begin{frame}{Finance et cryptomonnaies}
-\TopRightLogo
+\begin{columns}
+\column{0.5\textwidth}
 \begin{itemize}
-\item Bitcoin, Ethereum : paiement pair-à-pair sécurisé
-\item Pas d’intermédiaire bancaire
-\item Transparence totale des transactions
+\item Bitcoin, Ethereum
+\item Transactions sécurisées
+\item Transparence totale
 \end{itemize}
+
+\column{0.5\textwidth}
+\insererimage{image_finance.png}
+\end{columns}
 \end{frame}
 
-% --- 3.2 ---
 \subsection{Supply Chain et traçabilité}
-
 \begin{frame}{Supply Chain et traçabilité}
-\TopRightLogo
+\begin{columns}
+\column{0.55\textwidth}
 \begin{itemize}
-\item Traçabilité complète des produits
+\item Suivi des produits
+\item Garantie de provenance
 \item Lutte contre la contrefaçon
-\item Optimisation des chaînes logistiques
+\item Optimisation des processus
 \end{itemize}
+
+\column{0.4\textwidth}
+\insererimage{image_supplychain.png}
+\end{columns}
 \end{frame}
 
-% --- 3.3 ---
-\subsection{Contrats intelligents}
-
-\begin{frame}{Contrats intelligents (Smart Contracts)}
-\TopRightLogo
+\subsection{Smart Contracts}
+\begin{frame}{Contrats intelligents}
+\begin{columns}
+\column{0.55\textwidth}
 \begin{itemize}
 \item Exécution automatique d’accords
-\item Suppression des intermédiaires
-\item Réduction des erreurs humaines et fraudes
+\item Réduction des erreurs et fraudes
+\item Stockés sur blockchain
 \end{itemize}
+
+\column{0.4\textwidth}
+\insererimage{image_smartcontracts.png}
+\end{columns}
 \end{frame}
 
-% ======================================================
-% 4 — LIMITES ET PERSPECTIVES
-% ======================================================
+% ============================================
 \section{Limites et perspectives}
 
-% --- 4.1 ---
 \subsection{Scalabilité et énergie}
-
 \begin{frame}{Scalabilité et consommation énergétique}
-\TopRightLogo
+\begin{columns}
+\column{0.55\textwidth}
 \begin{itemize}
-\item PoW très énergivore
-\item Limite du nombre de transactions par seconde
-\item Solutions : PoS, sidechains, blockchains hybrides
+\item PoW énergivore
+\item Limitation du nombre de transactions
+\item Alternatives : PoS, blockchains hybrides
 \end{itemize}
+
+\column{0.4\textwidth}
+\insererimage{image_scalabilite.png}
+\end{columns}
 \end{frame}
 
-% --- 4.2 ---
 \subsection{Interopérabilité}
-
 \begin{frame}{Interopérabilité et standardisation}
-\TopRightLogo
+\begin{columns}
+\column{0.55\textwidth}
 \begin{itemize}
-\item Blockchains souvent incompatibles
-\item Besoin de protocoles communs
-\item Exemples : Polkadot, Cosmos
+\item Communication inter-réseaux difficile
+\item Projets : Polkadot, Cosmos
 \end{itemize}
+
+\column{0.4\textwidth}
+%\insererimage{image_interoperabilite.png} % Ajouter image si nécessaire
+\end{columns}
 \end{frame}
 
-% --- 4.3 ---
 \subsection{Blockchain 3.0}
-
 \begin{frame}{Vers la Blockchain 3.0}
-\TopRightLogo
+\begin{columns}
+\column{0.55\textwidth}
 \begin{itemize}
-\item Plus rapide
-\item Plus durable
+\item Vitesse et durabilité accrues
+\item Compatibilité inter-chaînes
 \item Smart contracts avancés
-\item Applications dans finance, logistique, santé
+\item Applications : finance, santé, logistique
 \end{itemize}
+
+\column{0.4\textwidth}
+%\insererimage{image_blockchain3.png} % Ajouter image si nécessaire
+\end{columns}
 \end{frame}
 
-% ======================================================
-% 5 — CONCLUSION
-% ======================================================
+% ============================================
 \section{Conclusion}
-
 \begin{frame}{Conclusion}
-\TopRightLogo
+\begin{columns}
+\column{0.55\textwidth}
 \begin{itemize}
-\item Technologie prometteuse
-\item Renforce la transparence et la confiance
-\item Reste limitée par des défis techniques et réglementaires
+\item Innovation majeure
+\item Plus de transparence
+\item Renforcement de la confiance
+\item Applications variées
 \end{itemize}
+
+\column{0.4\textwidth}
+%\insererimage{image_conclusion.png} % Ajouter image si nécessaire
+\end{columns}
+
+\vspace{0.3cm}
+\begin{center}
+\textcolor{mainblue}{\large L'adoption globale nécessite encore du temps et des évolutions}
+\end{center}
+\end{frame}
+
+% ============================================
+\section{Références}
+\begin{frame}{Références}
+\footnotesize
+\begin{thebibliography}{99}
+\bibitem{nakamoto2008bitcoin} Satoshi Nakamoto. \textit{Bitcoin: A Peer-to-Peer Electronic Cash System}, 2008.
+\bibitem{buterin2014ethereum} Vitalik Buterin. \textit{Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform}, 2014.
+\bibitem{drescher2017basics} Daniel Drescher. \textit{Blockchain Basics: A Non-Technical Introduction in 25 Steps}, 2017.
+\bibitem{binanceacademy2021blockchain} Binance Academy. \textit{What is blockchain?} 2021.
+\bibitem{coinbase2023blockchain} Coinbase. \textit{What is a blockchain?} 2023.
+\end{thebibliography}
 \end{frame}
 
 \end{document}
