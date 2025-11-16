@@ -38,14 +38,14 @@
 
 \setbeamertemplate{navigation symbols}{}
 
-% --- Commande pour insérer les images ---
+% --- Commande pour inserer les images ---
 \newcommand{\insererimage}[2][0.8\textwidth]{%
 \begin{center}
 \includegraphics[width=#1,height=0.5\textheight,keepaspectratio]{#2}
 \end{center}
 }
 
-% --- HYPERREF pour références cliquables ---
+% --- hyperref pour references cliquables ---
 \usepackage{hyperref}
 
 % --- Informations ---
@@ -111,7 +111,7 @@ sécurisée et fonctionnant sans organe central de contrôle.
 \item Renforce la confiance
 \end{itemize}
 
-%photo traiter seule car besoin de manipulation
+
 \begin{tikzpicture}[remember picture,overlay]
 \node[anchor=north west] at (5.5,3) {\includegraphics[width=5cm]{biteth.png}};
 \end{tikzpicture}
@@ -134,14 +134,15 @@ sécurisée et fonctionnant sans organe central de contrôle.
 \end{itemize}
 
 \column{0.4\textwidth}
-\insererimage{image_registre.png}
+\insererimage{5.jpeg}
 \end{columns}
 \end{frame}
 
 \subsection{Mécanisme de consensus}
-\begin{frame}{Mécanismes de consensus}
-\begin{columns}
-\column{0.5\textwidth}
+\begin{frame}[allowframebreaks]{Mécanismes de consensus}
+
+\small 
+
 \begin{block}{Proof-of-Work (PoW)}
 \begin{itemize}
 \item Résolution de calculs complexes
@@ -150,7 +151,8 @@ sécurisée et fonctionnant sans organe central de contrôle.
 \end{itemize}
 \end{block}
 
-\column{0.5\textwidth}
+\vspace{0.2cm}
+
 \begin{block}{Proof-of-Stake (PoS)}
 \begin{itemize}
 \item Validation basée sur la mise
@@ -158,78 +160,131 @@ sécurisée et fonctionnant sans organe central de contrôle.
 \item Exemple : Ethereum 2.0
 \end{itemize}
 \end{block}
-\end{columns}
-\insererimage{consensus_mechanisms.png}
+
+\vspace{0.2cm}
+
+\begin{block}{Delegated Proof-of-Stake (DPoS)}
+\begin{itemize}
+\item Les détenteurs élisent des validateurs
+\item Rapide et efficace
+\item Exemple : EOS,TRON (TRX)
+\end{itemize}
+\end{block}
+
+\vspace{0.2cm}
+
+\begin{block}{Proof-of-Authority (PoA)}
+\begin{itemize}
+\item Validation par des nœuds approuvés
+\item Faible consommation d’énergie
+\item Exemple : VeChain,xDai
+\end{itemize}
+\end{block}
 
 \end{frame}
 
+
+
+
 \subsection{Cryptographie et sécurité}
-\begin{frame}{Cryptographie et sécurité}
-\begin{columns}
-\column{0.5\textwidth}
+\begin{frame}[allowframebreaks]{Cryptographie et sécurité}
+
+\small 
+
+\begin{columns}[t]
+\column{0.48\textwidth}
+
 \begin{block}{Cryptographie asymétrique}
-Clé publique : vérification \\ 
-Clé privée : signature \\ 
-Authentification garantie
+\begin{itemize}
+\item Clé publique : permet de vérifier la signature d’un message ou d’une transaction.
+\item Clé privée : utilisée pour signer les messages et garantir l’authenticité.
+\item Assure que seules les personnes autorisées peuvent effectuer certaines actions.
+\item Permet l’authentification et la confidentialité des données.
+\end{itemize}
 \end{block}
 
-\column{0.5\textwidth}
+\vspace{0.3cm}
+
+\column{0.48\textwidth}
+
 \begin{block}{Fonctions de hachage}
-Hash du bloc précédent \\ 
-Immuabilité et détection des modifications
+\begin{itemize}
+\item Chaque bloc contient le hash du bloc précédent.
+\item Garantit l’intégrité des données et rend toute modification détectable.
+\item Assure l’immuabilité de la blockchain.
+\item Utilisé pour générer les adresses et sécuriser les transactions.
+\end{itemize}
 \end{block}
+
 \end{columns}
 
 \vspace{0.3cm}
-\insererimage{image_cryptographie.png}
+
+\insererimage{2.png} 
+
 \end{frame}
+
+
 
 % ============================================
 \section{Applications}
 
 \subsection{Finance et cryptomonnaies}
 \begin{frame}{Finance et cryptomonnaies}
-\begin{columns}
-\column{0.5\textwidth}
+
+\begin{columns}[t]
+\column{0.7\textwidth}
+
 \begin{itemize}
-\item Bitcoin, Ethereum
-\item Transactions sécurisées
-\item Transparence totale
+\item \textbf{Bitcoin, Ethereum} : principales cryptomonnaies utilisées pour le paiement et le stockage de valeur.
+\item \textbf{Transactions sécurisées} : grâce à la cryptographie, chaque transaction est validée et inscrite dans la blockchain de manière immuable.
+\item \textbf{Transparence totale} : toutes les transactions sont visibles sur le registre distribué, ce qui réduit le risque de fraude.
+\item \textbf{Absence d’intermédiaires} : pas besoin de banques ou d’institutions centrales pour valider les transactions.
+\item \textbf{Accessibilité mondiale} : permet à n’importe qui ayant une connexion Internet de participer au réseau financier.
 \end{itemize}
 
-\column{0.5\textwidth}
-\insererimage{image_finance.png}
+\column{0.4\textwidth}
+\insererimage{image_finance.png} 
+
 \end{columns}
 \end{frame}
 
-\subsection{Supply Chain et traçabilité}
+
+  \subsection{Supply Chain et traçabilité}
 \begin{frame}{Supply Chain et traçabilité}
-\begin{columns}
+
+\begin{columns}[t] 
 \column{0.55\textwidth}
+
 \begin{itemize}
-\item Suivi des produits
-\item Garantie de provenance
-\item Lutte contre la contrefaçon
-\item Optimisation des processus
+\item \textbf{Suivi des produits} : chaque étape du parcours d’un produit est enregistrée et vérifiable.
+\item \textbf{Garantie de provenance} : assure que le produit provient bien de la source annoncée.
+\item \textbf{Lutte contre la contrefaçon} : les informations immuables réduisent les risques de fraude.
+\item \textbf{Optimisation des processus} : meilleure coordination et réduction des erreurs logistiques.
 \end{itemize}
 
 \column{0.4\textwidth}
 \insererimage{image_supplychain.png}
+
 \end{columns}
 \end{frame}
 
+
 \subsection{Smart Contracts}
 \begin{frame}{Contrats intelligents}
-\begin{columns}
+
+\begin{columns}[t]
 \column{0.55\textwidth}
+
 \begin{itemize}
-\item Exécution automatique d’accords
-\item Réduction des erreurs et fraudes
-\item Stockés sur blockchain
+\item \textbf{Exécution automatique} : les contrats s’exécutent seuls dès que les conditions sont remplies.
+\item \textbf{Réduction des erreurs et fraudes} : élimine les intermédiaires et minimise les risques humains.
+\item \textbf{Stockés sur blockchain} : immuables et transparents pour tous les participants.
 \end{itemize}
 
 \column{0.4\textwidth}
 \insererimage{image_smartcontracts.png}
+
 \end{columns}
 \end{frame}
 
@@ -253,55 +308,56 @@ Immuabilité et détection des modifications
 
 \subsection{Interopérabilité}
 \begin{frame}{Interopérabilité et standardisation}
-\begin{columns}
+
+\begin{columns}[t]
 \column{0.55\textwidth}
+
 \begin{itemize}
-\item Communication inter-réseaux difficile
-\item Projets : Polkadot, Cosmos
+\item \textbf{Communication inter-réseaux difficile} : les blockchains fonctionnent souvent sur des protocoles différents, ce qui complique l’échange d’informations.
+\item \textbf{Projets existants} : Polkadot et Cosmos visent à connecter différentes blockchains et faciliter leur interopérabilité.
 \end{itemize}
 
 \column{0.4\textwidth}
-%\insererimage{image_interoperabilite.png} % Ajouter image si nécessaire
+
+
 \end{columns}
 \end{frame}
+
 
 \subsection{Blockchain 3.0}
 \begin{frame}{Vers la Blockchain 3.0}
 \begin{columns}
 \column{0.55\textwidth}
 \begin{itemize}
-\item Vitesse et durabilité accrues
-\item Compatibilité inter-chaînes
-\item Smart contracts avancés
-\item Applications : finance, santé, logistique
+\item \textbf{Vitesse et durabilité accrues} : transactions plus rapides et consommation énergétique optimisée.
+\item \textbf{Compatibilité inter-chaînes} : meilleure communication entre différentes blockchains.
+\item \textbf{Smart contracts avancés} : exécution plus complexe et automatisée de contrats.
+\item \textbf{Applications variées} : finance, santé, logistique et autres secteurs.
 \end{itemize}
 
 \column{0.4\textwidth}
-%\insererimage{image_blockchain3.png} % Ajouter image si nécessaire
+
 \end{columns}
 \end{frame}
+
 
 % ============================================
 \section{Conclusion}
 \begin{frame}{Conclusion}
-\begin{columns}
-\column{0.55\textwidth}
+
 \begin{itemize}
-\item Innovation majeure
-\item Plus de transparence
-\item Renforcement de la confiance
-\item Applications variées
+\item \textbf{Innovation majeure} : la blockchain transforme la gestion des informations et transactions.
+\item \textbf{Transparence et confiance} : registre distribué, sécurisé et immuable.
+\item \textbf{Applications variées} : finance, supply chain, santé, logistique, smart contracts.
+\item \textbf{Perspectives} : adoption mondiale encore en développement.
 \end{itemize}
 
-\column{0.4\textwidth}
-%\insererimage{image_conclusion.png} % Ajouter image si nécessaire
-\end{columns}
-
-\vspace{0.3cm}
 \begin{center}
-\textcolor{mainblue}{\large L'adoption globale nécessite encore du temps et des évolutions}
+\textcolor{mainblue}{\large Une technologie prometteuse, prête à évoluer et à s’adapter aux besoins futurs.}
 \end{center}
+
 \end{frame}
+
 
 % ============================================
 \section{Références}
