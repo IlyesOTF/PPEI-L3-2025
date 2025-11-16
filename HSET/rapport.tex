@@ -1,10 +1,12 @@
 \documentclass[a4paper,11pt]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[french]{babel}
+\usepackage{lmodern}
+\usepackage{csquotes}
 \usepackage{geometry}
 \usepackage{array}
 \usepackage{longtable}
+\usepackage{hyperref}
 \usepackage{graphicx}
 \usepackage{setspace}
 \geometry{margin=1.9cm}
@@ -13,8 +15,12 @@
 \addbibresource{rapport.bib}
 
 \title{Rapport sur la Virtualisation}
-\author{HSET : Hettak Hani , Guermour Said , Zekhmi enzo , Gallinier Thomas}
+\author{HSET : Hettak Hani , Guermour Said , Zekhmi enzo , Galinier Thomas}
 \begin{document}
+
+\begin{center}
+\includegraphics[width=0.3\textwidth]{logo.png}
+\end{center}
 
 \maketitle
 
@@ -58,7 +64,7 @@ Aujourd'hui, elle constitue une technologie fondamentale dans les infrastructure
 
 La virtualisation n'est pas un développement récent. Ses origines remontent aux années 1960, à une époque où les ordinateurs, appelés mainframes, étaient de grandes machines coûteuses principalement utilisées par des institutions gouvernementales, militaires et bancaires.
 
-L'entreprise IBM a joué un rôle essentiel à cette époque. Pour permettre à plusieurs utilisateurs de partager un ordinateur central, IBM a développé des techniques de partitionnement, consistant à diviser un système en plusieurs environnements indépendants. Chaque utilisateur pouvait ainsi travailler comme s'il disposait de son propre ordinateur.
+L'entreprise IBM a joué un rôle essentiel à cette époque, comme le montrent les travaux fondamentaux de \cite{popekgoldberg1974} sur les exigences de virtualisation. Pour permettre à plusieurs utilisateurs de partager un ordinateur central, IBM a développé des techniques de partitionnement, consistant à diviser un système en plusieurs environnements indépendants. Chaque utilisateur pouvait ainsi travailler comme s'il disposait de son propre ordinateur.
 
 Le système IBM CP-40, et son évolution CP/CMS, a introduit la notion moderne de Machine Virtuelle (VM) : une machine virtuelle représente une copie logicielle complète d'un ordinateur physique, fonctionnant de manière isolée.
 
@@ -82,7 +88,7 @@ Durant les années 1980 et 1990, l'émergence de l'ordinateur personnel a tempor
 
 C'est dans ce contexte que la virtualisation a regagné en pertinence.
 
-L'entreprise VMware a développé des hyperviseurs capables de virtualiser l'architecture x86, permettant ainsi l'exécution simultanée de plusieurs systèmes d'exploitation sur un même serveur. Parallèlement, le projet Xen, issu du monde open-source, a favorisé la démocratisation de la virtualisation dans les environnements Linux.
+L'entreprise VMware a développé des hyperviseurs capables de virtualiser l'architecture x86, permettant ainsi l'exécution simultanée de plusieurs systèmes d'exploitation sur un même serveur. parallèlement, le projet Xen \cite{barham2003xen}, issu du monde open-source, a favorisé la démocratisation de la virtualisation dans les environnements Linux.
 
 Les avantages se sont rapidement révélés :
 
@@ -164,8 +170,8 @@ Exemples de technologies :
 
 \begin{itemize}
 \item LVM (Logical Volume Manager)
-\item Ceph (stockage distribué)
-\item ZFS
+\item Ceph \cite{weil2006ceph} (stockage distribué)
+\item ZFS \cite{zfs2007}
 \item VMware vSAN
 \end{itemize}
 
@@ -184,7 +190,7 @@ Avantages :
 \item Automatisation des configurations
 \end{itemize}
 
-Le SDN est indispensable dans les clouds hyperscale (AWS, GCP, Azure).
+Le SDN est indispensable dans les clouds hyperscale (AWS, GCP, Azure), comme démontré par les travaux pionniers de \cite{mckeown2008openflow} sur OpenFlow.
 
 \subsection{Virtualisation Applicative et Postes de Travail (VDI)}
 
@@ -257,7 +263,7 @@ Dans une infrastructure traditionnelle, chaque serveur physique exécute une seu
 
 La virtualisation permet de mutualiser ces ressources en hébergeant plusieurs machines virtuelles sur une seule machine physique, améliorant significativement le taux d’utilisation.
 
-Comme l’expliquent Rosenblum \& Garfinkel (2005), la virtualisation permet d’exploiter pleinement les capacités matérielles disponibles tout en assurant l’isolation des environnements.
+Comme l'expliquent \cite{rosenblum2005vmm}, la virtualisation permet d'exploiter pleinement les capacités matérielles disponibles tout en assurant l'isolation des environnements.
 
 \subsection*{b) Réduction des Coûts (CAPEX \& OPEX)}
 
@@ -297,7 +303,7 @@ Ainsi :
 \item Les environnements peuvent être testés sans risque pour le système hôte
 \end{itemize}
 
-Selon Silberschatz \& Galvin (2018), cette isolation constitue un pilier essentiel de la sécurité des systèmes virtualisés.
+Selon \cite{silberschatz2018osc}, cette isolation constitue un pilier essentiel de la sécurité des systèmes virtualisés.
 
 \subsection*{e) Haute Disponibilité et Continuité de Service}
 
@@ -379,7 +385,7 @@ La virtualisation permet à OVH de garantir flexibilité et haute disponibilité
 
 Google a développé ses propres technologies de virtualisation basées sur KVM, puis sur les conteneurs Linux.
 
-Google est également à l’origine de Kubernetes, devenu le standard mondial de l’orchestration.
+Google est également à l'origine de Kubernetes \cite{kubernetesdocs}, devenu le standard mondial de l'orchestration, après avoir développé leur système interne Borg \cite{verma2015borg}.
 
 Le \textit{Journal of Cloud Computing} (2019) souligne que Google a optimisé son architecture autour de la conteneurisation afin d’augmenter l’efficacité énergétique de ses datacenters.
 
@@ -398,7 +404,7 @@ La virtualisation continue de se développer et de se diversifier, répondant à
 
 Le Edge Computing vise à rapprocher les ressources de calcul des utilisateurs ou des capteurs, réduisant ainsi la latence et évitant des transferts massifs de données vers le cloud. Dans ce cadre, la virtualisation facilite le déploiement rapide d'environnements isolés, sécurisés et adaptés aux dispositifs à ressources limitées.
 
-Des technologies telles qu'\textbf{AWS Firecracker} (micro-machines virtuelles) ou \textbf{KVM embarqué} sont couramment utilisées dans les passerelles IoT, les micro-serveurs ou les équipements industriels. Elles permettent également un déploiement à grande échelle et une mise à jour centralisée de milliers de nœuds distribués.
+Des technologies telles que Firecracker \cite{agache2020firecracker} ou KVM \cite{kivity2007kvm} sont couramment utilisées dans les passerelles IoT, les micro-serveurs ou les équipements industriels. Elles permettent également un déploiement à grande échelle et une mise à jour centralisée de milliers de nœuds distribués.
 
 \subsection{Virtualisation et Internet des Objets (IoT)}
 
@@ -432,11 +438,8 @@ Parallèlement, l’IA contribue à l’optimisation des infrastructures virtual
     \item de réguler automatiquement la consommation énergétique,
     \item d’adapter dynamiquement l’allocation des ressources en fonction de la charge.
 \end{itemize}
-
 \subsection{Vers des Infrastructures 100\% Logicielles (SDDC)}
-
 L’évolution naturelle de la virtualisation conduit au concept de \textbf{SDDC} (\textit{Software-Defined Data Center}). Dans ce modèle, les serveurs, le stockage, le réseau et l'orchestration sont entièrement définis et contrôlés par logiciel.
-
 \begin{center}
 \begin{tabular}{|c|c|c|}
 \hline
@@ -454,9 +457,7 @@ Datacenter & SDDC & Infrastructure totalement automatisée \\
 \hline
 \end{tabular}
 \end{center}
-
 Ce type d'architecture permet d'accroître l'agilité, d'accélérer les déploiements et de réduire les coûts opérationnels.
-
 La virtualisation est aujourd’hui indispensable dans les infrastructures modernes. Elle optimise les ressources, réduit les coûts, améliore la sécurité et constitue la base du cloud computing, des conteneurs et des systèmes distribués.
 \newpage
 \printbibliography
