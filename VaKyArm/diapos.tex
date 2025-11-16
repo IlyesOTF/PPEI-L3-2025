@@ -1,50 +1,106 @@
-% !TEX program = xelatex
-\documentclass[aspectratio=169]{beamer}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\documentclass{beamer}
+
 \usepackage{graphicx}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
+\usepackage[no-math]{fontspec}
+\usepackage[french]{babel}
+\usepackage{hyperref}
 
 \title{Le Langage C}
 % \subtitle{sous-titre éventuellement}
 \author{Valentin Dauge, Kylian Rigault, Armand Pluvinet-Viaene}
 \institute{VaKyArm}
-\date{jsp}
+\date{2025/2026}
 \setbeamertemplate{footline}{
-  \hfill\normalsize{\insertframenumber/\inserttotalframenumber}\hspace{1em}
+  \hfill\normalsize{{\insertframenumber}/{\inserttotalframenumber}}\hspace{1em}
 }
+
 \begin{document}
 
+% Page de titre
 \begin{frame}
   \titlepage
 \end{frame}
 
-
+% Sommaire
 \begin{frame}
 \frametitle{Sommaire}
 \tableofcontents
 \end{frame}
 
+
+
 \section{1-Histoire du langage}
 \begin{frame}
   \frametitle{1-Histoire du langage}
-  Contenu de l'histoire du langage.
+  \begin{itemize}
+  	\item 1969: Abandon de MULTICS par les laboratoires Bell
+  	\item Pour le remplacer, Dennis Ritchie et Kenneth Thompson 					  travaillent à l'élaboration d'un nouveau système, UNIX.
+  	
+  \end{itemize}
+  \begin{figure}
+    \centering
+  	\includegraphics[scale=0.5]{images/ken_dennis.jpg}
+  	\caption{Ken Thompson et Dennis Ritchie}
+  \end{figure}
 \end{frame}
+
+\begin{frame}
+  \frametitle{Quel langage pour Unix?}
+  \begin{itemize}
+  	\item Dans un premier temps, Assembleur PDP-11
+  	\item Langage B, version allégée du BCPL
+  \end{itemize}
+  \begin{figure}
+  	\centering
+  	\includegraphics[scale=0.13]{images/pdp11.jpg}
+  	\caption{Un PDP-11}
+  \end{figure}
+\end{frame}
+
+\begin{frame}
+  \frametitle{La genèse du C}
+  \begin{itemize}
+  	\item Le B était considéré comme peu efficace pour écrire un système d'exploitation 
+  	\item En 1971, modification drastique du B pour créer un nouveau langage, d'abord intitulé "New B" puis "C".
+  	\item Eté 1973: Fin de la création du C et réécriture d'UNIX dans ce nouveau langage.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Les évolutions du langage}
+  Le C connut par la suite différents ajouts et améliorations :
+  \begin{itemize}
+  	\item De 1977 à 1979: Portabilité du C (modifications du langage, nouveau compilateur)
+  	\item 1978: Sortie de "The C Programming Language" de Brian Kernighan et Dennis Ritchie, premier pseudo-standard du langage
+  	\item 1987: Sortie de GCC, l'un des compilateurs les plus populaires du C encore aujourd'hui 
+  	\item 1989: Premier standard ISO du C (C89), qui sera suivi par de nombreux autres comme le C99 rajoutant les VLA et de nouveaux types, ou le C11 implémentant les types génériques
+  \end{itemize}
+\end{frame}
+
+
+
 \section{2-Caractéristiques du langages}
 \begin{frame}
   \frametitle{2-Caractéristiques du langages}
   Contenu de l'histoire du langage.
 \end{frame}
+
 \section{3-Application}
 \begin{frame}
   \frametitle{3-Application}
   Contenu de l'histoire du langage.
 \end{frame}
+
 \section{4-Héritage}
 \begin{frame}
   \frametitle{4-Héritage}
   Contenu de l'histoire du langage.
 \end{frame}
+
 \section{5-Avenir}
 \begin{frame}
   \frametitle{5-Avenir}
