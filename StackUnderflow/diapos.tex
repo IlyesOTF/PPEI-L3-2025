@@ -15,7 +15,6 @@
 \definecolor{lightblue}{RGB}{230, 240, 255}
 \definecolor{accentorange}{RGB}{255, 140, 0}
 
-
 \setbeamercolor{structure}{fg=mainblue}
 \setbeamercolor{frametitle}{bg=darkblue,fg=white}
 \setbeamercolor{title}{fg=darkblue}
@@ -45,6 +44,9 @@
 \includegraphics[width=#1,height=0.5\textheight,keepaspectratio]{#2}
 \end{center}
 }
+
+% --- HYPERREF pour références cliquables ---
+\usepackage{hyperref}
 
 % --- Informations ---
 \title{\textbf{La Technologie Blockchain}}
@@ -166,14 +168,14 @@ sécurisée et fonctionnant sans organe central de contrôle.
 \begin{columns}
 \column{0.5\textwidth}
 \begin{block}{Cryptographie asymétrique}
-Clé publique : vérification \\
-Clé privée : signature \\
+Clé publique : vérification \\ 
+Clé privée : signature \\ 
 Authentification garantie
 \end{block}
 
 \column{0.5\textwidth}
 \begin{block}{Fonctions de hachage}
-Hash du bloc précédent \\
+Hash du bloc précédent \\ 
 Immuabilité et détection des modifications
 \end{block}
 \end{columns}
@@ -306,11 +308,19 @@ Immuabilité et détection des modifications
 \begin{frame}{Références}
 \footnotesize
 \begin{thebibliography}{99}
-\bibitem{nakamoto2008bitcoin} Satoshi Nakamoto. \textit{Bitcoin: A Peer-to-Peer Electronic Cash System}, 2008.
-\bibitem{buterin2014ethereum} Vitalik Buterin. \textit{Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform}, 2014.
-\bibitem{drescher2017basics} Daniel Drescher. \textit{Blockchain Basics: A Non-Technical Introduction in 25 Steps}, 2017.
-\bibitem{binanceacademy2021blockchain} Binance Academy. \textit{What is blockchain?} 2021.
-\bibitem{coinbase2023blockchain} Coinbase. \textit{What is a blockchain?} 2023.
+
+\bibitem{nakamoto2008bitcoin} 
+\href{https://bitcoin.org/bitcoin.pdf}{Satoshi Nakamoto. \textit{Bitcoin: A Peer-to-Peer Electronic Cash System}, 2008.}
+
+\bibitem{buterin2014ethereum} 
+\href{https://ethereum.org/en/whitepaper/}{Vitalik Buterin. \textit{Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform}, 2014.}
+
+\bibitem{binanceacademy2021blockchain} 
+\href{https://academy.binance.com/en/articles/what-is-blockchain}{Binance Academy. \textit{What is blockchain?} 2021.}
+
+\bibitem{coinbase2023blockchain} 
+\href{https://www.coinbase.com/learn/crypto-basics/what-is-a-blockchain}{Coinbase. \textit{What is a blockchain?} 2023.}
+
 \end{thebibliography}
 \end{frame}
 
