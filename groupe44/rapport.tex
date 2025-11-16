@@ -1,0 +1,180 @@
+\documentclass[a4paper,12pt]{report}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{fancyhdr}
+\usepackage{geometry}
+\usepackage[french]{babel}
+
+\geometry{top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.5cm}
+
+\begin{document}
+
+\begin{titlepage}
+    \centering
+    \includegraphics[width=0.5\textwidth]{img/logoUniv.png}
+    
+    \vspace{1cm}
+    \textbf{\Huge Université d'Evry Paris Saclay}
+    
+    \vspace{3.5cm} % Adjust space between logo and title
+    \textbf{\Huge Rapport de PPEI}\\
+    \vspace{0.3cm} % Adjust space between title and subtitle
+    \Large \textbf{Protocole WPA}\\
+    \vspace{1cm} % Adjust space between subtitle and author/date
+    \textsc{Filière : L3 Informatique(CILS)}
+
+    \vspace{2cm}
+    
+    \begin{minipage}{1\textwidth}
+        \centering
+        Professeur :
+        Mr. Franck Pommereau
+    \end{minipage}%
+    \vspace{1cm}
+    \hspace{3cm}
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        Réalisé par : \\
+        \begin{itemize}
+            \item ELHADDAJY HOSAM
+            \item MAZNI MOHAND
+            \item FARHI LOUISA
+            \item CHAOUKI KESSOURI
+        \end{itemize}
+    \end{minipage}
+
+
+  
+    \vfill
+    Année universitaire : 2023/2024
+\end{titlepage}
+
+
+
+\tableofcontents
+\listoffigures
+
+\chapter{Introduction}
+À l'ère numérique actuelle, où la technologie façonne notre quotidien, l'importance des réseaux informatiques devient de plus en plus prépondérante. Ces réseaux sont le tissu qui connecte nos appareils, facilitant l'échange rapide d'informations. Cependant, cette interconnexion constante expose nos données à diverses menaces, allant des attaques de pirates informatiques aux logiciels malveillants.
+
+C'est dans ce paysage complexe que la sécurité des réseaux émerge comme une pierre angulaire. Imaginez toutes les informations que nous partageons quotidiennement, des conversations sur les réseaux sociaux aux transactions bancaires en ligne. La sécurité des réseaux devient alors essentielle pour protéger la confidentialité, l'intégrité et la disponibilité de ces données cruciales.
+
+Au cœur de cette exploration de la sécurité des réseaux, un protocole joue un rôle particulièrement vital : le Wi-Fi Protected Access, ou WPA. Le WPA est une couche de protection indispensable pour les réseaux sans fil. En sécurisant les communications Wi-Fi par le biais de cryptage, le WPA agit comme un gardien numérique, garantissant que nos échanges sans fil restent privés et sécurisés.
+
+Ainsi, cette introduction jettera les bases pour plonger dans les défis et les solutions liés à la sécurité des réseaux, en mettant en lumière le rôle crucial du protocole WPA dans cet écosystème dynamique de préservation de la sûreté numérique.
+
+\chapter{Présentation du Protocole WPA}
+\section{Historique}
+\subsection{Wired Equivalent Privacy (WEP)}
+Dans les années 1990, le WEP a été introduit comme le premier protocole de sécurité pour les réseaux Wi-Fi. Son objectif était de fournir une confidentialité équivalente à celle des réseaux filaires, d'où son nom "Wired Equivalent Privacy". Cependant, au fil du temps, des failles de sécurité majeures ont été découvertes, compromettant l'efficacité du WEP. Des attaques réussies ont démontré la vulnérabilité de ce protocole, mettant en péril la sécurité des données échangées sur les réseaux sans fil.
+
+\subsection{Besoin de Transition}
+Face à l'insuffisance du WEP en termes de sécurité, la nécessité d'une transition vers un protocole plus robuste s'est imposée. Les attaques réussies, telles que celles exploitant les faiblesses de la clé de chiffrement WEP, ont souligné l'urgence d'une solution plus sécurisée pour les réseaux Wi-Fi.
+
+\subsection{Besoin d'une Solution Intermédiaire}
+En réponse aux vulnérabilités critiques du WEP, la nécessité d'une solution intermédiaire émergea. C'est dans ce contexte que le protocole TKIP (Temporal Key Integrity Protocol) fut introduit. Lancé avant le WPA, TKIP a été conçu pour fonctionner sur les mêmes appareils que le WEP, offrant une transition plus souple vers des mesures de sécurité plus avancées.
+
+\subsection{Protocole TKIP : Une Sécurité Améliorée}
+TKIP a apporté des améliorations significatives à la sécurité en introduisant des clés de session dynamiques, renforçant ainsi le cryptage des données. Cette approche a permis de remédier aux faiblesses du WEP, offrant aux utilisateurs une protection accrue contre les attaques de type "rejeu" et autres vulnérabilités du WEP.
+
+\subsection{Émergence du Wi-Fi Protected Access (WPA)}
+En réponse à ces préoccupations, le WPA a été introduit en 2003 comme une amélioration significative par rapport au WEP. Conçu pour résoudre les vulnérabilités du protocole précédent, le WPA a introduit des mécanismes de sécurité plus avancés. Il a adopté le protocole TKIP pour renforcer le chiffrement des données et a introduit un mécanisme d'authentification plus robuste.
+
+\subsection{Les Avancées du WPA}
+Avec l'introduction du WPA, la sécurité des réseaux sans fil a connu une amélioration notable. La mise en œuvre du TKIP a permis de remédier aux faiblesses du WEP, offrant une protection plus solide contre les attaques de type "rejeu". De plus, le WPA a introduit une méthode plus sécurisée d'échange de clés, renforçant ainsi la confidentialité des communications sans fil.
+
+\subsection{Transition Graduelle}
+La transition du WEP vers le WPA a été progressive, permettant aux utilisateurs de mettre à niveau leurs systèmes pour bénéficier d'une sécurité accrue. Cette évolution a marqué une étape importante dans l'histoire de la sécurité des réseaux sans fil, soulignant la nécessité d'adaptation constante face aux nouvelles menaces.
+
+\chapter{Fonctionnement du Protocole WPA}
+Le protocole WPA utilise plusieurs mécanismes pour sécuriser les communications sans fil, incluant l'authentification, la gestion des clés et le cryptage des données.
+
+\section{Début de l'Association}
+Lorsqu'un périphérique souhaite se connecter à un réseau Wi-Fi protégé par WPA, il envoie une demande d'association au point d'accès (AP). Cette demande initie le processus d'authentification.
+
+\section{Authentification}
+\subsection{Authentification PSK (WPA-PSK)}
+Dans le mode WPA-PSK, le réseau Wi-Fi est protégé par une clé pré-partagée, également appelée passphrase. Cette clé est partagée entre tous les périphériques autorisés à se connecter au réseau.Le processus d'association est illustré par la figure~\ref{fig:requete_auth}.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=\textwidth]{img/requete_auth.png}
+    \caption[Requête d’association client-Point Accès]
+    {Requête d’association client-Point Accès}
+     \small\textit{source: https://cyberwave.network/test-dintrusion-wi-fi-wpa2-enterprise/}
+    \label{fig:requete_auth} 
+\end{figure}
+
+\subsection{Dérivation de la clé PMK}
+La PSK est utilisée pour dériver une clé pré-maîtresse (Pairwise Master Key - PMK). Cette clé sert de base pour générer d'autres clés utilisées dans le processus d'authentification.La figure ~\ref{fig:derivation_pmk} ci-dessous illustre ce precessus de dérivation de la clé psk en pmk.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=\textwidth]{img/clef_deriv.png}
+    \begin{center} 
+    \caption{Dérivation et Génération de PMK }
+    \small\textit{Source : Noh, J. et al. (2016), “Secure key exchange scheme for WPA/WPA2-PSK using public key cryptography”}
+            
+    \end{center}
+    
+    \label{fig:derivation_pmk}
+\end{figure}
+
+\subsection{Authentification 4-Way Handshake}
+Le périphérique client et le point d'accès réalisent un échange en quatre étapes (4-Way Handshake) pour confirmer qu'ils possèdent la PMK et dériver une clé de session (Pairwise Transient Key - PTK).Comme La figure ~\ref{fig: 4wayHandshake} éxplique cette échange entre le client et le retour.
+
+\begin{figure}[h]
+\centering
+\includegraphics[height=9cm]{img/4wayHandshake.png}
+\caption{Authentification 4-Way Handshake}
+\small\textit{source: https://networklessons.com/wireless/wpa-and-wpa2-4-way-handshake}
+\label{fig: 4wayHandshake}
+\end{figure}
+
+
+
+
+
+\chapter{Avantages et Inconvénients du WPA}
+
+\section{Avantages}
+
+\begin{itemize}
+    \item \textbf{Chiffrement amélioré avec TKIP:}  
+    Le WPA utilise le \textit{Temporal Key Integrity Protocol (TKIP)} qui améliore la sécurité en changeant périodiquement les clés de chiffrement utilisées pour chaque paquet de données. Cela rend l’attaque par analyse de paquets beaucoup plus difficile. Contrairement à WEP, qui utilise une clé statique et vulnérable, le TKIP permet d'utiliser des clés temporaires qui se régénèrent à chaque session, augmentant ainsi la complexité des attaques.
+    
+    \item \textbf{Génération dynamique de clés avec IV:}  
+    Le WPA utilise un vecteur d'initialisation (IV) pour générer dynamiquement des clés uniques pour chaque session. Cela réduit le risque d'attaque par répétition et empêche l'utilisation de clés identiques sur des paquets différents. Chaque session de communication étant protégée par une nouvelle clé, l’efficacité de l'attaque par répétition devient négligeable, rendant plus difficile pour un attaquant de décrypter des données spécifiques.
+
+    \item \textbf{Prévention des attaques par dictionnaire avec PSK:}  
+    L'utilisation de la \textit{clé pré-partagée (PSK)} pour l'authentification empêche les attaques par dictionnaire où l'attaquant tente de deviner la clé en essayant une liste de mots de passe préétablie. Le PSK impose l’utilisation d’une clé secrète, généralement complexe, qui n’est pas facilement devinable. Cependant, sa sécurité dépend de la robustesse du mot de passe choisi.
+    
+    \item \textbf{Sécurité de qualité entreprise avec RADIUS:}  
+    Le WPA utilise le \textit{Remote Authentication Dial-In User Service (RADIUS)} pour assurer l'authentification centralisée des utilisateurs. Cela permet de gérer l'accès des utilisateurs à un réseau de manière centralisée et sécurisée, ce qui est essentiel pour les environnements d'entreprise. Le RADIUS permet également de révoquer les accès facilement, garantissant que les utilisateurs non autorisés ne peuvent pas accéder au réseau même s'ils ont une clé valide.
+
+    \item \textbf{Hiérarchie de clés et clé transitoire pairwise (PTK):}  
+    Le WPA implémente une hiérarchie de clés où chaque session de communication entre deux appareils utilise une clé spécifique, appelée \textit{Pairwise Transient Key (PTK)}. Cette hiérarchie augmente la sécurité, car chaque session est protégée par une clé unique et non partagée. Si une clé est compromise, seules les données de cette session sont exposées, et non pas l'ensemble du réseau.
+\end{itemize}
+
+\section{Inconvénients}
+
+\begin{itemize}
+    \item \textbf{Vulnérabilités historiques:}  
+    Bien que WPA soit plus sécurisé que son prédécesseur WEP, il n'est pas à l'abri de vulnérabilités. Les anciennes versions de TKIP, utilisées dans les premières implémentations du WPA, contiennent des failles qui peuvent être exploitées par des attaquants. De plus, le WPA n'est plus considéré comme suffisamment robuste à l'heure actuelle, et WPA2 est désormais recommandé pour une sécurité optimale.
+
+    \item \textbf{Dépendance aux mots de passe faibles:}  
+    La sécurité du WPA repose en grande partie sur la force de la clé pré-partagée (PSK). Si cette clé est faible, comme un mot de passe facile à deviner (par exemple, "123456" ou "password"), cela expose le réseau à des attaques par force brute ou par dictionnaire. De nombreux utilisateurs négligent la complexité de leurs mots de passe, ce qui diminue l'efficacité du WPA en matière de sécurité.
+
+    \item \textbf{Attaques par force brute:}  
+    Les attaques par \textit{force brute} sont possibles si la clé pré-partagée (PSK) est trop courte ou simple. Les attaquants peuvent essayer systématiquement toutes les combinaisons possibles pour deviner la clé. Ces attaques peuvent être accélérées avec des outils puissants, et si le mot de passe est faible, il peut être compromis en quelques heures, voire moins.
+
+    \item \textbf{Limitations de gestion des clés:}  
+    La gestion des clés dans WPA peut être compliquée, surtout dans des réseaux avec de nombreux utilisateurs. La régénération et la distribution de nouvelles clés doivent être effectuées de manière sécurisée pour éviter les fuites ou les compromissions. De plus, le processus de mise à jour des clés est encore limité, ce qui peut exposer les réseaux à des risques si les clés ne sont pas gérées correctement. Dans un environnement dynamique avec des utilisateurs qui se connectent et se déconnectent fréquemment, cela peut devenir un défi majeur.
+
+\end{itemize}
+
+\chapter{Conclusion}
+
+En conclusion générale, WPA a joué un rôle crucial dans l'amélioration de la sécurité des réseaux Wi-Fi, offrant une alternative plus robuste à son prédécesseur, WEP. Cependant, comme toute technologie, WPA présente à la fois des avantages et des inconvénients. La mise en œuvre de WPA doit être faite avec soin, en prenant en compte les vulnérabilités possibles et en assurant une gestion rigoureuse des mots de passe et des clés. Bien que WPA soit désormais un standard obsolète, il reste utile dans certains environnements, mais il est conseillé de passer à WPA2 ou WPA3 pour garantir une sécurité optimale. En fin de compte, la sécurité des réseaux Wi-Fi repose sur une approche holistique, combinant des pratiques de sécurité bien établies et l'adoption proactive de nouvelles technologies pour se protéger contre les menaces émergentes.
+\end{document}
