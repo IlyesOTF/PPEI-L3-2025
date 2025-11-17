@@ -1,2 +1,16 @@
+# Fichiers temporaires LaTeX
 *.aux
+*.bbl
+*.blg
 *.log
+*.toc
+*.out
+*.lof
+*.lot
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.nav
+*.snm
+*.xdv
+*.vrb
