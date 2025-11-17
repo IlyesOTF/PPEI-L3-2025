@@ -1,2 +1,11 @@
 *.aux
 *.log
+*.nav
+*.out
+*.snm
+*.toc
+*.gz
+*.blg
+*.bbl
+*.fls
+*.fdb_latexmk

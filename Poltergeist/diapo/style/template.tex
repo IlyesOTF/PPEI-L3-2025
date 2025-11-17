@@ -1,0 +1,135 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Beamer Presentation
+% LaTeX Template
+% Version 2.0 (March 8, 2022)
+%
+% This template originates from:
+% https://www.LaTeXTemplates.com
+%
+% Author:
+% Vel (vel@latextemplates.com)
+%
+% License:
+% CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% -------------------------
+% Fonts
+% -------------------------
+\usepackage{palatino} % Serif font
+\usepackage[default]{opensans} % Sans-serif font
+
+% -------------------------
+% Theme & Navigation
+% -------------------------
+\usetheme{Boadilla}        % Clean base theme
+\useinnertheme{circles}    % Bullet point style
+\useoutertheme{miniframes} % Section tabs on top
+\setbeamertemplate{navigation symbols}{} % Remove nav icons
+
+% -------------------------
+% Custom Colors
+% -------------------------
+\definecolor{primaryColor}{RGB}{20,45,105}    % Deep blue
+\definecolor{secondaryColor}{RGB}{0,100,160}  % Lighter blue
+
+% Application of colors to structural elements
+\setbeamercolor{structure}{fg=primaryColor}
+
+% Title background
+\setbeamercolor{title}{fg=white, bg=primaryColor}
+
+% Header colors (tabs)
+\setbeamercolor{section in head/foot}{bg=primaryColor, fg=white}
+\setbeamercolor{subsection in head/foot}{bg=secondaryColor, fg=white}
+
+% Footer colors
+\setbeamercolor{author in head/foot}{bg=primaryColor, fg=white}
+\setbeamercolor{title in head/foot}{bg=secondaryColor, fg=white}
+\setbeamercolor{date in head/foot}{bg=primaryColor, fg=white}
+\setbeamercolor{page number in head/foot}{bg=primaryColor, fg=white}
+
+% -------------------------
+% Title of each slide
+% -------------------------
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamercolor{frametitle}{fg=primaryColor}
+
+% -------------------------
+% Section slides (nice colored boxes)
+% -------------------------
+\setbeamertemplate{section page}{
+    \begin{centering}
+        \vfill
+        \begin{beamercolorbox}[sep=12pt,center,rounded=true]{section title}
+            \usebeamerfont{section title}\insertsection
+        \end{beamercolorbox}
+        \vfill
+    \end{centering}
+}
+\setbeamercolor{section title}{bg=secondaryColor, fg=white}
+
+\setbeamerfont{section title}{size=\Huge}
+
+% -------------------------
+% Subsection slides (optional)
+% -------------------------
+\setbeamertemplate{subsection page}{
+    \begin{centering}
+        \vfill
+        \begin{beamercolorbox}[sep=8pt,center,rounded=true]{subsection title}
+            \usebeamerfont{subsection title}\insertsubsection
+        \end{beamercolorbox}
+        \vfill
+    \end{centering}
+}
+\setbeamercolor{subsection title}{bg=primaryColor, fg=white}
+\setbeamerfont{subsection title}{size=\Large}
+
+% -------------------------
+% Text style
+% -------------------------
+\setbeamerfont{normal text}{size=11pt}
+\setlength{\parskip}{0.5em} % Better spacing between paragraphs
+
+% -------------------------
+% Remove clutter
+% -------------------------
+\setbeamertemplate{footline}[frame number]
+
+% ------- Boutons de navigation en bas des diapos
+
+% Restore navigation symbols (icons)
+\setbeamertemplate{navigation symbols}{
+  \insertslidenavigationsymbol
+  \insertframenavigationsymbol
+  \insertsubsectionnavigationsymbol
+  \insertsectionnavigationsymbol
+  \insertdocnavigationsymbol
+  \insertbackfindforwardnavigationsymbol
+}
+
+% Custom footer with:
+% left = authors
+% center = short title
+% right = date + slide numbers
+\setbeamertemplate{footline}{
+    \leavevmode%
+    \hbox{%
+        % Left part
+        \begin{beamercolorbox}[wd=.32\paperwidth,ht=2.5ex,dp=1ex,leftskip=1em]{author in head/foot}
+            \usebeamerfont{author in head/foot}\insertshortauthor\hspace*{1em}
+        \end{beamercolorbox}%
+        % Center part
+        \begin{beamercolorbox}[wd=.36\paperwidth,ht=2.5ex,dp=1ex,center]{title in head/foot}
+            \usebeamerfont{title in head/foot}\insertshorttitle
+        \end{beamercolorbox}%
+        % Right part
+        \begin{beamercolorbox}[wd=.32\paperwidth,ht=2.5ex,dp=1ex,rightskip=1em]{date in head/foot}
+            \usebeamerfont{date in head/foot}\insertshortdate{} \hspace*{2em}
+            \insertframenumber{} / \inserttotalframenumber
+        \end{beamercolorbox}%
+    }
+    \vskip0pt%
+}

@@ -1,28 +1,258 @@
-\documentclass[aspectratio=169]{beamer}
+\documentclass{beamer}
+\usetheme{Madrid}
+\usecolortheme{default}
+\usepackage[french]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
-\usepackage{graphicx}
+\definecolor{myviolet}{RGB}{150,80,200}
+\definecolor{mydark}{RGB}{13,10,27}   
+\setbeamercolor{background canvas}{bg=mydark}
+\setbeamercolor*{palette primary}{bg=mydark, fg=myviolet}
+\setbeamercolor*{palette secondary}{bg=mydark, fg=white}
+\setbeamercolor*{palette tertiary}{bg=myviolet, fg=white}
+\setbeamercolor{title}{fg=myviolet}
+\setbeamercolor{frametitle}{bg=mydark, fg=myviolet}
+\setbeamercolor{normal text}{fg=white, bg=mydark}
+\setbeamercolor{itemize item}{fg=myviolet}
+\setbeamercolor{itemize subitem}{fg=myviolet}
+\setbeamercolor{block title}{bg=myviolet, fg=white}
+\setbeamercolor{block body}{bg=mydark, fg=white}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=myviolet,
+    urlcolor=myviolet
+}
 
-%%
-%%
-
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+\title{Le Dark Web}
+\author{
+KIRA
+}
+\date{Octobre 2025}
 
 \begin{document}
 
-%%
-%%
-
+% ------------------------------------
+% PAGE DE GARDE
+% ------------------------------------
 \begin{frame}
-  \titlepage
+    \centering
+    
+    % Logo (plus petit + centré + marge équilibrée)
+    \includegraphics[width=0.22\textwidth]{logoUniv.jpg}\\[0.8cm]
+
+    % Titre (taille élégante et non agressive)
+    {\fontsize{20pt}{24pt}\selectfont \textbf{LE DARK WEB}}\\[0.6cm]
+
+    % Sous-titre
+    {\fontsize{12pt}{14pt}\selectfont Projet Personnel d'Études et d'Insertion}\\[1.2cm]
+
+    % Présenté par :
+    {\fontsize{10pt}{12pt}\selectfont
+    Présenté par :\\[0.3cm]
+    AIT MEZIANE Amina\\
+    MESROUA Zina\\
+    OUAZIB Lamia\\
+    HADDOUCHE Melissa Ferroudja\\
+    BENKHIDER Dina}\\[1.5cm]
+
+    % Bas de page
+    {\fontsize{10pt}{12pt}\selectfont
+    Licence 3 CILS — Université d’Évry Paris-Saclay\\
+    Octobre 2025}
 \end{frame}
 
-%%
-%%
+
+% ------------------------------------
+% SOMMAIRE
+% ------------------------------------
+\begin{frame}{Plan}
+    \tableofcontents
+\end{frame}
+
+% ------------------------------------
+\section{Introduction}
+% ------------------------------------
+
+\begin{frame}{Introduction}
+\textbf{Qu’est-ce que le Dark Web ?}
+
+Le Dark Web est la partie cachée d’Internet, non indexée par Google,
+accessible uniquement via des outils anonymisants comme Tor.
+
+\textbf{Pourquoi ce sujet aujourd’hui ?}
+\begin{itemize}
+    \item Espace paradoxal entre liberté numérique et
+cybercriminalité.
+    \item Utile dans les pays censurés, pour les lanceurs
+d’alerte.
+    \itemMais aussi un espace de trafic, de fraude et de
+hacking.
+\end{itemize}
+\end{frame}
+
+% ------------------------------------
+\section{Origine et fonctionnement}
+% ------------------------------------
+
+\begin{frame}{Naissance du Dark Web}
+\textbf{Origines militaires}
+\begin{itemize}
+    \item Années 1990 : création du “onion routing” par le
+Naval Research Laboratory (Syverson, Reed,
+Goldschlag).
+    \item 2002 : sortie publique du projet Tor
+\end{itemize}
+
+\textbf{Objectif initial}
+\begin{itemize}
+    \item Protéger les communications sensibles → puis utilisé
+par journalistes, militants, chercheurs.
+\end{itemize}
+\end{frame}
+
+% ------------------------------------
+\section{Web clair / Deep Web / Dark Web}
+% ------------------------------------
+
+\begin{frame}{Web clair / Deep Web / Dark Web}
+
+\begin{columns}
+
+    \column{0.45\textwidth}
+    \textbf{Web clair}
+    \begin{itemize}
+        \item Indexé par Google
+        \item Accessible à tous
+    \end{itemize}
+
+    \textbf{Deep Web}
+    \begin{itemize}
+        \item Contenus non indexés : bases de données, intranets, espaces personnels.
+    \end{itemize}
+
+    \textbf{Dark Web}
+    \begin{itemize}
+        \item Sous-partie du Deep Web
+        \item Accessible uniquement via Tor
+        \item Héberge des sites en .onion invisibles aux navigateurs classiques
+    \end{itemize}
+
+    \column{0.55\textwidth}
+    \centering
+    \href{https://www.crowdstrike.com/fr-fr/cybersecurity-101/threat-intelligence/dark-web/}{
+        \includegraphics[width=\linewidth]{IMG1.jpg}
+    }
+
+\end{columns}
+
+\end{frame}
+
+
+% ------------------------------------
+\section{Accès et anonymat}
+% ------------------------------------
+
+\begin{frame}{Accès et anonymat via Tor}
+
+\begin{columns}
+
+    \column{0.50\textwidth}
+    \textbf{Routage en oignon (Onion Routing)}
+    \begin{itemize}
+        \item Chaque requête passe par plusieurs nœuds.
+        \item Chaque nœud ne voit qu’une partie du trajet.
+        \item → anonymat fort et distribué.
+    \end{itemize}
+
+    \textbf{Pour accéder au Dark Web}
+    \begin{itemize}
+        \item Installer Tor Browser
+        \item Rejoindre le réseau Tor (chaîne de relais)
+        \item Accéder aux sites \texttt{.onion}
+    \end{itemize}
+
+    \column{0.50\textwidth}
+    \centering
+    \href{https://itp.nyu.edu/networks/explanations/demystifying-the-dark-web-an-introduction-to-tor-and-onion-routing/}{
+        \includegraphics[width=\linewidth]{IMG2.jpg}
+    }
+
+\end{columns}
+
+\end{frame}
+
+% ------------------------------------
+\section{Usages et enjeux}
+% ------------------------------------
+
+\begin{frame}{Usages et enjeux}
+\textbf{Usages légitimes}
+\begin{itemize}
+    \item Contourner la censure
+    \item Protéger les sources
+journalistiques (NY Times en
+.onion).
+    \item Espace sécurisé pour militants
+et citoyens vulnérables.
+\end{itemize}
+
+\textbf{Usages illégaux}
+\begin{itemize}
+    \item Trafic de drogues, armes,
+données volées.
+    \item Cyberattaques, blanchiment,
+fraudes.
+   
+\end{itemize}
+
+\textbf{Enjeux}
+\begin{itemize}
+    \item Liberté vs surveillance
+    \item Cybersécurité
+    \item Régulation et éthique
+\end{itemize}
+\end{frame}
+
+% ------------------------------------
+\section{Perception}
+% ------------------------------------
+
+\begin{frame}{Perception et réalité}
+\textbf{Entre mythe et réalité :}
+\begin{itemize}
+    \item Les médias évoluent souvent le Dark Web comme un
+“monde criminel”, obscur et dangereux.
+\end{itemize}
+
+\textbf{Réalité :}
+\begin{itemize}
+    \item Beaucoup d’usages légitimes
+    \item Forums, bibliothèques, ressources
+    \item Espace sécurisé pour ceux vivant sous pression
+politique ou sociale
+\end{itemize}
+\end{frame}
+
+% ------------------------------------
+\section{Conclusion}
+% ------------------------------------
+
+\begin{frame}{Conclusion}
+\begin{itemize}
+    \item Le Dark Web n’est pas uniquement criminel
+Il sert aussi à protéger la vie privée, les
+dissidents et les journalistes.
+    \item Son anonymat repose sur Tor et le routage en
+oignon
+Un système complexe de couches de chiffrement
+garantissant la discrétion.
+    \item C’est un espace à double face : liberté vs
+dangers
+Enjeu majeur pour la cybersécurité, la justice et
+la régulation numérique.
+\end{itemize}
+\end{frame}
 
 \end{document}

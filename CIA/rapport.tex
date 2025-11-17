@@ -1,40 +1,162 @@
 \documentclass[a4paper,11pt]{article}
 
-\usepackage[francais]{babel}
+\usepackage[french]{babel}
 \usepackage[no-math]{fontspec}
-
-%%
-%%
-
-\title{Titre du rapport}
-\author{Nom du groupe: liste de ses membres}
-\date{Année universitaire}
+\usepackage{graphicx}
+\usepackage{geometry}
 
 \begin{document}
 
-\maketitle
+\begin{titlepage}
+    \begin{center}
+
+        \includegraphics[width=6cm]{logo-uevry.png}\\[1.5cm]
+
+        {\LARGE \textbf{Les algorithmes invisibles dans la vie quotidienne}}\\[1cm]
+
+        \textbf{Groupe CIA : Hicham Boumzgou, Dacine Bouhanik}\\[0.4cm]
+        Année universitaire 2024-2025
+
+    \end{center}
+\end{titlepage}
+
+
+\tableofcontents
+\newpage
 
 \begin{abstract}
-  Résumé du rapport.
+Ce rapport analyse la présence massive des algorithmes invisibles dans la vie quotidienne. 
+Il présente leur fonctionnement, leurs applications, leurs avantages, leurs limites et les enjeux éthiques associés. 
+L'objectif est de mieux comprendre comment ces systèmes automatisés influencent nos comportements et nos décisions.
 \end{abstract}
 
-%%
-%%
+\section{Contexte et importance du sujet}
+
+L'utilisation croissante des technologies numériques a fait apparaître une nouvelle forme d'automatisation : 
+les algorithmes devenus invisibles. Présents dans nos téléphones, nos navigateurs, nos applications ou nos médias, 
+ils agissent en continu pour organiser, filtrer, recommander ou anticiper nos actions. 
+
+Même si leur présence n'est pas perçue directement, leur impact est considérable : 
+ils influencent les contenus que nous voyons, les trajets que nous empruntons, les vidéos que nous regardons 
+ou encore les publicités affichées. Comprendre leur fonctionnement est donc essentiel.
 
 \section{Introduction}
 
-%%
-%%
+Les algorithmes invisibles filtrent les informations que nous voyons, recommandent des contenus 
+\cite{recommandations}, analysent nos comportements et prennent des décisions automatiques à notre place. 
+Ces systèmes jouent aujourd'hui un rôle central dans les réseaux sociaux, les moteurs de recherche 
+\cite{googlealgo}, les plateformes de streaming ou les applications de navigation.
 
-% d'autres sections
+\section{Algorithmes invisibles : définition et fonctionnement}
 
-%%
-%%
+Un algorithme est une suite d'instructions permettant d'accomplir une tâche de manière automatique. 
+Les algorithmes invisibles fonctionnent en arrière-plan, sans interaction directe de l'utilisateur. 
+
+Ils collectent et analysent des données, s'adaptent en temps réel et apprennent de nos actions 
+(recherches, vidéos visionnées \cite{tiktok}, trajets effectués). 
+
+Leur fonctionnement repose principalement sur :
+\begin{itemize}
+    \item des modèles statistiques,
+    \item de l'apprentissage automatique,
+    \item des analyses comportementales,
+    \item des systèmes de prédiction.
+\end{itemize}
+
+Chaque utilisateur reçoit ainsi une expérience personnalisée.
+
+\section{Exemples d'algorithmes invisibles}
+
+\subsection{Recommandations automatisées}
+
+Plateformes comme YouTube, TikTok ou Netflix analysent les contenus visionnés pour recommander des vidéos 
+et personnaliser l'expérience \cite{tiktok}.
+
+\subsection{Moteurs de recherche}
+
+Google classe les résultats selon des centaines de critères invisibles : pertinence, qualité du site, 
+popularité, rapidité de chargement, etc. \cite{googlealgo}
+
+\subsection{Publicités ciblées}
+
+Les données collectées sur nos goûts, nos recherches et nos comportements servent à afficher des publicités adaptées.
+
+\subsection{Algorithmes GPS}
+
+Google Maps ou Waze analysent le trafic en temps réel pour proposer le trajet le plus rapide.
+
+\section{Cas pratiques réels}
+
+\subsection{Détection de fraude bancaire}
+
+Les banques utilisent des algorithmes pour détecter des transactions anormales : montants inhabituellement élevés, 
+villes différentes ou horaires suspects.
+
+\subsection{Sécurité et modération de contenu}
+
+Les réseaux sociaux filtrent automatiquement le spam, les propos haineux ou les contenus dangereux.
+
+\subsection{Applications médicales}
+
+Certaines IA analysent des radios ou des scanners pour aider au diagnostic précoce de maladies.
+
+\subsection{Classement automatique d'emails}
+
+Les boîtes mail identifient automatiquement le spam, les promotions ou les emails importants.
+
+\section{Avantages des algorithmes invisibles}
+
+\begin{itemize}
+    \item amélioration de l'expérience utilisateur,
+    \item gain de temps dans la recherche d'information,
+    \item personnalisation précise,
+    \item automatisation des tâches répétitives,
+    \item optimisation des trajets,
+    \item détection rapide d'erreurs ou d'anomalies.
+\end{itemize}
+
+\section{Risques et limites}
+
+\begin{itemize}
+    \item bulles de filtres : contenus trop similaires,
+    \item biais dans les données entraînant des résultats injustes,
+    \item hyper-personnalisation qui réduit la diversité,
+    \item erreurs possibles si les modèles apprennent mal,
+    \item dépendance croissante aux systèmes automatisés.
+\end{itemize}
+
+\section{Enjeux éthiques et transparence}
+
+Les algorithmes collectent une grande quantité de données personnelles.  
+Les enjeux majeurs sont :
+
+\begin{itemize}
+    \item respect de la vie privée,
+    \item stockage sécurisé des données,
+    \item transparence sur les critères utilisés,
+    \item explication des décisions prises par les modèles.
+\end{itemize}
+
+Le manque de visibilité sur le fonctionnement interne peut créer de la méfiance.
+
+\section{Pistes d'amélioration et régulation}
+
+Pour rendre ces systèmes plus responsables, plusieurs pistes existent :
+
+\begin{itemize}
+    \item fournir plus d'informations aux utilisateurs,
+    \item développer des modèles explicables,
+    \item limiter la collecte excessive de données,
+    \item appliquer des lois comme le RGPD,
+    \item auditer régulièrement les algorithmes pour détecter les biais.
+\end{itemize}
 
 \section{Conclusion}
 
-%%
-%%
+Les algorithmes invisibles sont omniprésents dans notre vie quotidienne. 
+Ils facilitent nos activités, automatisent certaines décisions et améliorent nos interactions numériques. 
+Cependant, ils soulèvent aussi des questions de transparence, de sécurité et d'éthique. 
+Comprendre leur fonctionnement permet d'utiliser les outils numériques de manière plus éclairée.
 
 \bibliographystyle{plain}
 \bibliography{rapport}

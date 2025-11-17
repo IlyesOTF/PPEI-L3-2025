@@ -1,40 +1,91 @@
 \documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage{geometry}
+\usepackage{wrapfig}
+\usepackage{parskip}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\geometry{margin=2cm}
 
-%%
-%%
-
-\title{Titre du rapport}
-\author{Nom du groupe: liste de ses membres}
-\date{Année universitaire}
+\title{Étude d’un bitflip survenu lors d’un speedrun de Super Mario 64}
+\author{Groupe SYN \\ Samy Bounaga, Yanis Hadj Cherif et Nidal Fayed}
+\date{2025 - 2026}
 
 \begin{document}
+
+\begin{figure}[t]
+    \raggedleft
+    \includegraphics[width=6cm]{images/logoUniv.png}
+\end{figure}
 
 \maketitle
 
 \begin{abstract}
-  Résumé du rapport.
+Le sujet porte sur l’événement improbable survenu lors d’un speedrun de Super Mario 64, où un simple bitflip a modifié le comportement du jeu. Nous allons examiner les causes possibles et expliquer comment ce phénomène a pu se produire.
 \end{abstract}
 
-%%
-%%
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.6\textwidth]{images/jaquette.jpg}
+    \caption{Jaquette du jeu \textit{Super Mario 64} sur Nintendo 64. (Source : \url{https://www.lemondedemario.fr/jeux/15-super-mario-64})}
+\end{figure}
+
+\tableofcontents
+\newpage
 
 \section{Introduction}
+Depuis les années 50 avec \textit{Tennis for Two} à aujourd’hui avec des licences mondiales comme Mario, les jeux-vidéo ont traversé les époques, les générations, pour ainsi s’imposer comme étant l’un des piliers principaux de la culture contemporaine. Les jeux vidéo sont définis comme des jeux électroniques impliquant une interaction avec une interface utilisateur par le biais d'un dispositif d'entrée tel qu'une manette, un clavier ou un dispositif infrarouge de détection de mouvement. Un retour visuel, sonore et haptique est généré et retranscrit sur les moyens mis à la disposition du joueur tels que la manette (avec la technologie haptique), des enceintes, un téléviseur, un moniteur ou un casque de réalité virtuelle \cite{Futura}.
 
-%%
-%%
+Certains sont connus pour être des petites merveilles de technologies, réunissant des mécanismes de jeu innovants, des graphismes au seuil du réalisme, offrant ainsi une expérience satisfaisante et mémorable. Tandis que d’autres sont plutôt tristement connus pour être pollués de nombreux petits "glitchs", venant ainsi gâcher l’expérience de jeu. 
 
-% d'autres sections
+\subsection{Glitch}
+Un glitch est un petit problème survenant dans le circuit électronique d'un ordinateur provoquant sa défaillance. On parle également de glitch dans l'univers des jeux vidéo lorsqu'un bug apparaît, par exemple la disparition d'un objet ou d’un personnage \cite{Linternaute}.
 
-%%
-%%
+\subsection{Speedrun}
+Cependant, qu’importe le style de jeu, certains joueurs obsédés par la performance se lancent le défi de faire des "speedrun". Le speedrun dans les jeux consiste à finir le jeu le plus vite possible afin de battre les records de temps déjà établis. Il en existe plusieurs catégories comme le run "any\%" où la seule règle est de finir le jeu sans aucune contrainte de complétion, ou encore la run "100\%" qui dans ce cas, contraint le joueur à compléter la totalité du jeu.
 
-\section{Conclusion}
+Lorsqu’ils sont connus du grand public, certains décident d’utiliser les glitchs à leur avantage afin d’évoluer plus efficacement dans leur runs, tandis que d’autres tombent par hasard dessus, constituant un obstacle ralentissant leurs performances. Sauf dans un cas. Un cas des plus énigmatique, qui demeure encore aujourd’hui, le plus grand mystère de l’histoire des speedruns.
 
-%%
-%%
+\begin{wrapfigure}{r}{0.25\textwidth}
+    \centering
+    \includegraphics[width=0.22\textwidth]{images/dota_teabag.png}
+    \caption{DOTA\_Teabag, \mbox{speedrunner} de \textit{Super Mario 64}. (Source : \url{https://www.twitch.tv/dota_teabag})}
+\end{wrapfigure}
+
+\section{Le mythe du speedrun sur Super Mario 64}
+Il y a 12 ans de cela, en Septembre 2013, débutait le stream de DOTA\_Teabag. Un streamer féru de speedruns qui s’apprêtait à démarrer une tentative de record du monde sur le très iconique Super Mario 64, sans savoir que ce qui allait se passer, ferait trembler internet. Alors que tout se passait pour le mieux pendant sa run, DOTA\_Teabag arrivait au niveau qui, quelques instants plus tard deviendra mythique, Tick Tock Clock. Constituant une véritable course d’obstacles dans laquelle le joueur progresse à la verticale, c’est  en arrivant tout en haut de ce niveau que l’on complète ce dernier. 
+
+Super Mario 64 est un jeu en 3D (3 dimensions), c’est à dire que l’espace est représenté par un système de coordonnées cartésien utilisant :\\- X : axe des abscisses\\- Y : axe des ordonnées\\- Z : axe des profondeurs
+\newpage
+Donc lorsque le streamer se déplace dans le niveau verticalement, c’est la coordonnée de l’axe Y qui est modifiée. Il utilise donc le mécanisme de saut et ses différentes variantes qui sont absolument indispensables à sa progression.
+
+Et c’est en effectuant l’un des nombreux sauts du niveau que le mythe est né. Le personnage de Mario a été téléporté à une hauteur bien plus élevée que prévu. Un glitch totalement inconnu, inattendu, lui permettant de contourner une grande partie de ce niveau et de gagner un temps considérable dans sa run.\\Là où des joueurs lambdas ont vu un simple bug lors d’un live, les passionnés de speedruns ont tout de suite voulu trouver une manière de réutiliser ce glitch afin d’exploser les records déjà établis sur le jeu. Cependant, malgré d’innombrables essais effectués par des joueurs du monde entier, personne n’a réussi à reproduire ce saut. Certains speedrunners affutés et «glitch-hunters» proposaient même des primes de plusieurs milliers de dollars pour quiconque reproduirait ce bug. Malheureusement tous les efforts demeurèrent vains. Mais de ces échecs en est ressorti une explication sur laquelle s’accorde la majorité s’accorde, celle du «bit-flip». 
+
+\section{La théorie raisonnable du bit-flip}
+Comme énoncé précédemment, de nombreux joueurs ont fait face à un mur infranchissable au moment de reproduire le bug. Phénomène imprévisible, le bit-flip était donc la seule théorie plausible sur laquelle s’appuyer afin d’expliquer le mystère.\\En informatique classique, un bit-flip change la valeur d’un bit ("digit binaire") de 0 à 1 et de 1 à 0. \cite{Alice-Bob}\\Une telle modification d’état binaire dans un jeu se produit dans la mémoire vive (RAM) de la console, et a, dans notre cas, altéré directement l’adresse mémoire relative à la position verticale de Mario. 
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.3\textwidth]{images/bitflip.JPG}
+    \caption{probabilité p qu'un bitflip se produise lors d'une transmission. (Source : \url{https://lcnwww.epfl.ch/gerstner/LecturesInfoII/SUMMARY/InformatiqueII-3.html})}
+\end{figure}
+Mais quelles sont les raisons pour lesquelles un bit-flip se produit dans la console ?\\Afin d’assurer un bon fonctionnement de la console, la bonne communication entre les différents composants est une condition sine qua non. Par communication, on entend la transmission de messages binaires par des canaux, au sein d’un même système. Toutefois, des modifications de bits peuvent être causées par le bruit.\\Le bruit est un concept désignant, dans un système de communication, les perturbations lors de la transmission d’un message et pouvant entraîner la dégradation de la réception du message. Les bruits sont de natures diverses: comportement de l’émetteur et du récepteur, incompréhension sémantique, problème technique telles que des interférences, etc. \cite{WEARECOM}
+
+Dans le cas de la console de DOTA\_Teabag, plusieurs causes peuvent être à l’origine du flip.\\Il pourrait s’agir de problèmes électriques tels que des fuites de courant, pouvant être dues au temps ou à la chaleur, provoquant la libération de charges électriques stockées dans une cellule mémoire, altérant ainsi la valeur d’un bit. Ou encore une variation de tension faisant basculer le transistor (composant électronique fondamental qui peut amplifier ou commuter des signaux électroniques et de l'énergie électrique) \cite{Lenovo} d’un seuil logique à un autre (bit-flip).\\Les causes matérielles peuvent également entrer en jeu avec par exemple le vieillissement des composants pouvant notamment provoquer les problèmes électriques mentionnés précédemment, ou même pour finir, des altérations logicielles provoquant des bugs (le programme écrit accidentellement au mauvais endroit dans la mémoire) pouvant donner cette impression de flip.\\Si l’on considère la console comme étant un système de communication à part entière, tous les éléments cités représentent du "bruit" au sens large de la théorie de l’information.\\Bien que ce flip ait pu être provoqué par de nombreux autres éléments, ils demeurent tous pour le moins raisonnables. Cependant, l’aspect mythique de ce glitch, fait tendre les joueurs vers une conclusion des moins probables, mais des plus merveilleuses. 
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/causes_bitflip.png}
+    \caption{Principales causes physiques d'un bitflip. (Source : \url{https://medium.com/@canonminibeast/bitfliping-fcbf79c0d5eb})}
+\end{figure}
+\section{La théorie du Cosmic Ray}
+La théorie du Cosmic Ray (raison cosmique) est littéralement celle qui a retourné la toile. Un bug aussi soudain, inattendu et improbable ne pouvait être causé que par un élément extérieur qui l’était tout autant. Un rayon cosmique serait rentré en contact avec la console. Les rayons cosmiques sont des particules subatomiques à énergie extrêmement élevée – principalement des protons et des noyaux atomiques accompagnés d’émissions électromagnétiques – qui se déplacent dans l’espace et finissent par bombarder la surface de la Terre \cite{IAEA}.\\Et si la console de DOTA\_Teabag avait été frappée par un rayon cosmique provoquant ainsi le bit-flip ?\\La probabilité de cet événement est faible, voir quasi-nulle mais n’est pas pour autant nulle.
+
+Mais en quoi le fait que, le rayon cosmique entre en contact avec la console a pu provoquer ce flip ? \\Tout d’abord, le caractère subatomique du rayon exclut l’endommagement de la console suite à la collision. Cependant, la composition chimique du rayon cosmique ne constitue pas une cause à cette altération. C’est le fait que, en rentrant dans l’atmosphère terrestre, ils rentrent en contact avec d’autres particules secondaires comme les ions, particule qui va nous intéresser car, en entrant en contact avec Silicium (présent dans la Nintendo 64), une ionisation de la matière va avoir lieu, donc les électrons sont arrachés, provoquant ainsi des charges libres pouvant s’accumuler dans la mémoire tout en modifiant les tensions locales. Et lorsque la tension locale est modifiée, le bit peut être modifié.\\Le rayon cosmique agit donc comme un élément extérieur aléatoire, perturbant les canaux de communication de la console.
+\newpage
+Une histoire encline à la formalisation de théories aussi intéressantes les unes que les autres nous poussent à nous pencher sur l’aspect scientifique de la raison pour laquelle un bit-flip peut avoir lieu. Certains raisonnent avec pragmatisme, et donnent des explications concrète sur l’origine du glitch. D’autres se confortent dans l’aspect mythique, donnant lieu ainsi à la très célèbre théorie du Cosmic Ray. Quoi qu’il en soit, en l’absence de conclusion concrète, faisons place aux théories au penchant chimériques, afin de laisser préserver le mythe qui a tant boulversé d’innombrables joueurs.
 
 \bibliographystyle{plain}
 \bibliography{rapport}

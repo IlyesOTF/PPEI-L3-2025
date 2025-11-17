@@ -1,28 +1,233 @@
-\documentclass[aspectratio=169]{beamer}
-
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\documentclass{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
 \usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgf}
+\usepackage{tikz}
 
-%%
-%%
+\usecolortheme{default}
 
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+
+\title{Les technologies de communication et d’identification}
+\author{
+Cezam\\
+ADJAZ Ryma\\
+BELHABIB Chaneze\\
+OUHOCINE Fatima\\
+HAMADACHE Nada
+}
+\date{Année universitaire 2025/2026}
+
+\institute{
+\includegraphics[width=3cm]{logoevry.png}
+}
 
 \begin{document}
 
-%%
-%%
-
+% ---------------- Page de titre ----------------
 \begin{frame}
-  \titlepage
+    \titlepage
 \end{frame}
 
-%%
-%%
+% ---------------- Sommaire ----------------
+\begin{frame}{Plan}
+    \tableofcontents
+\end{frame}
 
-\end{document}
+% ============================================================
+\section{Technologies de communication}
+% ============================================================
+
+\begin{frame}{Définition et évolution}
+Les technologies de communication permettent de créer, traiter et transmettre l’information.
+
+Évolution historique :
+\begin{itemize}
+    \item l'ère pré-électrique : signaux, messagers
+    \item l'ère analogique : signaux continus, télégraphe, téléphone
+    \item l'ère numérique : codage binaire, Internet
+    \item l'ère connectée : 5G, objets connectés
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Réseaux filaires}
+\begin{itemize}
+    \item Paire torsadée : transport du signal électrique + réduction des interférences
+    \item Fibre optique : transmission de la lumière → très haut débit, longue distance
+\end{itemize}
+
+\centering
+\includegraphics[width=3cm]{torsade.png}\\
+Source : Belden (2025)
+
+\vspace{0.3cm}
+\includegraphics[width=3cm]{fibreoptique.png}\\
+Source : FibreTech (2025)
+\end{frame}
+
+\begin{frame}{Réseaux sans fil}
+\begin{itemize}
+    \item Wi-Fi : communication locale via ondes radio
+    \item Bluetooth : courte portée, faible énergie
+    \item Réseaux mobiles : 3G, 4G, 5G
+    \item Satellites : communication longue distance
+\end{itemize}
+
+\end{frame}
+
+% ============================================================
+\section{Technologies d’identification}
+% ============================================================
+
+\begin{frame}{Principes de l’identification}
+L’identification repose sur :
+\begin{itemize}
+    \item ce que l’on sait : mot de passe, code
+    \item ce que l’on possède : carte, badge
+    \item ce que l’on est : biométrie
+\end{itemize}
+
+Authentification multifactorielle = combinaison de plusieurs éléments.
+\end{frame}
+
+\begin{frame}{Cartes à puce}
+La carte contient un circuit électronique permettant d’échanger des données de manière sécurisée.
+
+Fonctionnement :
+\begin{itemize}
+    \item vérification du code PIN
+    \item chiffrement des informations
+    \item communication électrique avec le lecteur
+\end{itemize}
+
+\centering
+\includegraphics[width=2.5cm]{puce.png}\\
+Source : RFID Handbook (2020)
+\end{frame}
+
+\begin{frame}{RFID}
+Principe : échange d'informations par ondes radio entre un lecteur et une étiquette.
+
+Applications :
+\begin{itemize}
+    \item badges d’accès
+    \item passeports électroniques
+    \item logistique et suivi des produits
+\end{itemize}
+
+\centering
+\includegraphics[width=2.5cm]{RFID.png}\\
+Source : RFID Solutions (2025)
+\end{frame}
+
+\begin{frame}{Codes-barres et QR codes}
+Lecture optique d’un motif contenant des données numériques.
+
+Applications :
+\begin{itemize}
+    \item paiements
+    \item pages web
+    \item produits
+\end{itemize}
+
+\centering
+\includegraphics[width=3cm]{code.png}\\
+Source : QRTech (2025)
+\end{frame}
+
+\begin{frame}{Biométrie}
+Identification par caractéristiques physiques : empreintes, visage, iris, voix.
+
+Avantages :
+\begin{itemize}
+    \item rapide
+    \item difficile à falsifier
+\end{itemize}
+
+Risques :
+\begin{itemize}
+    \item fuite de données biométriques
+    \item absence de remplacement possible
+\end{itemize}
+
+\centering
+\includegraphics[width=2.5cm]{empreinte.png}\\
+Source : BiometrieLab (2025)
+\end{frame}
+
+% ============================================================
+\section{Applications}
+% ============================================================
+
+\begin{frame}{Entreprises et administrations}
+Applications principales :
+\begin{itemize}
+    \item contrôle d’accès (RFID, biométrie)
+    \item gestion des stocks
+    \item signature électronique
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Santé et transports}
+Santé :
+\begin{itemize}
+    \item bracelets RFID pour le suivi des patients
+\end{itemize}
+
+Transports :
+\begin{itemize}
+    \item cartes électroniques
+    \item tickets numériques
+\end{itemize}
+\end{frame}
+
+% ============================================================
+\section{Perspectives et enjeux}
+% ============================================================
+
+\begin{frame}{Enjeux}
+\begin{itemize}
+    \item sécurité des données
+    \item protection de la vie privée
+    \item compatibilité des systèmes
+    \item impact environnemental
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Perspectives futures}
+\begin{itemize}
+    \item 6G et communications quantiques
+    \item cryptographie post-quantique
+    \item identité numérique décentralisée
+    \item biométrie avancée
+\end{itemize}
+\end{frame}
+
+% ============================================================
+\section {Conclusion}
+% ============================================================
+
+\begin{frame}{Conclusion}
+Les technologies de communication et d’identification transforment la société :
+
+\begin{itemize}
+    \item elles améliorent efficacité, sécurité, connectivité
+    \item elles posent des défis de confidentialité et d’éthique
+\end{itemize}
+
+Équilibre nécessaire : innovation – protection – respect des libertés.
+\end{frame}
+
+% ============================================================
+% Dernière page
+% ============================================================
+\begin{frame}
+\centering
+Merci pour votre attention.\\[0.3cm]
+Des questions ?
+\end{frame}
+
+
+\end{document} 

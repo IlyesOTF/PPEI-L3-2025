@@ -1,0 +1,24 @@
+# --- Fichiers LaTeX ---
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.synctex.gz(busy)
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+
+
+*.nav
+*.snm
+*.vrb
+
+*.lof
+*.lot
+*.lol
+
+*.bak
+*.backup
+*.tmp
