@@ -1,28 +1,142 @@
-\documentclass[aspectratio=169]{beamer}
+\documentclass[10pt]{beamer}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\usetheme[progressbar=frametitle]{metropolis}
+\usepackage{appendixnumberbeamer}
+\usepackage[utf8]{inputenc}
 \usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
 
-%%
-%%
+\definecolor{mAutomatechRed}{HTML}{990000}
+\setbeamercolor{title separator}{fg=mAutomatechRed}
+\setbeamercolor{progress bar}{fg=mAutomatechRed,bg=mAutomatechRed!30}
+\setbeamercolor{progress bar in section page}{use=progress bar,parent=progress bar}
+\setbeamercolor{alerted text}{fg=mAutomatechRed}
 
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+\title[L’Automatisation en Entreprise]{\textbf{L’Automatisation dans les Entreprises Modernes : Enjeux, Avantages et Limites}}
+\author{Zineddine Mezeghrane, Juba Halzoun, Jeannot Rakotobe}
+\date{01/12/2025}
+\titlegraphic{\hspace{7.3cm}\includegraphics[height=1.7cm]{images/logo.png}}
+\setbeamercolor{section in toc}{fg=black}     
+\setbeamercolor{subsection in toc}{fg=black} 
+\setbeamertemplate{section in toc}[circle]
+\setbeamertemplate{subsection in toc}[ball]
+
+\setbeamercolor{section in toc}{fg=black}       
+\setbeamercolor{subsection in toc}{fg=black!80} 
+
+
 
 \begin{document}
 
-%%
-%%
+\maketitle
 
-\begin{frame}
-  \titlepage
+\begin{frame}{Table des matières}
+\tableofcontents
 \end{frame}
 
-%%
-%%
+%-----------------------
+\section{Introduction}
+%-----------------------
+\begin{frame}{Introduction}
+\begin{itemize}
+    \item L’automatisation consiste à confier à des machines ou à des logiciels
+    des tâches répétitives ou à faible valeur ajoutée.
+    \item Elle permet d’augmenter la \textbf{rapidité}, la \textbf{précision}
+    et la \textbf{productivité} des processus.
+    \item Elle offre aux collaborateurs plus de temps pour se concentrer
+    sur des activités à \textbf{forte valeur humaine et stratégique}.
+\end{itemize}
+\end{frame}
+
+%-----------------------
+\section{Historique et évolution}
+%-----------------------
+\begin{frame}{Historique et évolution}
+\begin{itemize}
+    \item Moyen Âge / Renaissance → al-Jazari, Léonard de Vinci introduisent des dispositifs pour mécaniser les tâches manuelles (systèmes de pompage d’eau, machines à mouvement régulier)
+    \item Révolution industrielle → ampleur plus importante (spinning jenny (machine à filer), métier Jacquard)
+    \item XXe siècle : informatique et robotique
+    \item Années 1940 → terme automatisation introduit par un ingénieur de Ford (chaînes de montage)
+    \item Aujourd'hui : 4e révolution industrielle (Robotique avancée , Intelligence Artificelle)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[plain]
+\centering
+\includegraphics[width=0.9\textwidth]{images/spinning_jenny.jpg}
+
+\vspace{0.1cm}
+
+{\large \centering \textbf{1770 : La Spinning Jenny transforme l’industrie textile}}
+\end{frame}
+
+
+%-----------------------
+\section{Définitions et concepts clés}
+%-----------------------
+\begin{frame}{Définitions et concepts clés}
+
+\begin{itemize}
+    \item \textbf{Automatisation} : exécution de tâches sans intervention humaine
+    \item \textbf{Objectifs} : rapidité, fiabilité, efficacité
+    \item \textbf{Productivité} : produire plus avec moins
+    \item \textbf{Intelligence Artificielle (IA)} : apprentissage, reconnaissance de modèles, prise de décision
+    \item \textbf{Robotique / Cobots} : collaboration homme–machine
+    \item \textbf{Domaines d’application} : services, production, cybersécurité, marketing
+\end{itemize}
+
+\end{frame}
+
+%-----------------------
+\section{Exemples concrets}
+%-----------------------
+\begin{frame}{Exemples concrets et études de cas}
+\begin{itemize}
+    \item \textbf{Services} : CRM (tickets, e-mails), chatbots, devis automatiques
+    \item \textbf{Logistique} : robots (tri/colis), drones, stocks automatisés
+    \item \textbf{Bureautique} : RPA (factures, RH, rapports)
+    \item \textbf{Informatique} : surveillance serveurs, déploiement, cybersécurité
+    \item \textbf{Industrie} : automobile, agroalimentaire, pharmaceutique
+\end{itemize}
+
+\end{frame}
+
+%-----------------------
+\section{Limites}
+\begin{frame}{Limites}
+\begin{columns}[T,onlytextwidth]
+    % Colonne texte
+    \column{0.5\textwidth}
+    \vspace{0.4cm} 
+    \begin{itemize}
+        \item \textbf{Perte d’autonomie} : rôle réduit des employés
+        \item \textbf{Stress accru} : suivi en temps réel, pression des objectifs
+        \item \textbf{Compétences nouvelles} : formation nécessaire, risques d’inégalités
+        \item \textbf{Dépendance technologique} : pannes, cyberattaques, perte de savoir-faire
+        \item \textbf{Solutions} : formation, introduction progressive, supervision humaine
+    \end{itemize}
+
+    % Colonne image
+    \column{0.6\textwidth}
+    \vspace{1.4cm} 
+    \centering
+    \includegraphics[width=\textwidth,height=4.8cm,keepaspectratio]{images/formation_automatisation.jpg}
+\end{columns}
+\end{frame}
+
+
+\section{Conclusion}
+
+\begin{frame}{Conclusion}
+\begin{center}
+\vspace{0.3cm}
+\Large
+L’automatisation n’est pas une simple réduction de tâches humaines :\\[0.2cm]
+c’est un \textbf{accélérateur de performance}, à condition\\
+qu’elle reste \textbf{humaine, maîtrisée et bénéfique pour tous.}
+\end{center}
+\end{frame}
 
 \end{document}
+
