@@ -1,28 +1,61 @@
 \documentclass[aspectratio=169]{beamer}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\usepackage[french]{babel}
 \usepackage{graphicx}
 
-%%
-%%
-
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+\title{Infrastructure as Code (IaC)}
+\subtitle{Automatiser et gérer l’infrastructure via des fichiers de configuration}
+\author{Messadi Mounir \\ Salah Idir \\ Fodil Hocini}
+\institute{Université Paris-Saclay}
+\date{1 Decembre 2025}
 
 \begin{document}
-
-%%
-%%
 
 \begin{frame}
   \titlepage
 \end{frame}
 
-%%
-%%
+\begin{frame}{Introduction}
+  L'\textbf{Infrastructure as Code (IaC)} est une méthode qui permet 
+  de gérer et d’automatiser l’infrastructure informatique à l’aide de fichiers 
+  de configuration. Elle facilite la reproductibilité, la cohérence et 
+  le déploiement rapide des environnements cloud.
+\end{frame}
+
+\begin{frame}{Principe de fonctionnement}
+  \begin{itemize}
+    \item Le développeur écrit le code d’infrastructure (Terraform, Ansible, YAML…)
+    \item L’outil IaC interprète ces fichiers
+    \item L’infrastructure (serveurs, réseaux, stockage) est déployée automatiquement
+  \end{itemize}
+  \vspace{1em}
+  \centering
+  \includegraphics[width=0.8\textwidth]{iac-schema.png}
+\end{frame}
+
+\begin{frame}{Avantages de l'IaC}
+  \begin{itemize}
+    \item Déploiement plus rapide et fiable
+    \item Réduction des erreurs humaines
+    \item Reproductibilité des environnements
+    \item Intégration facilitée avec CI/CD
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Outils populaires}
+  \begin{itemize}
+    \item Terraform
+    \item Ansible
+    \item AWS CloudFormation
+    \item Puppet
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Conclusion}
+  L’Infrastructure as Code transforme la gestion des systèmes informatiques :  
+  elle permet d’appliquer des pratiques de développement à l’infrastructure, 
+  favorisant l’automatisation et la fiabilité.
+\end{frame}
 
 \end{document}
+
