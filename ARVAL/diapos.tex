@@ -1,28 +1,155 @@
 \documentclass[aspectratio=169]{beamer}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\usepackage[french]{babel}
+%%\usepackage[no-math]{fontspec}
 \usepackage{graphicx}
-
-%%
-%%
-
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+\usepackage{multicol}
 
 \begin{document}
 
-%%
-%%
+
+\title{\includegraphics[width=0.15\textwidth]{logo.png} \\[1cm]
+\textbf {Les dangers de l’IA générative}}
+\author{TAHAR BELLAR Aicha \\ NARAYANA Viswadevi \\ EL HATHOUT Lina \\ UNG Roland \\ MESTOUR Alicia}
+\institute{Groupe ARVAL}
+\date{ cours PPEI 2025/2026}
+
+\setbeamertemplate{footline}[frame number]
+
+
+
 
 \begin{frame}
   \titlepage
 \end{frame}
 
-%%
-%%
+% sommaire
+\begin{frame}{Sommaire}
+    \begin{itemize}
+        \item Désinformation et deepfake
+        \item Les biais et les discriminations
+        \item Perte de la créativité humaine et crise de l’art
+        \item Impacts sur l’environnement
+        \item Conclusion
+    \end{itemize}
+\end{frame}
+
+% ============================
+% desinformation/biais
+\begin{frame}
+
+\begin{columns}
+
+% Colonne gauche
+\column{0.35\textwidth}
+\textbf{\textcolor{blue}{Désinformation et deepfake}}
+
+
+
+\vspace{0.5cm}
+\textbf{Exemples :}
+
+
+
+\begin{figure}
+    \includegraphics[width=0.8\linewidth]{Aihomeless.png}
+    \caption{AI homeless man prank (canular)}
+\end{figure}
+
+\column{0.25\textwidth}
+\vspace{1.5 cm}
+\begin{figure}
+    \includegraphics[width=0.9\linewidth]{imgtf1ppt.png}
+    \caption{Fausse catastrophe naturelle générée par IA}
+\end{figure}
+
+% Colonne droite
+\column{0.5\textwidth}
+\textbf{\textcolor{blue}{Les biais et les discriminations}}
+
+
+
+
+
+\textbf{Origine des biais :}\\
+Données humaines = stéréotypes + inégalités
+
+
+
+
+
+\textbf{Types de biais :}
+\begin{itemize}\small
+    \item \textbf{Historique} → Reflète les discriminations existantes
+    \item \textbf{Représentation} → Manque de diversité
+    \item \textbf{Stéréotype} → Associe genres / origine
+    \item \textbf{Sélection} → Données non représentatives
+    \item \textbf{Algorithmique} → Erreurs dans l’apprentissage
+\end{itemize}
+
+\textbf{Conséquences :}
+Discriminations indirectes, renforcement des inégalités sociales.
+
+\end{columns}
+\end{frame}
+
+%perte creativité/environnement
+
+\begin{frame}
+\begin{columns}
+
+% Colonne gauche
+\column{0.5\textwidth}
+\textbf{\textcolor{blue}{Perte de créativité humaine et crise de l’art}}
+
+ 
+
+
+
+\begin{itemize}\small
+    \item \textbf{Disparition de la créativité :} création réduite à un clic. 
+     \vspace{-1.5 mm}
+    \item \textbf{Diminution du rôle de l'humain :} son rôle se réduit à celui d'un simple utilisateur. 
+     \vspace{-1.5 mm}
+    \item \textbf{Impact économique :} métiers artistiques menacés.
+     \vspace{-1.5 mm}
+    \item \textbf{Atteinte culturelle :} baisse de motivation des artistes, perte de diversité, appauvrissement de la création. 
+     \vspace{-1.5 mm}
+    \item \textbf{Dévalorisation de l’art :} productions standardisées, sans émotion (efficacité technique au lieu de sens profond).
+     \vspace{-1.5 mm}  
+    \item \textbf{Problèmes éthiques :} violation des droits d’auteur, confusion entre inspiration et plagiat. 
+\end{itemize}
+
+% Colonne droite
+\column{0.5\textwidth}
+\textbf{\textcolor{blue}{Impacts sur l’environnement}}
+
+
+\begin{itemize}\small
+    \item \textbf{Consommation d'énergie massive:}  Besoin de centres de données géants → consomma° de beaucoup d'électricité.
+
+    \item \textbf{Épuisement des ressources naturelles:} Utilisation des métaux rares (lithium/cobalt) pour la  fabrications des serveurs/puces info → déstruc° des paysages et pollu° de l’eau.
+
+    \item \textbf{Production de déchets électroniques:} Les ordinateurs  deviennent vite obsolètes → Beaucoup d’appareils sont jetés → difficiles à recycler.
+
+    \item \textbf{Utilisation d’eau pour refroidir:} pour les habitants et l’agriculture.
+
+\end{itemize}
+
+\end{columns}
+\end{frame}
+
+% ============================
+%   Conclusion
+% ============================
+
+\begin{frame}{Conclusion}
+    En conclusion, l’IA n’est pas une menace en soi, mais doit être encadrée.  
+    Ses dangers viennent principalement de l’usage que l’humain en fait.
+
+    \medskip
+
+    \textit{L’IA n’est dangereuse que si l’humain s’en sert d’une mauvaise manière.}
+\end{frame}
 
 \end{document}
