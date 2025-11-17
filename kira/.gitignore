@@ -1,2 +1,30 @@
+
+# Fichiers auxiliaires LaTeX
+
 *.aux
 *.log
+*.toc
+*.out
+*.bbl
+*.blg
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Fichiers temporaires ou de sauvegarde
+*.backup
+*.swp
+# PDFs générés
+
+# Ignore tous les PDF sauf le rapport principal
+*.pdf
+!rapport.pdf
+
+# ================================
+# Dossiers de compilation
+# ================================
+_build/
+build/
+output/
