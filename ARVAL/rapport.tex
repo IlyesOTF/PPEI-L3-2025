@@ -1,40 +1,183 @@
 \documentclass[a4paper,11pt]{article}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\usepackage[french]{babel}
 
-%%
-%%
 
-\title{Titre du rapport}
-\author{Nom du groupe: liste de ses membres}
-\date{Année universitaire}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+\usepackage{graphicx}
+\usepackage{url}
+
+
+\usepackage{xcolor}      % pour les couleurs
+\usepackage{sectsty}     % pour colorer les titres de section
+
+% Définition des couleurs des sections
+\sectionfont{\color{blue}}       % Sections en bleu
+\subsectionfont{\color{purple}}  % Sous-sections en violet
 
 \begin{document}
 
+\title{
+\includegraphics[width=0.2\textwidth]{logo.png} \\[1cm]    
+\textbf{Dangers de l'IA Générative}}
+
+\author{
+ARVAL \\
+Aicha TAHAR BELLAR (20231526) \\
+Alicia MESTOUR (20245443) \\
+Viswadevi NARAYANA (20231925) \\
+Roland UNG (20231933) \\
+Lina EL HATHOUT (20231126)
+}
+
+\date{Année universitaire 2025--2026}
+
 \maketitle
 
-\begin{abstract}
-  Résumé du rapport.
-\end{abstract}
 
-%%
-%%
 
-\section{Introduction}
 
-%%
-%%
 
-% d'autres sections
 
-%%
-%%
+
+\newpage
+
+\def\contentsname{Sommaire}
+\tableofcontents
+\newpage
+
+\section*{Introduction}
+\addcontentsline{toc}{section}{Introduction} 
+
+De nos jours, l’intelligence artificielle est devenue un outil très répandu et utilisé dans tous les domaines et au quotidien : qui n’utilise pas ChatGPT pour faire ses devoirs, trouver une recette de cuisine ou même pour se confier et discuter ? 
+
+Depuis sa création, l’IA ne cesse d’être utile et améliore grandement notre quotidien. Elle nous facilite les tâches et nous permet de gagner du temps. 
+
+Les logiciels tels que ChatGPT, Perplexity et d’autres peuvent sembler inoffensifs et simplement pratiques, mais nous ne réalisons pas toujours à quel point ils peuvent aussi être néfastes : désinformation, pollution numérique, biais de données, perte de créativité, etc. 
+
+Nous pouvons alors nous poser la question suivante : \textit{quels sont les dangers de l’intelligence artificielle ? En quoi l’IA peut-elle être mauvaise pour nous ?}
+
+
+
+
+\section{Désinformation et deepfake}
+\subsection{Désinformation}
+
+Parmi les dangers de l’IA, il y a tout d’abord sa capacité à diffuser des fausses informations et créer des faux contenus. Certaines personnes peuvent se servir de l’IA pour propager les informations qu’ils veulent, ce qui leur permet de manipuler les opinions du public, influencer des élections, ou nuire quelqu’un.\cite{ia_discrimination_genre_lepetitjournal2023}
+
+
+Exemple : 
+\begin{itemize}
+    \item \textbf{Ecrire des faux articles et des faux témoignages} — par exemple, une étude qui n’existe pas publiée comme si elle était réelle.
+    \item \textbf{Créer des faux documents officiels} — par exemple, des lettres administratives imitant leur logo et leur signatures.
+    \item \textbf{Générer des messages qui trompent sur les réseaux sociaux} — par exemple, des faux comptes créés par l’IA qui publient des messages politiques.
+\end{itemize}
+\textsc{Tous ces informations peuvent paraitre vrai car l’IA sait imiter le style des humains et connait correctement l’orthographe des mots, ce qui rend la désinformation difficile à reconnaitre.}
+
+\subsection{Deepfake}
+
+Le deepfake\footnote{vient de "deep learning" (apprentissage profond) et fake (faux)} aussi est dangereux, cela concerne les images, vidéos ou sons crées par l’IA pour tromper le public, créer des contenus malsains\footnote{déplacé et immoral}, arnaquer en se faisant passer pour d’autres personnes\dots 
+Comme montré sur la figure~\ref{fig:image_par_IA}, l’image semble réelle, mais elle a été entièrement créée par une IA.
+
+\begin{tabular}{|p{4cm}|p{4cm}|p{4cm}|}
+    \hline
+    Vidéos & Images & Sons \\
+    \hline
+    Générer du contenu pornographique en plaçant le visage de quelqu’un sur un autre corps &
+    Afficher une personne dans une pièce alors qu’elle n’est pas du tout là (dans le but de faire paniquer) & Appel téléphonique en imitant la voix d’un proche pour demander de l’argent \\
+    \hline
+    Utiliser le visage des célébrités pour recommander un faux produit (arnaque) & Montrer des faux dégâts, incidents, explosions dans un lieu précis ce qui peut créer des fausses alertes & \\
+    \hline
+\end{tabular}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=\linewidth]{image_par_IA.jpg}
+    \caption{Image générée par l’IA\protect\footnotemark}
+    \label{fig:image_par_IA}
+\end{figure}
+\footnotetext{Source : TF1 Info, "Catastrophes naturelles : les fausses images déferlent sur les réseaux", 26 août 2025, \url{https://www.tf1info.fr/high-tech/videos/video-catastrophes-naturelles-les-fausses-images-deferlent-sur-les-reseaux-48987-2390941.html}}
+
+
+
+\section{Les biais et les discriminations}
+
+L’intelligence artificielle générative peut produire des images, des vidéos, de la musique ou du texte. Cependant, elle peut comporter des biais\footnote{influence, erreur} et générer des discriminations\footnote{injustice, inégalités, exclusions}. 
+
+\subsection{La logique des algorithmes et la naissance des biais}
+Les algorithmes de l’IA s’appuient sur des données humaines. Si ces données contiennent des inégalités sociales ou des stéréotypes, l’IA les reproduit. Ainsi, l’IA ne discrimine pas intentionnellement, mais répète mécaniquement les biais présents dans ses données d’apprentissage\cite{pmc_ncbi_ia_bias_2023, chapman_edu_bias_in_ai_2025}
+. Par exemple, si l’algorithme de recrutement est entrainé sur des données provenant d’une entreprise qui embauche majoritairement des hommes, il va privilégier les candidatures masculines.  
+
+\subsection{Les quelques différents types de biais dans l'IA}
+
+\begin{enumerate}
+    \item \textbf{Le biais historique :} reflète les discriminations déjà existantes dans la société.  
+    \item \textbf{Le biais de représentation :} est causé par un manque de diversité dans les données 
+    (par exemple, les images occidentales sont plus nombreuses, donc l’IA a plus de mal à reconnaître les personnes de couleur). 
+    \item \textbf{Le biais algorithmique :} provient de la façon dont le modèle apprend. 
+    \item \textbf{Le biais de stéréotype :} associe un certain genre ou une origine à une personne 
+    (exemple : représenter un ingénieur comme un homme). 
+    \item \textbf{Le biais de mesure :} est lié à la manière dont on mesure ou interprète une information. 
+    \item \textbf{Le biais d’échantillonnage :} apparaît lorsque les données utilisées ne sont pas prises de manière aléatoire ou représentative 
+    (exemple : une IA médicale entraînée sur des images de patients européens risque d’être moins efficace sur d’autres populations). 
+    \item \textbf{Le biais de sélection :} se produit lorsqu’on ne choisit qu’un certain type de données pour entraîner le modèle.  
+\end{enumerate}
+
+
+\newpage
+\begin{figure}
+        \centering
+        \includegraphics[width=\linewidth]{image2.jpg}
+        \caption{Discrimination par l'IA\protect\footnotemark}
+        \label{fig:discrimination}
+\end{figure}
+\footnotetext{Source : Tailor Network, \url{https://tailor-network.eu/events/theme-development-workshop-ai-mitigating-bias-disinformation/}}
+
+Comme montré sur la figure~\ref{fig:discrimination}, l'IA peut reproduire des discriminations existantes.
+
+
+
+
+\section{Perte de la créativité humaine et crise de l’art}
+
+L'intelligence artificielle chamboule de manière bouleversante le monde de l'art de création, souvent en compromettant l'originalité et l'authentique rôle de l'artiste. En réalité, elle ne produit et ne crée rien de nouveau mais génère en absorbant, copiant, mixant et en reproduisant ce qui est déjà fait par plusieurs artistes sur plusieurs œuvres \cite{aokistudio_50_arguments_ia_creatif_2025, theartchemists_ia_menace_art_2024, plymouth_ac_uk_is_ai_generated_art_art_2025}
+. Cela a un impact assez inquiétant dans l’art : les œuvres finissent par toutes se ressembler. Elles manquent ainsi d’âme et de créativité. 
+
+Le processus de création inclut des erreurs, des explorations et des sentiments. Tout cela disparaît derrière la simplicité d’un seul clic. Le rôle de l’humain se réduit à celui d’un utilisateur passif de machine. L’art est une forme d’expression, de transmission d’émotions et un apport à l’humanité. Si l’humain n’est plus, peut-on vraiment appeler cela de l’art ? 
+
+Autre que la simple reproduction, l’IA déchaine une crise économique et culturelle sérieuse, car, en plus de voler des œuvres et de nuire à la création ainsi qu’au travail d’artistes, elle nuit aussi à leur vie et motivation. Les artistes ont de plus en plus de mal à faire face à des images ou des musiques créées en un instant et pour presque rien, malgré le nombre d’heures et d’efforts investis dans leurs œuvres. Cela rabaisse la vraie valeur de leur labeur et met en péril l’existence de plein de professions artistiques.  
+
+Sur le plan éthique, c'est aussi un problème majeur. Les IA violent les droits d’auteurs et effacent la ligne entre une inspiration légitime et un plagiat pur et simple. On le voit désormais comme un simple output d'algorithme, standardisé et sans aucune émotion. Et donc, au lieu de booster la créativité, l’IA la détruit complètement. Elle remplace la recherche de sens profond par une efficacité technique froide et impersonnelle. Comme nous pouvons le voir sur l'image en dessous (figure~\ref{fig:art_ia}), l'art généré par l'IA manque souvent de la profondeur émotionnelle et de l'originalité que l'on trouve dans l'art créé par des humains.
+
+
+\begin{figure}
+    \centering
+    \includegraphics[width=\linewidth]{image3.jpg}
+    \caption{Différence entre art humain et art par IA\protect\footnotemark}
+    \label{fig:art_ia}
+\end{figure}
+\footnotetext{Source : Unbox / Facebook, "AI Art vs. Human Art", \url{https://www.facebook.com/unboxfactory/posts/ai-art-vs-human-artai-generated-art-is-fast-scalable-and-often-visually-stunning/714765090874544/}}
+
+
+\section{Impacts sur l’environnement}
+
+\subsection{Consommation énergétique des IA génératives}
+
+L’entraînement et l’utilisation des grands modèles d’IA exigent une puissance de calcul considérable, fournie par des serveurs spécialisés, qui consomment énormément d’électricité. Par exemple, envoyer une requête à un modèle moderne demande à chaque fois l’équivalent de plusieurs minutes d’utilisation d’une ampoule LED et génère plusieurs dizaines de grammes de CO2. À grande échelle, cette consommation explose et contribue à l’augmentation globale des émissions de gaz à effet de serre. \cite{carbone4_ia_generative_changement_climatique}
+ 
+
+\subsection{Ressources matérielles et rejet de déchets}
+
+La fabrication et le recyclage des serveurs utilisés pour l’IA nécessitent des métaux rares, et créent des déchets électroniques difficiles à traiter. Les procédés actuels de recyclage et de circularité sont encore loin d’être efficaces : la majorité du matériel informatique est renouvelé à grande vitesse, laissant une empreinte écologique importante et durable.  
 
 \section{Conclusion}
 
-%%
-%%
+Nous avons donc vu différents aspects négatifs de l’intelligence artificielle : la possible perte de la créativité humaine dans plusieurs domaines, la diffusion de fausses informations, le contenu (images, vidéos, etc.) qui peut être biaisé et discriminatoire, la pollution, etc. Tous ces aspects négatifs ne sont évidemment pas volontaires, mais malgré tout ils ne doivent pas être négligés, et dans certains cas peuvent être très grave. D’autres problèmes liés à l’IA peuvent apparaitre au fil des années, Une inconnue de taille reste l’impact de l’IA sur les salaires, et le danger des métiers qui peuvent disparaitre. Malgré tout, l’IA possède aussi plusieurs avantages : un gain de temps énorme, de nombreuses innovations et un potentiel de croissance économique. Selon le CESE (Conseil Économique, Social et Environnemental), l’IA peut même générer de l’emploi et de la croissance, si elle est encadrée. 
+
+En conclusion, l’IA en soi n’est pas une menace, mais il est nécessaire d’encadrer son potentiel et d’en faire bon usage afin d’éviter ses dangers. Après tout, L’IA n’est dangereux que si l’humain s’en sert d’une mauvaise manière. 
+
 
 \bibliographystyle{plain}
 \bibliography{rapport}
