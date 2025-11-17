@@ -1,0 +1,138 @@
+\documentclass{beamer}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\begin{document}
+
+
+% Page1
+\begin{frame}
+    \begin{center}
+        \includegraphics[height=2.5cm]{logo.png} \\[0.8cm] 
+        {\LARGE \textbf{Protocole WPA}} \\[0.7cm]
+
+        Hosam Elhaddajy \\ 
+        Farhi Louiza \\ 
+        Kessouri Chaouki \\ 
+        Mazni Mohand \\[0.5cm]
+
+        Université d'Évry Paris-Saclay \\ 
+        Année universitaire : 2025--2026
+    \end{center}
+\end{frame}
+
+
+% Table du contenu
+\begin{frame}
+    \centering
+    {\Large \textbf{Table du contenu}} \\[1cm]
+
+    \begin{enumerate}
+        \setlength{\itemsep}{0.7cm} 
+        \item {\Large Introduction}
+        \item {\Large Authentification}
+        \item {\Large Vulnérabilités}
+        \item {\Large Conclusion}
+    \end{enumerate}
+\end{frame}
+
+
+
+\begin{frame}{Introduction}
+  \begin{itemize}
+  \setlength{\itemsep}{0.7cm}
+    \item Présentation générale du protocole WPA (Wi-Fi Protected Access).
+    \item WPA a été conçu pour renforcer la sécurité des réseaux Wi-Fi.
+  \end{itemize}
+\end{frame}
+
+
+
+
+%Authentification
+\begin{frame}{L’authentification en WPA}
+  \begin{itemize}
+   \setlength{\itemsep}{0.7cm}
+    \item Assure que seuls les utilisateurs autorisés peuvent se connecter.
+    \item Accès réservé à ceux qui possèdent le bon mot de passe ou les bons identifiants.
+    \item Deux modes :
+    \begin{itemize}
+      \item \textbf{Pre-Shared Key (PSK)},
+      \item \textbf{Entreprise}.
+    \end{itemize}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Mode Pre-Shared Key (PSK)}
+  \begin{itemize}
+   \setlength{\itemsep}{0.7cm}
+    \item Une phrase de passe est définie sur le routeur et sur les appareils clients.
+    \item Adapté aux réseaux domestiques et aux petits bureaux.
+    \item Configuration simple.
+    \item Nécessité d'une phrase de passe complexe pour une bonne sécurité.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Mode Entreprise}
+  \begin{itemize}
+   \setlength{\itemsep}{0.7cm}
+    \item Conçu pour les réseaux plus grands (entreprises, organisations).
+    \item Chaque utilisateur possède des identifiants individuels.
+    \item Sécurité plus élevée grâce à l'authentification centralisée.
+    \item Utilisation d'un serveur RADIUS.
+  \end{itemize}
+\end{frame}
+
+
+%vulnérabilités
+
+\begin{frame}{\Large \textbf{Vulnérabilités de WPA (TKIP)}}
+
+  {\large
+  \begin{itemize}
+    \item \textbf{Faiblesses du protocole RC4 :}
+      \begin{itemize}
+      \setlength{\itemsep}{0.3cm}
+        \item TKIP utilise RC4 pour le chiffrement.
+        \item RC4 présente des vulnérabilités connues.
+      \end{itemize}
+
+    \vspace{0.6cm} 
+
+    \item \textbf{Vieillissement des clés :}
+      \begin{itemize}
+      \setlength{\itemsep}{0.3cm}
+        \item Le renouvellement des clés peut être insuffisant.
+        \item Risque de réutilisation de clés.
+      \end{itemize}
+
+  \end{itemize}
+  }
+\end{frame}
+
+
+
+
+
+% EXEMPLE d’attaque
+\begin{frame}{Exemple de scénario d’attaque}
+  \begin{center}
+    \includegraphics[width=0.8\textwidth]{img_4_0} 
+  \end{center}
+\end{frame}
+
+
+
+\begin{frame}{Conclusion}
+ \setlength{\itemsep}{0.7cm}
+  \begin{itemize}
+  \setlength{\itemsep}{0.7cm}
+    \item WPA améliore la sécurité par rapport à WEP grâce à TKIP et au 4-way handshake.
+    \item Des vulnérabilités persistent, surtout avec TKIP et les mots de passe faibles.
+    \item L'utilisation de mots de passe robustes et de WPA2/WPA3 est recommandée.
+  \end{itemize}
+\end{frame}
+
+\end{document}
