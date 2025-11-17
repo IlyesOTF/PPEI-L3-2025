@@ -1,2 +1,18 @@
+# latex
 *.aux
 *.log
+*.out
+*.toc
+*.bcf
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+*.lof
+*.lot
+*.idx
+*.ilg
+*.ind
+*.xdv

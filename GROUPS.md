@@ -55,7 +55,7 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 
 - Métus Gbogbohoundada [metus_carnel](https://codeberg.org/metus_carnel)
 - Youssef Kassou [youssefkassou](https://codeberg.org/youssefkassou)
-- Abdelmalik Mezaour [malickmez](https://codeberg.com/malickmez)
+- Abdelmalik Mezaour [malikmez](https://codeberg.com/malikmez)
 
 Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
 
@@ -69,7 +69,7 @@ Le groupe _A_ (sous-répertoire `A`) est composé de :
 - Salim Madani [salimdn](https://codeberg.org/salimdn)
 - Jeff Bernabeo [jeff91000](https://codeberg.org/jeff91000)
 
-Nous avons traité _(décrire ici le sujet choisit pour le rapport et l'exposée)_
+Nous avons traité _l'exploitation de l'IA pour manipuler les seniors sur les réseaux sociaux_
 
 ## MCZ
 
@@ -331,4 +331,4 @@ Le groupe _HSET_ (sous-répertoire `HSET`) est composé de :
 - Enzo Zekhmi [EZK](https://codeberg.org/EZK)
 - Said Guermour [Said_77](https://codeberg.org/Said_77)
 
-Nous avons traité _Virtualisation Passe et Futur_
+Nous avons traité _le cycle de développement logiciel: le modèle en cascade_

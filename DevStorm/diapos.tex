@@ -1,25 +1,141 @@
 \documentclass[aspectratio=169]{beamer}
 
-\usepackage[francais]{babel}
+\usepackage[french]{babel}
 \usepackage[no-math]{fontspec}
 \usepackage{graphicx}
 
 %%
 %%
 
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+% Infos de la présentation
+\title{L'IA dans la détection du cancer}
+\subtitle{Apports, limites et enjeux}
+\author{
+  Yahmi Katia \\
+  Idjourdikan Ania \\
+  Ghelani Samir \\
+  Farez Melissa \\
+} 
+\institute{
+  Groupe DevStorm \\
+  Université d'Évry -- Paris-Saclay
+}
+\date{24 novembre 2025}
+
+% Logo sur la page de titre
+\titlegraphic{%
+  \vspace{0.5cm}
+  \includegraphics[width=2.5cm]{images/logo.png}
+}
 
 \begin{document}
 
 %%
 %%
+\frame{\titlepage}
 
-\begin{frame}
-  \titlepage
+
+\begin{frame}{Plan de la présentation}
+  \tableofcontents[hideallsubsections]
+\end{frame}
+
+\section{Introduction}
+\begin{frame}{Introduction}
+  \begin{itemize}
+    \item Le cancer reste l’une des principales causes de mortalité
+dans le monde.
+    \item En 2020 : 1 décès sur 6 est lié à un cancer (WHO).
+    \item La détection précoce améliore :
+      \begin{itemize}
+        \item les chances de guérison,
+        \item la simplicité des traitements,
+        \item la qualité de vie des patient·e·s.
+      \end{itemize}
+    \item L’intelligence artificielle (IA) devient un outil prometteur
+pour analyser les images médicales (IRM, scanner, histopathologie...).
+    \item L’IA aide les médecins à détecter les anomalies, quantifier
+les tumeurs et accélérer le diagnostic.
+  \end{itemize}
+\end{frame}
+
+\section{Apports de l’IA dans la détection du cancer}
+\begin{frame}{Apports de l’IA dans la détection du cancer}
+  \begin{itemize}
+    \item Analyse rapide d’un grand volume d’images grâce au deep
+learning (CNN).
+    \item Détection d’anomalies subtiles (texture, forme, densité) — radiomics.
+    \item Traitement simultané de milliers d’images → dépistage plus rapide.
+    \item Quantification précise des tumeurs et suivi de leur évolution.
+    \item Performances souvent comparables ou supérieures à celles des
+radiologues.
+    \item Standardisation de l’analyse et intégration multi-modalités
+(CT, IRM, échographie).
+    \item Outil utile pour la personnalisation des traitements et la
+recherche clinique.
+  \end{itemize}
+\end{frame}
+
+\section{Limites et enjeux}
+\begin{frame}{Limites et enjeux de l’IA}
+
+\textbf{Contraintes techniques}
+\begin{itemize}
+  \item Besoin de grandes bases de données annotées, difficiles à
+obtenir pour les cancers rares.
+  \item Opacité des modèles de deep learning → difficulté à expliquer
+les décisions.
+  \item Sensibilité aux variations de qualité ou de protocole des images.
+\end{itemize}
+
+\textbf{Enjeux éthiques et réglementaires}
+\begin{itemize}
+  \item Protection des données médicales et respect de la vie privée.
+  \item Acceptation par les professionnels et besoin de formation adaptée.
+  \item Responsabilité en cas d’erreur diagnostique (IA, médecin,
+établissement ?).
+\end{itemize}
+
+\end{frame}
+
+\section{Perspectives et recommandations}
+\begin{frame}{Perspectives et recommandations}
+
+\begin{itemize}
+  \item \textbf{Créer des bases de données anonymisées et diversifiées}
+        → améliorer la robustesse et la précision des modèles.
+
+  \item \textbf{Standardiser les protocoles d’imagerie}
+        → réduire la variabilité entre appareils et garantir des
+diagnostics comparables.
+
+  \item \textbf{Former les professionnels de santé}
+        → compréhension des algorithmes, interprétation des résultats
+et limites de l’IA.
+
+  \item \textbf{Assurer transparence et collaboration interdisciplinaire}
+        → systèmes explicables, responsables et mieux acceptés dans la
+pratique clinique.
+\end{itemize}
+
+\end{frame}
+
+\section{Conclusion}
+\begin{frame}{Conclusion}
+
+\begin{itemize}
+  \item L’IA améliore la rapidité et la précision du diagnostic du cancer.
+  \item Elle constitue un soutien efficace pour les professionnels de santé.
+  \item Des limites techniques, éthiques et réglementaires persistent.
+  \item Une adoption sûre nécessite :
+    \begin{itemize}
+      \item des bases de données robustes,
+      \item des protocoles d’imagerie standardisés,
+      \item une formation adaptée des professionnels.
+    \end{itemize}
+  \item L’IA doit rester un outil complémentaire, sans remplacer le
+jugement médical humain.
+\end{itemize}
+
 \end{frame}
 
 %%
