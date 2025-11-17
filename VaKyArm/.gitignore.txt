@@ -1,8 +1,0 @@
-*.blg
-*.bak
-*.out
-*.toc
-*.idx
-*.aux
-*.bbl
-
