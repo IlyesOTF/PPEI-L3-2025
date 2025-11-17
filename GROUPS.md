@@ -55,9 +55,9 @@ Le groupe _MeyomaLabs_ (sous répertoire `MeyomaLabs`) est composé de:
 
 - Métus Gbogbohoundada [metus_carnel](https://codeberg.org/metus_carnel)
 - Youssef Kassou [youssefkassou](https://codeberg.org/youssefkassou)
-- Abdelmalik Mezaour [malikmez](https://codeberg.com/malikmez)
+- Abdelmalik Mezaour [MalikMez](https://codeberg.com/MalikMez)
 
-Nous avons traité _le cycle de vie d’un logiciel, de sa conception à sa maintenance, en décrivant ses différentes phases._
+Nous avons traité _le modèle en cascade du cycle de développement logiciel._
 
 ## Groupe A
 
