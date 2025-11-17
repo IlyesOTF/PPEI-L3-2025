@@ -1,42 +1,122 @@
 \documentclass[a4paper,11pt]{article}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\usepackage[french]{babel} % traduit "Abstract" => "Résumé" et "Contents" => "Table des matières"
+\usepackage{geometry} % pour ajuster les marges
+\geometry{margin=2.5cm} % création d'une marge suffisante pour éviter le débordement des noms
 
-%%
-%%
+\usepackage[no-math]{fontspec} % permet l'utilisation de polices modernes avec XeLaTeX
+\usepackage{hyperref} % permet de rendre les liens cliquables dans la bibliographie
 
-\title{Titre du rapport}
-\author{Nom du groupe: liste de ses membres}
-\date{Année universitaire}
+\title{Histoire du système d'exploitation Linux}
+
+\author{
+Groupe ARSP\\
+Ahmed Benammar, Rathissan Civaneswaran\\
+Sriram-Easwar Pouvaradje
+}
+
+\date{Année universitaire 2025--2026}
 
 \begin{document}
 
-\maketitle
+\maketitle % affiche le titre, les auteurs et la date
 
 \begin{abstract}
-  Résumé du rapport.
+Ce rapport présente l'évolution du système d'exploitation \textit{Linux}, depuis sa création
+par Linus Torvalds \cite{torvalds2001} jusqu'à ses usages actuels. % citation ajoutée pour afficher dans la bibliographie
+Nous expliquons dans quel contexte Linux est apparu et pourquoi il s'est construit autour de l'idée du \textit{logiciel libre} \cite{stallman1985}.
+Nous décrivons également la manière dont son développement collaboratif a permis au système
+de s'améliorer continuellement grâce aux contributions de milliers d'utilisateurs dans le monde. 
+
+Enfin, nous montrons comment Linux est aujourd'hui utilisé dans de nombreux domaines
+tels que les serveurs, les supercalculateurs \cite{kerrisk2010}, les smartphones ou encore les objets connectés.
+Ce rapport met ainsi en évidence l'importance de Linux dans l'informatique moderne,
+tant pour ses performances que pour les valeurs qu'il porte.
 \end{abstract}
 
-%%
-%%
+\tableofcontents % génère automatiquement la table des matières
+\newpage
 
 \section{Introduction}
 
-%%
-%%
+L'apparition de Linux s'inscrit dans un contexte où les systèmes d'exploitation étaient
+souvent \textit{propriétaires} et réservés à un usage commercial. Dans les années 1980,
+de nombreux étudiants et chercheurs souhaitaient disposer d'outils libres d'accès afin
+de mieux comprendre leur fonctionnement \cite{stallman1985}.
 
-% d'autres sections
+Cependant, le projet \textit{GNU} ne possédait pas encore de « noyau » fonctionnel complet.
+En 1991, Linus Torvalds, alors étudiant à l'université d'Helsinki, commence à créer
+son propre noyau dans un premier temps pour apprendre et expérimenter \cite{torvalds2001}. 
+Il décide ensuite de le publier librement, permettant ainsi à toute personne intéressée de proposer des améliorations.
 
-%%
-%%
+\section{Philosophie et fonctionnement collaboratif}
+
+Un des éléments les plus importants dans la réussite de Linux est sa \textit{philosophie du libre}.
+Le code source est ouvert à tous, ce qui permet :
+
+\begin{itemize}
+    \item d'apprendre en observant le fonctionnement interne du système ;
+    \item de corriger les erreurs plus rapidement ;
+    \item d'améliorer le système de manière collective ;
+    \item d'utiliser Linux dans différents contextes (serveurs, ordinateurs, objets connectés, etc.).
+\end{itemize}
+
+Ce mode de développement collaboratif repose sur la participation de milliers de contributeurs.
+Chacun peut proposer des modifications, qui sont ensuite discutées, testées, puis intégrées
+progressivement \cite{linuxfoundation}. % référence pour site officiel, exemple de citation misc
+
+\section{Diffusion et usages actuels}
+
+Aujourd'hui, Linux est présent dans de nombreux domaines, souvent sans que l'utilisateur s'en rende compte.
+Par exemple :
+
+\begin{itemize}
+    \item la majorité des \textit{serveurs web} sur Internet fonctionnent sous Linux ;
+    \item les \textit{supercalculateurs} utilisent Linux pour ses performances \cite{kerrisk2010} ;
+    \item les \textit{smartphones Android} sont basés sur un noyau Linux ;
+    \item Linux est largement utilisé dans les \textit{systèmes embarqués} (voitures, robots, appareils médicaux, etc.).
+\end{itemize}
+
+La stabilité, la sécurité et la flexibilité de Linux font de lui un outil essentiel dans le monde informatique.
+Bien que moins répandu sur les ordinateurs personnels, il reste privilégié par les développeurs,
+les entreprises et les infrastructures critiques.
 
 \section{Conclusion}
 
-%%
-%%
+Pour finir, ce rapport nous a permis de mieux comprendre ce qu'est \textit{Linux}
+et pourquoi il occupe une place importante dans le monde de l'informatique.
+À l'origine, il ne s'agissait que d'un projet personnel lancé par Linus Torvalds \cite{torvalds2001},
+sans objectif particulier d'en faire un système mondialement utilisé. Pourtant, grâce
+au choix de le rendre libre et ouvert, beaucoup de personnes ont pu participer à son
+développement et l'aider à s'améliorer au fil du temps.
 
-\bibliographystyle{plain}
-\bibliography{rapport}
+Ce que nous retenons surtout, c'est l'importance de la \textit{communauté}. Linux ne
+s'est pas construit autour d'une seule personne ou d'une seule entreprise, mais grâce
+à des milliers de contributions \cite{linuxfoundation}. Cela montre qu'un logiciel peut évoluer rapidement
+lorsqu'il est basé sur le partage et la collaboration.
+
+Nous avons également vu que Linux est utilisé dans beaucoup de domaines différents :
+les \textit{serveurs web}, les \textit{supercalculateurs}, les \textit{smartphones Android},
+ou encore les \textit{systèmes embarqués}. Même si on ne le voit pas directement dans la
+vie de tous les jours, il est présent presque partout. Sa stabilité et sa capacité à
+s'adapter expliquent en grande partie ce succès.
+
+\bigskip
+
+En conclusion, Linux n'est pas seulement un système d'exploitation. C'est aussi un
+exemple concret de ce que peut produire le travail collectif. Il montre qu'un projet
+ouvert, construit progressivement par une communauté, peut devenir quelque chose
+d'essentiel et durable. C'est probablement ce qui fait sa force encore aujourd'hui.
+
+\bibliographystyle{plain} % style de citation numérique simple
+\bibliography{rapport} % lien vers le fichier .bib contenant toutes les références
+
+% commentaires ajoutés :
+% - \cite{} : permet de lier directement une référence du .bib dans le texte
+% - hyperref : rend les URLs cliquables dans la bibliographie
+% - geometry{margin=2.5cm} : ajustement manuel des marges pour que tout tienne
+% - abstract : résumé du document, traduit automatiquement en français par babel
+% - tableofcontents : génère la table des matières automatiquement
+% - \textit{} : italique pour mettre en valeur des mots clés sans utiliser le gras ou le souligné
 
 \end{document}
