@@ -18,6 +18,14 @@
 # Fichiers générés par BibLaTeX / Biber
 *.bcf
 *.run.xml
+*.bbl
+*.blg
+
+
+# --- Backup / Editors ---
+*~
+*.swp
+*.bak
 
 # Fichiers temporaires
 *.tmp

@@ -1,28 +1,381 @@
 \documentclass[aspectratio=169]{beamer}
+\usetheme{Madrid}
+\usecolortheme{whale}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\usepackage[french]{babel}
+\usepackage{fontspec} % XeLaTeX
 \usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{shapes,positioning,calc}
+%dossier de photos
+\graphicspath{{pics/}}
+% --- Couleurs ---
+\definecolor{mainblue}{RGB}{0, 102, 204}
+\definecolor{darkblue}{RGB}{0, 51, 102}
+\definecolor{lightblue}{RGB}{230, 240, 255}
+\definecolor{accentorange}{RGB}{255, 140, 0}
 
-%%
-%%
+\setbeamercolor{structure}{fg=mainblue}
+\setbeamercolor{frametitle}{bg=darkblue,fg=white}
+\setbeamercolor{title}{fg=darkblue}
+% --- Frametitres avec logo ---
+\setbeamertemplate{frametitle}{%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=5ex,dp=1ex,leftskip=0.3cm,rightskip=0.3cm]{frametitle}
+    \usebeamerfont{frametitle}\insertframetitle
+    \hfill
+    \includegraphics[height=1cm]{logo.png} % logo en haut à droite
+  \end{beamercolorbox}%
+}
 
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+% --- Footer avec logo ---
+\setbeamertemplate{footline}{
+\begin{beamercolorbox}[wd=\paperwidth,ht=2.5ex,dp=1ex,right]{author in head/foot}
+  \textbf{Technologie Blockchain} | StackUnderflow | 2025-2026
+  \hfill
+  \includegraphics[height=1.3cm]{Logo_univ.png} % logo en bas à droite
+\end{beamercolorbox}
+}
+
+\setbeamertemplate{navigation symbols}{}
+
+% --- Commande pour inserer les images ---
+\newcommand{\insererimage}[2][0.8\textwidth]{%
+\begin{center}
+\includegraphics[width=#1,height=0.5\textheight,keepaspectratio]{#2}
+\end{center}
+}
+
+\usepackage{hyperref}
+
+\title{\textbf{La Technologie Blockchain}}
+\subtitle{Principes, Applications et Perspectives}
+\author{StackUnderflow}
+\institute{Rayane Aitbraham, Salah Benrabah, Meziane Nouali, Lina Ouallam, Karine Sena}
+\date{Année universitaire 2025--2026}
 
 \begin{document}
 
-%%
-%%
+% ============================================
+% PAGE DE TITRE
+% ============================================
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+% Fond dégradé simple
+\fill[darkblue] (current page.north west) rectangle (current page.south east);
+\fill[mainblue,opacity=0.3] (current page.north east) -- (current page.south east) -- (current page.south west) -- cycle;
 
-\begin{frame}
-  \titlepage
+% Quelques blocs décoratifs
+\foreach \i in {0,1,2} {
+    \draw[white,opacity=0.2,line width=2pt,rounded corners] 
+        ($(current page.north east) + (-2-\i*1.5,-1.5-\i*0.5)$) rectangle ++(1.2,0.8);
+}
+\end{tikzpicture}
+
+\vspace{2.5cm}
+\begin{center}
+{\Huge\textcolor{white}{\textbf{La Technologie}}}\\[0.2cm]
+{\Huge\textcolor{white}{\textbf{Blockchain}}}\\[0.8cm]
+{\large\textcolor{lightblue}{Principes, Applications et Perspectives}}\\[1.5cm]
+{\textcolor{white}{\textbf{StackUnderflow}}}\\[0.3cm]
+{\small\textcolor{lightblue}{Rayane Aitbraham · Salah Benrabah · Meziane Nouali\\Lina Ouallam · Karine Sena}}\\[0.5cm]
+{\footnotesize\textcolor{lightblue}{Année universitaire 2025--2026}}
+\end{center}
 \end{frame}
 
-%%
-%%
+% ============================================
+% TABLE DES MATIÈRES
+% ============================================
+\begin{frame}{Table des matières}
+\tableofcontents
+\end{frame}
+
+% ============================================
+\section{Introduction}
+\begin{frame}{Introduction}
+\begin{block}{Définition}
+La \textbf{blockchain} est une technologie de stockage et de transmission d’informations, transparente,
+sécurisée et fonctionnant sans organe central de contrôle.
+\end{block}
+
+\vspace{0.5cm}
+\textbf{Popularisation :} Bitcoin, Ethereum.
+
+\vspace{0.5cm}
+\begin{columns}
+\column{0.55\textwidth}
+\begin{itemize}
+\item Évite les fraudes
+\item Assure la traçabilité
+\item Renforce la confiance
+\end{itemize}
+
+
+\begin{tikzpicture}[remember picture,overlay]
+\node[anchor=north west] at (5.5,3) {\includegraphics[width=5cm]{biteth.png}};
+\end{tikzpicture}
+
+\end{columns}
+\end{frame}
+
+% ============================================
+\section{Fonctionnement de la Blockchain}
+
+\subsection{Le registre distribué}
+\begin{frame}{Le registre distribué}
+\begin{columns}
+\column{0.55\textwidth}
+\begin{itemize}
+\item Chaque bloc contient un ensemble de transactions validées
+\item Blocs chaînés par hachage cryptographique
+\item Chaque nœud possède une copie complète
+\item Transparence et sécurité garanties
+\end{itemize}
+
+\column{0.4\textwidth}
+\insererimage{5.jpeg}
+\end{columns}
+\end{frame}
+
+\subsection{Mécanisme de consensus}
+\begin{frame}[allowframebreaks]{Mécanismes de consensus}
+
+\small 
+
+\begin{block}{Proof-of-Work (PoW)}
+\begin{itemize}
+\item Résolution de calculs complexes
+\item Sécurisé mais énergivore
+\item Exemple : Bitcoin
+\end{itemize}
+\end{block}
+
+\vspace{0.2cm}
+
+\begin{block}{Proof-of-Stake (PoS)}
+\begin{itemize}
+\item Validation basée sur la mise
+\item Économe en énergie
+\item Exemple : Ethereum 2.0
+\end{itemize}
+\end{block}
+
+\vspace{0.2cm}
+
+\begin{block}{Delegated Proof-of-Stake (DPoS)}
+\begin{itemize}
+\item Les détenteurs élisent des validateurs
+\item Rapide et efficace
+\item Exemple : EOS,TRON (TRX)
+\end{itemize}
+\end{block}
+
+\vspace{0.2cm}
+
+\begin{block}{Proof-of-Authority (PoA)}
+\begin{itemize}
+\item Validation par des nœuds approuvés
+\item Faible consommation d’énergie
+\item Exemple : VeChain,xDai
+\end{itemize}
+\end{block}
+
+\end{frame}
+
+
+
+
+\subsection{Cryptographie et sécurité}
+\begin{frame}[allowframebreaks]{Cryptographie et sécurité}
+
+\small 
+
+\begin{columns}[t]
+\column{0.48\textwidth}
+
+\begin{block}{Cryptographie asymétrique}
+\begin{itemize}
+\item Clé publique : permet de vérifier la signature d’un message ou d’une transaction.
+\item Clé privée : utilisée pour signer les messages et garantir l’authenticité.
+\item Assure que seules les personnes autorisées peuvent effectuer certaines actions.
+\item Permet l’authentification et la confidentialité des données.
+\end{itemize}
+\end{block}
+
+\vspace{0.3cm}
+
+\column{0.48\textwidth}
+
+\begin{block}{Fonctions de hachage}
+\begin{itemize}
+\item Chaque bloc contient le hash du bloc précédent.
+\item Garantit l’intégrité des données et rend toute modification détectable.
+\item Assure l’immuabilité de la blockchain.
+\item Utilisé pour générer les adresses et sécuriser les transactions.
+\end{itemize}
+\end{block}
+
+\end{columns}
+
+\vspace{0.3cm}
+
+\insererimage{2.png} 
+
+\end{frame}
+
+
+
+% ============================================
+\section{Applications}
+
+\subsection{Finance et cryptomonnaies}
+\begin{frame}{Finance et cryptomonnaies}
+
+\begin{columns}[t]
+\column{0.7\textwidth}
+
+\begin{itemize}
+\item \textbf{Bitcoin, Ethereum} : principales cryptomonnaies utilisées pour le paiement et le stockage de valeur.
+\item \textbf{Transactions sécurisées} : grâce à la cryptographie, chaque transaction est validée et inscrite dans la blockchain de manière immuable.
+\item \textbf{Transparence totale} : toutes les transactions sont visibles sur le registre distribué, ce qui réduit le risque de fraude.
+\item \textbf{Absence d’intermédiaires} : pas besoin de banques ou d’institutions centrales pour valider les transactions.
+\item \textbf{Accessibilité mondiale} : permet à n’importe qui ayant une connexion Internet de participer au réseau financier.
+\end{itemize}
+
+\column{0.4\textwidth}
+\insererimage{image_finance.png} 
+
+\end{columns}
+\end{frame}
+
+
+  \subsection{Supply Chain et traçabilité}
+\begin{frame}{Supply Chain et traçabilité}
+
+\begin{columns}[t] 
+\column{0.55\textwidth}
+
+\begin{itemize}
+\item \textbf{Suivi des produits} : chaque étape du parcours d’un produit est enregistrée et vérifiable.
+\item \textbf{Garantie de provenance} : assure que le produit provient bien de la source annoncée.
+\item \textbf{Lutte contre la contrefaçon} : les informations immuables réduisent les risques de fraude.
+\item \textbf{Optimisation des processus} : meilleure coordination et réduction des erreurs logistiques.
+\end{itemize}
+
+\column{0.4\textwidth}
+\insererimage{image_supplychain.png}
+
+\end{columns}
+\end{frame}
+
+
+\subsection{Smart Contracts}
+\begin{frame}{Contrats intelligents}
+
+\begin{columns}[t]
+\column{0.55\textwidth}
+
+\begin{itemize}
+\item \textbf{Exécution automatique} : les contrats s’exécutent seuls dès que les conditions sont remplies.
+\item \textbf{Réduction des erreurs et fraudes} : élimine les intermédiaires et minimise les risques humains.
+\item \textbf{Stockés sur blockchain} : immuables et transparents pour tous les participants.
+\end{itemize}
+
+\column{0.4\textwidth}
+\insererimage{image_smartcontracts.png}
+
+\end{columns}
+\end{frame}
+
+% ============================================
+\section{Limites et perspectives}
+
+\subsection{Scalabilité et énergie}
+\begin{frame}{Scalabilité et consommation énergétique}
+\begin{columns}
+\column{0.55\textwidth}
+\begin{itemize}
+\item PoW énergivore
+\item Limitation du nombre de transactions
+\item Alternatives : PoS, blockchains hybrides
+\end{itemize}
+
+\column{0.4\textwidth}
+\insererimage{image_scalabilite.png}
+\end{columns}
+\end{frame}
+
+\subsection{Interopérabilité}
+\begin{frame}{Interopérabilité et standardisation}
+
+\begin{columns}[t]
+\column{0.55\textwidth}
+
+\begin{itemize}
+\item \textbf{Communication inter-réseaux difficile} : les blockchains fonctionnent souvent sur des protocoles différents, ce qui complique l’échange d’informations.
+\item \textbf{Projets existants} : Polkadot et Cosmos visent à connecter différentes blockchains et faciliter leur interopérabilité.
+\end{itemize}
+
+\column{0.4\textwidth}
+
+
+\end{columns}
+\end{frame}
+
+
+\subsection{Blockchain 3.0}
+\begin{frame}{Vers la Blockchain 3.0}
+\begin{columns}
+\column{0.55\textwidth}
+\begin{itemize}
+\item \textbf{Vitesse et durabilité accrues} : transactions plus rapides et consommation énergétique optimisée.
+\item \textbf{Compatibilité inter-chaînes} : meilleure communication entre différentes blockchains.
+\item \textbf{Smart contracts avancés} : exécution plus complexe et automatisée de contrats.
+\item \textbf{Applications variées} : finance, santé, logistique et autres secteurs.
+\end{itemize}
+
+\column{0.4\textwidth}
+
+\end{columns}
+\end{frame}
+
+
+% ============================================
+\section{Conclusion}
+\begin{frame}{Conclusion}
+
+\begin{itemize}
+\item \textbf{Innovation majeure} : la blockchain transforme la gestion des informations et transactions.
+\item \textbf{Transparence et confiance} : registre distribué, sécurisé et immuable.
+\item \textbf{Applications variées} : finance, supply chain, santé, logistique, smart contracts.
+\item \textbf{Perspectives} : adoption mondiale encore en développement.
+\end{itemize}
+
+\begin{center}
+\textcolor{mainblue}{\large Une technologie prometteuse, prête à évoluer et à s’adapter aux besoins futurs.}
+\end{center}
+
+\end{frame}
+
+
+% ============================================
+\section{Références}
+\begin{frame}{Références}
+\footnotesize
+\begin{thebibliography}{99}
+
+\bibitem{nakamoto2008bitcoin} 
+\href{https://bitcoin.org/bitcoin.pdf}{Satoshi Nakamoto. \textit{Bitcoin: A Peer-to-Peer Electronic Cash System}, 2008.}
+
+\bibitem{buterin2014ethereum} 
+\href{https://ethereum.org/en/whitepaper/}{Vitalik Buterin. \textit{Ethereum: A Next-Generation Smart Contract and Decentralized Application Platform}, 2014.}
+
+\bibitem{binanceacademy2021blockchain} 
+\href{https://academy.binance.com/en/articles/what-is-blockchain}{Binance Academy. \textit{What is blockchain?} 2021.}
+
+\bibitem{coinbase2023blockchain} 
+\href{https://www.coinbase.com/learn/crypto-basics/what-is-a-blockchain}{Coinbase. \textit{What is a blockchain?} 2023.}
+
+\end{thebibliography}
+\end{frame}
 
 \end{document}

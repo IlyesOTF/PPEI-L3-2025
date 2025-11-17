@@ -1,28 +1,32 @@
 \documentclass[a4paper,11pt]{article}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\input{Contenu/style}
+%% Importer le fichier qui contient le style
+
+\usepackage[french]{babel}
+
 
 %%
 %%
+\title{Les pilotes automatiques des véhicules}
+\author{Fait par le groupe: FGT \\[1em]
+    Membres du groupe : Axel, Félicien, Ibrahim, Marc}
+\date{Année universitaire 2025-2026}
 
-\title{Titre du rapport}
-\author{Nom du groupe: liste de ses membres}
-\date{Année universitaire}
 
 \begin{document}
 
 \maketitle
+\newpage
 
-\begin{abstract}
-  Résumé du rapport.
-\end{abstract}
+\input{Contenu/Intro}
+\tableofcontents
 
-%%
-%%
 
-\section{Introduction}
-
+\include{Contenu/grand1}
+\include{Contenu/grand2}
+\include{Contenu/grand3}
+\input{Contenu/Conclusion}
 %%
 %%
 
@@ -31,12 +35,12 @@
 %%
 %%
 
-\section{Conclusion}
 
 %%
 %%
 
-\bibliographystyle{plain}
+{\small   % pour la taille de la police des références
+\bibliographystyle{unsrt}
 \bibliography{rapport}
-
+}
 \end{document}

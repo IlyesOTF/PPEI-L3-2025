@@ -1,42 +1,180 @@
 \documentclass[a4paper,11pt]{article}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\usepackage[french]{babel}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{hyperref}
 
-%%
-%%
+\geometry{
+  left=2cm,
+  right=2cm,
+  top=2.5cm,
+  bottom=2.5cm
+}
 
-\title{Titre du rapport}
-\author{Nom du groupe: liste de ses membres}
-\date{Année universitaire}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue,
+  urlcolor=blue,
+  citecolor=blue
+}
+
+\title{Les dernières avancées de l’informatique en 2025 :\\
+Intelligence artificielle et cybersécurité}
+\author{Groupe « dernieresNouvelles » :\\
+IKHLEF Celina\\
+DJELLAB Hamou\\
+GALOU Mohand Larbi\\
+NAIT KACI Anis}
+\date{Année universitaire : 2025--2026}
 
 \begin{document}
 
-\maketitle
+
+\begin{titlepage}
+\begin{center}
+
+\vspace*{-1cm}
+\includegraphics[width=0.4\linewidth]{logo_universite.png}\\[0.6cm]
+
+{\Large \textbf{Université d’Évry – Paris-Saclay}}\\[0.3cm]
+\rule{12cm}{0.4pt}\\[0.5cm]
+
+\vspace*{\fill}
+
+{\LARGE \textbf{Les dernières avancées de l’informatique en 2025 :}}\\[0.5cm]
+{\Large \textbf{Intelligence artificielle et cybersécurité}}\\[1.2cm]
+
+\textbf{Groupe « dernieresNouvelles » :}\\[0.3cm]
+IKHLEF Celina\\
+DJELLAB Hamou\\
+GALOU Mohand Larbi\\
+NAIT KACI Anis\\[1cm]
+
+\textbf{Année universitaire :} 2025--2026
+
+\vspace*{\fill} 
+
+\rule{12cm}{0.4pt}\\[0.3cm]
+
+\end{center}
 
 \begin{abstract}
-  Résumé du rapport.
-\end{abstract}
+ En 2025, le monde de l’informatique connaît une évolution rapide marquée par l’émergence de nouvelles technologies et d’innovations majeures.
+  Ce rapport présente les principales avancées observées dans deux domaines essentiels : l’intelligence artificielle, devenue un moteur central de la transformation numérique, et la cybersécurité, indispensable pour protéger les systèmes face aux menaces croissantes.
+Nous mettons en lumière les nouveautés marquantes de cette année, les progrès technologiques récents ainsi que les enjeux qu’ils soulèvent pour la société et le monde numérique de demain.
 
-%%
-%%
+\end{abstract}
+\end{titlepage}
+
+\newpage
+\renewcommand{\contentsname}{Sommaire}
+\tableofcontents
+\newpage
 
 \section{Introduction}
+L’année 2025 confirme que l’informatique demeure au cœur de l’innovation mondiale.
+Les progrès réalisés dans les capacités de calcul, les algorithmes et les infrastructures numériques favorisent des avancées remarquables dans de nombreux secteurs.
+Parmi eux, l’intelligence artificielle (IA) et la cybersécurité occupent une place prépondérante.
 
-%%
-%%
+L’IA entre dans une nouvelle phase d’expansion grâce à des modèles toujours plus puissants, capables de comprendre, d’apprendre et même de générer 
+du contenu de manière autonome.
+Parallèlement, la cybersécurité se renforce pour faire face à des menaces numériques de plus en plus complexes et ciblées.
+Ces deux domaines illustrent comment l’informatique de 2025 façonne le monde numérique et transforme les usages technologiques du futur.
 
-% d'autres sections
+\section{Les dernières avancées en intelligence artificielle}
+En 2025, \textbf{l’intelligence artificielle (IA)} atteint un niveau de maturité technologique inédit. 
+Les modèles de traitement du langage, de reconnaissance d’image et d’analyse du son deviennent plus rapides, précis et accessibles. 
+Grâce à la puissance croissante des infrastructures numériques, l’IA s’intègre désormais dans presque tous les domaines : 
+la santé, l’éducation, la finance, la production industrielle et même la création artistique. 
+Cette expansion s’accompagne d’innovations majeures qui redéfinissent les usages numériques.
 
-%%
-%%
+Les grandes tendances de 2025 incluent :
 
+
+
+\subsection{Les agents conversationnels intelligents}
+ En 2025, les assistants virtuels franchissent une nouvelle étape. 
+Des modèles comme \emph{ChatGPT-5} \cite{openai2025}, \emph{Google Gemini 2} \cite{gemini} ou \emph{Anthropic Claude 3} \cite{anthropic} sont capables de dialoguer de manière fluide et naturelle, tout en comprenant le contexte et les intentions de l’utilisateur. 
+Ces outils ne se limitent plus à répondre à des questions simples : ils peuvent rédiger des documents complets, traduire des textes techniques, générer du code ou expliquer des notions complexes. 
+
+\subsection{Les IA multimodales}
+ Une autre avancée majeure de 2025 concerne les \textbf{modèles multimodaux}, capables de traiter simultanément plusieurs types de données : texte,image, son et vidéo. 
+Cette approche permet une compréhension globale et contextuelle du monde numérique. 
+Par exemple, une IA médicale peut analyser une radiographie tout en expliquant au praticien les zones suspectes détectées, ou encore associer des symptômes 
+décrits par le patient à des images diagnostiques. 
+Des outils comme \emph{GPT-5 Vision} \cite{gpt5vision} ou \emph{Gemini Multimodal} \cite{gemini} repoussent les limites de l’interprétation des données complexes et ouvrent la voie à de nouvelles applications dans la santé, la recherche et la sécurité.
+
+
+\subsection{L’IA embarquée}
+ L’IA ne se limite plus aux serveurs distants : elle est désormais intégrée directement dans les appareils du quotidien. 
+Cette tendance, appelée \textbf{IA embarquée (edge AI)}, permet aux objets connectés de prendre des décisions localement, sans passer par le cloud. 
+Les voitures autonomes, les montres intelligentes ou les caméras de surveillance utilisent ce principe pour analyser leur environnement en temps réel. 
+Par exemple, les véhicules Tesla exploitent une IA embarquée pour reconnaître les obstacles et adapter la conduite, tandis que les smartphones d’Apple et Samsung utilisent des \textbf{puces neuronales} pour la reconnaissance faciale et la photographie intelligente. 
+Cette évolution réduit la latence, améliore la confidentialité des données et augmente la fiabilité des systèmes.
+
+
+\subsection{L’IA éthique et réglementée}
+ Face à la montée en puissance de ces technologies, la question de l’éthique de l’IA devient centrale. 
+En 2025, l’Union européenne adopte le \textbf{AI Act} \cite{ai_act}, une loi qui encadre strictement le développement et l’utilisation de l’intelligence artificielle afin de garantir la transparence, la sécurité et le respect de la vie privée. 
+De nombreuses entreprises mettent également en place des comités d’éthique pour vérifier la conformité de leurs modèles aux principes de responsabilité numérique. 
+Cette régulation vise à instaurer une confiance durable entre l’IA et la société, en veillant à ce qu’elle reste un outil au service de l’humain, et non une menace.
+
+\subsection{Les technologies clés de l’IA moderne}
+L’essor de l’intelligence artificielle repose sur des infrastructures informatiques de plus en plus puissantes : \textbf{GPU}, calcul distribué, et services de \textbf{cloud computing}. 
+Les langages et frameworks tels que \emph{Python} \cite{python}, \emph{TensorFlow} \cite{tensorflow} ou \emph{PyTorch} \cite{pytorch} facilitent la conception, l’entraînement et le déploiement des modèles. 
+Ces outils constituent la base sur laquelle s’appuient les innovations de 2025, permettant de démocratiser l’IA et d’en faire une composante incontournable de l’informatique contemporaine.
+
+
+
+\section{Les dernières évolutions en cybersécurité}
+Face à la montée de l’intelligence artificielle et à la croissance du volume de données échangées, la cybersécurité évolue rapidement en 2025.  
+Les menaces deviennent plus sophistiquées, notamment avec l’usage de l’IA pour générer des attaques automatisées ou des fraudes réalistes.
+
+Les principales nouveautés en 2025 sont les suivantes :
+
+\subsection{La cybersécurité basée sur l’intelligence artificielle}
+  Des outils comme \emph{Darktrace} \cite{darktrace}, \emph{CrowdStrike Falcon} \cite{crowdstrike} ou \emph{Microsoft Security Copilot} \cite{microsoft_security_copilot} utilisent l’IA pour détecter les anomalies dans les réseaux en temps réel.  
+Ces systèmes apprennent à reconnaître les comportements suspects et peuvent bloquer automatiquement une attaque avant qu’elle ne cause des dégâts.
+
+  \subsection{L’utilisation de la blockchain }  
+  La blockchain est utilisée pour protéger les identités numériques et sécuriser les transactions en ligne.  
+Par exemple, la technologie \emph{Ethereum 2.0} \cite{ethereum} permet d’enregistrer des contrats ou des certificats numériques infalsifiables.  
+Dans le domaine de la santé, elle est utilisée pour garantir la confidentialité des dossiers médicaux.
+
+ \subsection{Les progrès du chiffrement quantique }  
+  Cette technologie, encore en phase de test, repose sur la physique quantique pour rendre les communications inviolables.  
+En Europe, le projet \emph{EuroQCI} (European Quantum Communication Infrastructure) vise à créer un réseau quantique sécurisé reliant les institutions gouvernementales.
+
+\subsection{Les normes internationales de protection des données }  
+ En 2025, plusieurs pays ont adopté de nouvelles lois inspirées du \emph{RGPD 2.0} pour renforcer la protection des données personnelles.  
+Ces règles imposent plus de transparence et de contrôle pour les utilisateurs.  
+Par exemple, toute application doit désormais informer clairement sur la collecte et l’utilisation des données.
+
+
+\section{Les enjeux pour la société et le monde numérique de demain}
+En 2025, les progrès de l’intelligence artificielle et de la cybersécurité changent la façon dont nous vivons et travaillons.
+L’IA rend les technologies plus intelligentes et plus utiles, tandis que la cybersécurité protège nos données dans un monde de plus en plus connecté.
+Cependant, ces innovations posent de vraies questions : comment garder le contrôle sur nos informations personnelles ? comment éviter que les machines remplacent trop de métiers humains ?
+Les sociétés doivent apprendre à utiliser ces technologies de manière responsable, pour que le progrès reste bénéfique et respectueux des valeurs humaines.
+
+
+  
 \section{Conclusion}
+En 2025, l’informatique continue de se transformer à une vitesse sans précédent.  
+Les avancées dans l’intelligence artificielle ouvrent des perspectives extraordinaires, tandis que la cybersécurité se réinvente pour protéger ce monde de plus en plus connecté.  
+Ces deux domaines progressent ensemble : l’un crée de nouvelles opportunités, l’autre assure leur sécurité.  
 
-%%
-%%
 
 \bibliographystyle{plain}
-\bibliography{rapport}
+\bibliography{rapport} 
+
+
+
+
 
 \end{document}
+

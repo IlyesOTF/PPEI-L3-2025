@@ -4,4 +4,6 @@
 *.toc
 *.bbl
 *.blg
+*.nav
+*.snm
 *.synctex.gz

@@ -1,28 +1,229 @@
-\documentclass[aspectratio=169]{beamer}
-
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
 \usepackage{graphicx}
 
-%%
-%%
+\documentclass{beamer}
+\title[Stockage de données dans l'ADN]{Les SSD du futur :\\
+Le stockage de données dans l'ADN}
 
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+\author[Groupe EKIP]{Groupe : EKIP}
+\date[2025--2026]{Année universitaire 2025--2026}
 
 \begin{document}
-
-%%
-%%
 
 \begin{frame}
   \titlepage
 \end{frame}
 
-%%
-%%
+\begin{frame}{\textbf{Plan}}
+  \tableofcontents
+\end{frame}
+
+%-----------------------------------------------------------------------------------------------------
+
+\section{Introduction}
+
+\begin{frame}{\textbf{Contexte}}
+  \begin{itemize}
+    \item Explosion de la quantité de données produites chaque année (plus de dizaines de zettaoctets).
+    \item Les supports classiques (disques durs, cloud) ont des limites :
+      \begin{itemize}
+        \item durée de vie limitée ;
+        \item dépendance à des entreprises et à des infrastructures ;
+        \item consommation énergétique importante des data centers.
+      \end{itemize}
+    \item Besoin de solutions d’archivage à très long terme.
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.5\linewidth]{Schema1.png}
+    \end{figure}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{\textbf{Idée générale}}
+  \begin{itemize}
+    \item Utiliser l’ADN comme support de stockage des données numériques.
+    \item L’ADN conserve l’information génétique depuis des milliards d’années.
+    \item Objectif : en faire un "coffre-fort numérique" pour l’humanité.
+  \end{itemize}
+\end{frame}
+
+%-----------------------------------------------------------------------------------------------------
+
+\section{Les fondations biologiques de cette solution}
+
+\subsection{Comprendre la structure moléculaire}
+
+\begin{frame}{\textbf{Structure de l'ADN}}
+
+\begin{minipage}{0.6\textwidth}
+  \begin{itemize}
+    \item L’ADN est formé de quatre nucléotides :
+      \begin{itemize}
+        \item A : adénine ;
+        \item T : thymine ;
+        \item G : guanine ;
+        \item C : cytosine.
+      \end{itemize}
+    \item Chaque nucléotide occupe moins d’un nanomètre.
+    \item Densité de stockage théorique :
+      \begin{itemize}
+        \item \(\approx 215\) pétaoctets par gramme d’ADN.
+        \item Soit l’équivalent de millions de disques durs actuels.
+      \end{itemize}
+  \end{itemize}
+\end{minipage}
+\begin{minipage}{0.35\textwidth}
+  \centering
+  \includegraphics[width=\textwidth]{Schema2.png} % ⇐ mets ton image ici
+\end{minipage}
+
+\end{frame}
+
+\subsection{Transformer l'information}
+
+\begin{frame}{\textbf{Principe de l'encodage}}
+\begin{itemize}
+    \item Étape 1 : transformer le fichier en une suite de lettres (A, T, G, C).
+    \item Étape 2 : fabriquer un vrai morceau d’ADN avec ces lettres.
+    \item Étape 3 : garder cet ADN dans un endroit sûr où il ne s’abîme pas.
+    \item Exemple de codage :
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.5\linewidth]{Schema3.png}
+    \end{figure}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{\textbf{Lecture des données}}
+  \begin{itemize}
+    \item On récupère le morceau d’ADN qui contient les informations.
+    \item On lit l’ordre des lettres (A, T, G, C).
+    \item On transforme ces lettres en 0 et 1.
+    \item On obtient ainsi le fichier d’origine.
+  \end{itemize}
+  \begin{figure}
+      \centering
+      \includegraphics[width=0.8\linewidth]{Schema4.png}
+  \end{figure}
+\end{frame}
+
+%-----------------------------------------------------------------------------------------------------
+
+\section{La force principale de cette approche}
+
+\subsection{Une énorme densité de stockage}
+
+\begin{frame}{\textbf{Densité de stockage}}
+  \begin{itemize}
+    \item L’ADN surpasse largement toutes les technologies actuelles.
+    \item Possibilité d’archiver un "musée numérique mondial" dans un volume minuscule.
+    \item Intéressant pour les grandes institutions produisant beaucoup de données.
+  \end{itemize}
+  \begin{figure}
+      \centering
+      \includegraphics[width=0.6\linewidth]{Schema5.png}
+  \end{figure}
+\end{frame}
+
+%-----------------------------------------------------------------------------------------------------
+
+\section{Les obstacles à cette méthode}
+
+\subsection{Les obstacles financiers}
+
+\begin{frame}{\textbf{Coût actuel}}
+  \begin{itemize}
+    \item Synthèse et séquençage de l’ADN restent actuellement très chers.
+    \item Coût estimé : plusieurs milliers d’euros par gigaoctet.
+    \item Il faudrait que le prix soit environ \(\approx 100\)x inférieur pour envisager un usage massif.
+  \end{itemize}
+\end{frame}
+
+\subsection{Les limitations de rapidité}
+
+\begin{frame}{\textbf{Vitesse d'accès}}
+  \begin{itemize}
+    \item L’écriture et la lecture sont lentes (heures ou jours).
+    \item Ne peut pas concurrencer un disque dur ou un SSD.
+    \item Destiné à des données rarement consultées
+  \end{itemize}
+\end{frame}
+
+%-----------------------------------------------------------------------------------------------------
+
+\section{Start UP et Industriels}
+
+\subsection{Les séquenceurs "Minions"}
+
+\begin{frame}{\textbf{Les "Minions"}}
+  \begin{itemize}
+    \item Apparition de séquenceurs d'ADN appelés MinION's, qui contrairement aux séquenceurs classiques, sont petits et beaucoup moins chers
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.8\linewidth]{Minion.png}
+    \end{figure}
+  \end{itemize}
+\end{frame}
+
+\subsection{Biomemory}
+
+\begin{frame}{\textbf{Start UP Nation}}
+  \begin{itemize}
+    \item Apparition de start-ups proposant des supports d'archivage de donnés sur ADN. Exemple avec Biomemory (DNA Card, durée de vie : 2200 ans)
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.8\linewidth]{Biomemory.jpg}
+    \end{figure}
+  \end{itemize}
+\end{frame}
+
+%-----------------------------------------------------------------------------------------------------
+
+\section{Les interrogations éthiques et de sécurité}
+
+\subsection{Les défis de la sécurité}
+
+\begin{frame}{\textbf{Sécurité des données}}
+  \begin{itemize}
+    \item Comment protéger des séquences d’ADN contenant des données sensibles ?
+    \item Cryptographie adaptée à l'ADN encore en développement
+    \item Risque de hack ou de manipulation des données encodées
+  \end{itemize}
+  \begin{figure}
+      \centering
+      \includegraphics[width=0.7\linewidth]{Schema6.png}
+  \end{figure}
+\end{frame}
+
+\subsection{Les risques biologiques}
+
+\begin{frame}{\textbf{Risques biologiques}}
+  \begin{itemize}
+    \item Synthèse d’ADN à la demande : risques d’abus
+    \item Nécessite des réglementations internationales
+    \item Importance de contrôler la production et l’usage de l’ADN synthétique
+  \end{itemize}
+\end{frame}
+
+%-----------------------------------------------------------------------------------------------------
+
+\section{Conclusion}
+
+\begin{frame}{\textbf{Bilan}}
+  \begin{itemize}
+    \item L’ADN est une piste sérieuse pour le stockage de longue durée.
+    \item Atouts majeurs :
+      \begin{itemize}
+        \item densité actuellement inégalable
+        \item durabilité conséquente
+        \item faible consommation énergétique
+      \end{itemize}
+    \item Obstacles actuels et futurs :
+      \begin{itemize}
+        \item coût (actuel)
+        \item lenteur (amelioration futur probable)
+        \item questions éthiques et réglementaires
+      \end{itemize}
+  \end{itemize}
+\end{frame}
 
 \end{document}

@@ -1,41 +1,222 @@
 \documentclass[a4paper,11pt]{article}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+% Encodage et langue
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{french}
 
-%%
-%%
+% Mise en page
+\usepackage{geometry}
+\geometry{margin=3cm}
 
-\title{Titre du rapport}
-\author{Nom du groupe: liste de ses membres}
-\date{Année universitaire}
+% Images, hyperliens et autres
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\usepackage[export]{adjustbox}
+\usepackage{wrapfig}
+
+
+% Pour espacer les paragraphes proprement
+\setlength{\parskip}{0.8em}
+\setlength{\parindent}{0pt}
+% Métadonnées
+\title{\Huge \textbf{LE DARK WEB}}
+\author{
+\large
+AIT MEZIANE Amina \\
+MESROUA Zina \\
+OUAZIB Lamia \\
+HADDOUCHE Melissa Ferroudja \\
+BENKHIDER Dina
+}
+\date{\large Octobre 2025}
 
 \begin{document}
+\documentclass[a4paper,11pt]{article}
 
-\maketitle
+% Encodage et langue
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
 
-\begin{abstract}
-  Résumé du rapport.
-\end{abstract}
+% Images / graphiques
+\usepackage{graphicx}
+\usepackage{wrapfig}
+\usepackage{hyperref}
 
-%%
-%%
+% Mise en forme
+\setlength{\parskip}{0.8em}
+\setlength{\parindent}{0pt}
+
+% ------------------------------
+% MÉTADONNÉES DU DOCUMENT
+% ------------------------------
+\title{Le Dark Web}
+\author{}
+\date{}
+
+\begin{document}
+\begin{titlepage}
+    \centering
+
+    % Logo
+    \includegraphics[width=0.3\textwidth]{logoUniv.jpg}\\[1.5cm]
+
+    % Titre
+    {\Huge \textbf{LE DARK WEB} \par}
+    \vspace{1.5cm}
+
+    % Sous-titre
+    {\Large Projet Personnel d'Études et d'Insertion \par}
+    \vspace{2cm}
+
+    % Auteurs
+    {\large
+    Présenté par : \\
+    AIT MEZIANE Amina \\
+    MESROUA Zina \\
+    OUAZIB Lamia \\
+    HADDOUCHE Melissa Ferroudja \\
+    BENKHIDER Dina \par}
+
+    \vspace{3cm}
+
+    {\large Octobre 2025 \par}
+
+    \vfill
+    {\large Licence 3 CILS \\Université d’Évry Paris-Saclay \par}
+
+\end{titlepage}
+
+
+% ------------------------------
+% PAGE DU SOMMAIRE
+% ------------------------------
+\newpage
+\tableofcontents
+\thispagestyle{plain}
+\newpage
+
+% ------------------------------
+% CONTENU DU RAPPORT
+% ------------------------------
+\newpage
+Le Dark Web, ou web clandestin, désigne une partie d’Internet non indexée par les moteurs de recherche et accessible uniquement via des outils spécifiques comme le navigateur Tor. Ce rapport présente son origine, son fonctionnement, ses usages légitimes et illégaux, ainsi que les enjeux éthiques et sécuritaires qu’il soulève.
+
 
 \section{Introduction}
 
-%%
-%%
+\subsection*{Définition}
+Le \textbf{Dark Web}, aussi appelé \textit{web clandestin} ou \textit{web caché}, désigne une partie d’Internet non indexée par les moteurs de recherche classiques et accessible uniquement à l’aide de logiciels, configurations ou protocoles spécifiques, comme le navigateur Tor.  
+Il repose sur des réseaux superposés utilisant l’Internet public, mais offrant un accès anonyme et sécurisé à leurs utilisateurs.
 
-% d'autres sections
+\subsection*{Pourquoi ce sujet est intéressant aujourd’hui}
+Le Dark Web est un sujet d’actualité car il représente un espace paradoxal où coexistent la liberté numérique et la cybercriminalité.  
+D’un côté, il permet de protéger la vie privée, de garantir la liberté d’expression et de contourner la censure dans certains pays.  
+De l’autre, il abrite des activités illégales comme le trafic de données, la vente de produits illicites ou encore des attaques informatiques.  
+Comprendre son fonctionnement aide donc à mieux saisir les enjeux de cybersécurité, de protection des données et de régulation d’Internet.  
+\cite{mcafee2024}
+\subsection*{Annonce des axes}
+Dans ce travail, nous verrons d’abord l’origine et le fonctionnement du Dark Web, avant d’aborder ses usages et ses enjeux pour la société moderne.
 
-%%
-%%
+\section{Origine et fonctionnement}
+
+\subsection{Naissance du Dark Web}
+Le concept du \textbf{Tor (The Onion Router)} remonte aux années 1990, lorsque des chercheurs du \textit{United States Naval Research Laboratory (NRL)} — notamment Paul Syverson, Michael G. Reed et David Goldschlag — ont développé la technique du “routage en oignon” afin de protéger les communications sensibles des États-Unis.  
+\cite{wikipedia_darkweb}
+
+La version publique du réseau Tor est sortie en 2002. \cite{wikipedia_darkweb}
+
+En parallèle, les notions d’“invisible web” voire de “darknet” ont émergé pour décrire des réseaux superposés à Internet, accessibles seulement via des outils spécialisés. \cite{nyu_invisibleweb}
+
+Ainsi, le Dark Web est né d’un besoin d’anonymat — pour des usages militaires, puis pour des journalistes, des lanceurs d’alerte ou des personnes sous régime répressif — et de technologies d’anonymisation transposées à un usage plus large.
+
+\subsection{Différence Web clair / Deep Web / Dark Web}
+
+\begin{wrapfigure}{l}{0.25\textwidth}
+\includegraphics[width=0.9\linewidth]{page2_img1_clean.png}
+\caption{Les différentes couches du Web}
+\label{fig:wrapfig}
+\end{wrapfigure}
+
+\paragraph{Web clair (Surface Web)}  
+Il s’agit de la partie d’Internet visible et indexée par les moteurs de recherche classiques. Tout utilisateur peut y accéder avec un navigateur standard sans configuration particulière. \cite{cisplus1}
+\paragraph{Deep Web}  
+Cette couche regroupe les contenus non indexés par les moteurs classiques : bases de données privées, pages nécessitant un identifiant, intranets, etc. On y accède souvent via un navigateur standard mais pas par moteur de recherche. \cite{crowdstrike2024}
+\paragraph{Dark Web}  
+Sous-ensemble du Deep Web, il nécessite des outils ou protocoles spécifiques (comme Tor) pour y accéder. Il met l’accent sur l’anonymat et l’accès caché. \cite{cisplus1}
+
+\subsection{Accès et principe technique}
+
+L’un des principes clés du Dark Web est le \textbf{routage en oignon (onion routing)} : les données sont chiffrées en plusieurs couches puis acheminées via une série de nœuds (serveurs relais).  
+À chaque nœud, une couche de chiffrement est retirée, sans que l’ensemble du chemin soit connu d’un seul nœud.  
+Ceci rend l’origine et la destination du trafic difficiles à retracer. \cite{wikipedia_darkweb}
+
+\begin{wrapfigure}{l}{0.25\textwidth}
+\includegraphics[width=0.9\linewidth]{page2_img2_clean.png}
+\caption{\small Fonctionnement du réseau Tor}
+\label{fig:wrapfig}
+\end{wrapfigure}
+Les sites sur le Dark Web utilisent fréquemment des adresses en “.onion”, qui ne sont accessibles qu’avec un navigateur configuré pour Tor ou un réseau équivalent. \cite{wikipedia_darkweb}
+
+\paragraph{Ainsi, pour accéder au Dark Web :}
+\begin{itemize}
+    \item On installe un navigateur spécialisé (ex : \textbf{Tor Browser}) ou configure son navigateur pour passer par le réseau Tor.
+    \item On se connecte via le réseau Tor : le trafic passe par plusieurs relais, chaque relais ne connaissant que le précédent et le suivant, ce qui garantit l’anonymat.
+    \item On navigue vers une adresse “.onion” ou on obtient des liens spéciaux, car ces pages ne sont pas indexées par Google ou les moteurs classiques.
+\end{itemize}
+
+\section{Usages et enjeux}
+
+\subsection*{Usages légitimes}
+Le Dark Web permet à certaines personnes de protéger leur vie privée et de contourner la censure, notamment dans des régimes autoritaires.
+\begin{itemize}
+    \item \textbf{Journalistes et lanceurs d’alerte :} peuvent partager des informations sensibles sans risquer de représailles.
+    \item \textbf{Citoyens et militants :} échangent des idées et des informations en toute sécurité.
+    \item Certaines organisations comme \textit{ProPublica} ou \textit{The New York Times} proposent des versions de leurs sites en .onion pour garantir l’anonymat de leurs lecteurs et sources. \cite{mcafee2024}
+\end{itemize}
+\subsection*{Usages illégaux}
+Le Dark Web est également un espace pour des activités criminelles ou illégales :
+\begin{itemize}
+    \item Marchés noirs vendant drogues, armes, faux papiers ou données personnelles volées.
+    \item Services de piratage et cyberattaques.
+    \item Blanchiment d’argent et autres fraudes financières. \cite{wikipedia_darkweb}
+\end{itemize}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=8cm,keepaspectratio=true]{page3_img1_clean.png}
+    \caption{Prix des données sur le Dark Web~(2022)}
+\end{figure}
+
+\subsection*{Enjeux de sécurité et de société}
+Le Dark Web pose des défis importants :
+\begin{itemize}
+    \item \textbf{Anonymat vs surveillance :} il protège la liberté individuelle, mais complique la lutte contre la criminalité et le terrorisme.
+    \item \textbf{Cybersécurité :} la protection des données et des utilisateurs est un enjeu majeur pour les États et les entreprises.
+    \item \textbf{Éthique et régulation :} comment équilibrer la liberté en ligne et la sécurité publique ?
+\end{itemize}
+\section{Perception et mystère}
+Le Dark Web est souvent présenté par les médias comme un univers dangereux et mystérieux, peuplé de pirates informatiques, de trafiquants et d’activités criminelles.  
+Films, séries et articles sensationnalistes ont renforcé cette image inquiétante, donnant l’impression que tout ce qui s’y passe est illégal.  
+
+En réalité, seule une partie du Dark Web est consacrée aux activités illégales.  
+Une grande partie de cet espace est utilisée pour des communications sécurisées, des forums privés, des bibliothèques numériques ou des services garantissant la confidentialité et l’anonymat.  
+\cite{mcafee2024, wikipedia_darkweb}
+
+Ainsi, le Dark Web est à la fois un mythe médiatique et un outil technique réel, qui peut servir à la protection des utilisateurs tout en posant des risques importants pour la société.
 
 \section{Conclusion}
+Le Dark Web est un outil ambivalent : il offre un espace de liberté numérique, permettant de protéger la vie privée, de garantir la liberté d’expression et d’échanger des informations en toute sécurité.  
+En même temps, il constitue un espace à risque, favorisant certaines activités illégales comme le trafic de données, les cyberattaques ou les marchés noirs.  
 
-%%
-%%
+Cet équilibre entre opportunités et dangers illustre la complexité du Dark Web pour les individus, les entreprises et les États. Comprendre son fonctionnement est essentiel pour concilier protection de l’anonymat, cybersécurité et lutte contre la criminalité.  
+À l’avenir, la question du Dark Web posera des défis de régulation et d’éthique : comment protéger les libertés fondamentales tout en limitant les abus ?  
+Le développement de technologies de sécurité, la sensibilisation des utilisateurs et les politiques publiques détermineront en grande partie le futur de cet Internet caché, à la croisée de liberté et de contrôle. \cite{mcafee2024}
 
+
+\newpage
+\nocite{*} % facultatif : affiche toutes les références du fichier .bib
 \bibliographystyle{plain}
 \bibliography{rapport}
 
