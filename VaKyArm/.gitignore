@@ -6,3 +6,6 @@
 *.aux
 *.bbl
 *.log
+*.txt
+*.nav
+*.snm
