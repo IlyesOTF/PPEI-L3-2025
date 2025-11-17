@@ -9,6 +9,8 @@
 \usepackage[french]{babel}
 \usepackage{hyperref}
 
+
+
 \title{Le Langage C}
 % \subtitle{sous-titre éventuellement}
 \author{Valentin Dauge, Kylian Rigault, Armand Pluvinet-Viaene}
@@ -86,30 +88,49 @@
 \section{2-Caractéristiques du langages}
 \begin{frame}
   \frametitle{2-Caractéristiques du langages}
-  Contenu de l'histoire du langage.
+  \begin{itemize}
+  	\item Bas niveau d'abstraction: syntaxe "proche" d'un langage d'assemblage (mais bien plus intelligible)
+  	\item Utilisation systématique des pointeurs, pour modifier directement une zone en mémoire {\space\rightarrow} peut facilement provoquer des erreurs d'exécution
+  	\item Pas de programmation orientée objet, mais des structures de données plus primitives
+  	\item Pas de gestion native d'erreur {\space\rightarrow} nécessité de gérer "à la main" les différents cas pouvant entraîner une erreur d'éxecution
+  \end{itemize}
 \end{frame}
 
 \section{3-Application}
 \begin{frame}
   \frametitle{3-Application}
-  Contenu de l'histoire du langage.
+  \begin{itemize}
+  	\item Programmation système: très utilisé pour l'écriture des noyaux de systèmes d'exploitation, et les pilotes qui interagissent avec.
+  	\item Programmation embarquée (robots, Arduino, calculatrices...)
+  	\item Calcul haute performance et parallèle (CUDA, OpenMP...)
+  \end{itemize}
 \end{frame}
 
 \section{4-Héritage}
 \begin{frame}
   \frametitle{4-Héritage}
-  Contenu de l'histoire du langage.
+  Le C a inspiré, directement ou indirectement, beaucoup d'autres langages:
+  \begin{itemize}
+  	\item La famille des "C": C++ (originellement nommé "C with classes" et 	visant à implémenter la POO en C); Objective-C; C\# (indirectement, au travers de C++)
+  	\item De manière plus indirecte, d'autres langages comme le Java, le Javascript, le Rust ou le PHP.
+  \end{itemize}
 \end{frame}
 
 \section{5-Avenir}
 \begin{frame}
   \frametitle{5-Avenir}
-  Contenu de l'histoire du langage.
+  \begin{itemize}
+  	\item Le C est, plus de 50 ans après sa création, toujours l'un des langages les plus utilisés.
+  	\item C'est le deuxième langage le plus populaire après Python, en octobre 2025 (selon l'index TIOBE).
+  	\item Connaître le C est donc presque un prérequis pour quiconque souhaite programmer proche de la machine.
+  	\item Cet omniprésence ne semble pas faiblir, mais certains concurrents pourraient très bien le remplacer par endroits.
+  	\item Rust: un langage également de bas niveau, bien plus sécurisé que le C (variables non-mutables par défaut, typage strict...), rapidement devenu populaire et est devenu l'un des seuls langages accepté nativement pour écrire Linux, aux côtés du C et de l'assembleur.
+  \end{itemize}
 \end{frame}
 
 \begin{frame}
   \frametitle{Conclusion}
-  Contenu de l'histoire du langage.
+  Le C a vu son utilisation devenir quasi omniprésente très rapidement, et l'est toujours après plus de 50 ans. Son existence ne semble pas prête d'être menacée, bien que certains de ses concurrents comme Rust pourraient être préférés par certains pour compenser la faible sécurité du C. 
 \end{frame}
 
 
