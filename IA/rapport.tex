@@ -1,41 +1,113 @@
-\documentclass[a4paper,11pt]{article}
+\documentclass[12pt,a4paper]{article}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{setspace}
+\usepackage{geometry}
+\usepackage{cite}
+\usepackage{url}
 
-%%
-%%
-
-\title{Titre du rapport}
-\author{Nom du groupe: liste de ses membres}
-\date{Année universitaire}
+\geometry{margin=2.5cm}
+\onehalfspacing
+\title{\textbf{Jusqu'où ira l'Intelligence Artificielle}}
+\author{TRUONG Benoit\\SIVARAJAH Vesagatheepan}
+\date{Novembre 2025}
 
 \begin{document}
 
 \maketitle
+\hspace*{2.7cm}\includegraphics[width=10cm]{Macaron_Logo_Université_d'Évry-Paris-Saclay.png}
+\newpage
 
-\begin{abstract}
-  Résumé du rapport.
-\end{abstract}
-
-%%
-%%
+\tableofcontents
+\newpage
 
 \section{Introduction}
 
-%%
-%%
+Depuis quelques années, l'intelligence artificielle est passé des laboratoires aux usages du quotidien : moteurs de recherche, montage photos, recommandations de vidéos personnalisé, traduction automatique etc.\cite{aiindex2025} 
+Avec l'arrivée de l'IA dite \textit{générative}, on peut maintenant produire du texte (pas celui-ci bien sûr), des images, du son et même des vidéos, avec parfois une difficulté à savoir si ce que l'on a devant nous est fait par une IA ou bien par un être humain.\cite{aiindex2025} 
 
-% d'autres sections
+Cette accélération pose une question simple mais vertigineuse : jusqu'ou tout cela peut bien aller ?
+Autrement dit à quel point l'IA va continuer à gagner en puissance et qu'est‑ce qui va la freiner ?  Les limites techniques, l'éthique, les lois, ou nos propres choix de société ?\cite{stateofai2025,unesco_ethics} 
 
-%%
-%%
+\section{L'état actuel de l'IA}
+
+Aujourd'hui l'IA est déja très présente dans les entreprises sans que nous le sachions vraiment : analyse de données, prévision des ventes, aide à la rédaction de rapports ou génération de code informatique.\cite{mckinsey_state2024,aiindex2025} 
+Le \textit{AI Index 2025} de Stanford montre par exemple que l'IA est utilisé dans des domaines très variés : de la santé aux transports en passant par l'éducation.\cite{aiindex2025} 
+
+Les grands modèles de chatbox sont capables de résumer des documents, de répondre à des questions complexes ou de produire des textes structuré sur presque n'importe quel sujet.\cite{aiindex2025} 
+D'autres systèmes se concentrent sur les images. Certains analysent des radios médicales pour y trouver des anomalies, d'autres analyse des images satellites ou aident à contrôler la qualité dans les usines.\cite{aiindex2025} 
+
+\subsection{Des outils puissants mais loin d'être parfaits}
+
+Malgré tout, ces systèmes restent loin de l'image d'une intelligence qui comprendrait réellement le monde.\cite{aiindex2025} 
+Ils peuvent se tromper avec beaucoup d'assurance, reproduire des stéréotypes présents dans leurs données d'entraînement et proposer des réponses qui ont l'air convaincantes mais sont factuellement fausses.\cite{aiindex2025} 
+
+Les chercheurs rappellent souvent qu'il s'agit avant tout de modèles statistiques qui apprennent à prédire le mot ou le pixel suivant, pas d'esprits conscients capables de jugement moral ou de bon sens au sens humain du terme.\cite{aiindex2025} 
+
+\section{Jusqu'où l'IA pourrait-elle aller ?}
+
+Quand on parle du futur de l'IA les scénarios vont du très raisonnable au presque science‑fiction.\cite{stateofai2025} 
+Dans une version prudente l'IA continue  simplement à s'améliorer, devient plus fiable, plus intégrée aux logiciels du quotidien (ex: navigateur web) et automatise progressivement certaines tâches intellectuelles.\cite{stateofai2025,aiindex2025} 
+
+Dans une version plus ambitieuse, des systèmes de plus en plus  généraux seraient capables de passer facilement d'une tâche à l'autre, d'aider des chercheurs à formuler des hypothèses scientifiques ou de concevoir des solutions inédites à des problèmes complexes, par exemple en santé ou en énergie.\cite{unesco_ethics} 
+L'IA pourrait alors contribuer à découvrir de nouveaux médicaments, optimiser la consommation d'énergie ou rendre certains services publics plus efficaces et plus accessibles.\cite{unesco_ethics,eu_ethics} 
+
+\subsection{Un futur qui reste ouvert}
+
+La réalité, c'est que personne ne sait exactement jusqu'où ces systèmes iront, ni à quelle vitesse.\cite{aiindex2025,stateofai2025} 
+Les progrès des dernières années ont surpris même les spécialistes, mais cela ne garantit pas que la même courbe se répétera indéfiniment.\cite{aiindex2025} 
+
+Certaines équipes de recherche restent donc très prudentes. Elles rappellent que des obstacles techniques importants subsistent et que la simple augmentation de la taille des modèles ne suffira peut‑être pas à atteindre une véritable « super‑intelligence ».\cite{mckinsey_state2024,aiindex2025} 
+D'autres mettent en avant le risque inverse : aller trop vite, sans protection suffisante, et se retrouver avec des systèmes très puissants mais mal contrôlés.\cite{aiindex2025} 
+
+\section{Risques et dérives possibles}
+
+Les risques liés à l'IA ne sont pas théoriques : on en voit déjà une partie aujourd'hui.\cite{oecd_ai_risks,unesco_ethics} 
+Les mêmes technologies qui permettent de créer des contenus utiles servent aussi à produire de la désinformation, des arnaques ciblée ou des contenus manipulatoires à grande échelle.\cite{oecd_ai_risks,aiindex2025} 
+
+Les \textit{deepfakes}, qui mélangent IA et vidéo rendent possible la création de faux discours de responsables politiques ou de fausses preuves dans des affaires privées.\cite{aiindex2025} 
+Pour beaucoup de personnes, il devient de plus en plus difficile de savoir à qui faire confiance, surtout quand le message touche à l'émotion ou à l'urgence.\cite{oecd_ai_risks,unesco_ethics} 
+
+\subsection{Emploi et inégalités}
+
+Sur le plan économique l'IA risque de transformer le travail plutôt que de le faire disparaître d'un seul coup.\cite{mckinsey_state2024} 
+Certaines tâches seront automatisées, d'autres seront déplacées ou réorganisées, et de nouveaux métiers apparaîtront autour de la conception, de la supervision et du contrôle de ces systèmes.\cite{aiindex2025} 
+
+Des organisations comme l'OCDE et l'ONU alertent cependant sur un point : sans accompagnement ces changements peuvent creuser les écarts entre ceux qui maîtrisent ces outils et ceux qui en subissent les effets.\cite{oecd_ai_risks} 
+Les pays qui investissent beaucoup dans l'IA pourraient prendre une avance difficile à rattraper sur les autres ce qui pose des questions de justice et de souveraineté.\cite{oecd_ai_risks} 
+
+\section{Les limites : technique, éthique et cadre légal}
+
+Une partie de la réponse à la question « jusqu'où ira l'IA ? » dépend donc des limites que nous choisissons de poser.\cite{unesco_ethics,eu_ethics} 
+Depuis quelques années, plusieurs textes de référence ont été publiés pour encadrer le développement et l'usage de l'IA.\cite{oecd_ai_risks} 
+
+\subsection{Cadres éthiques internationaux}
+
+La recommandation de l'UNESCO sur l'éthique de l'IA insiste sur des principes comme le respect des droits humains, la dignité, l'équité, la transparence et la responsabilité.\cite{unesco_ethics} 
+Elle rappelle que les systèmes d'IA doivent rester au service des personnes et non l'inverse et qu'un contrôle humain significatif doit être maintenu, en particulier dans les domaines sensibles.\cite{unesco_ethics} 
+
+L'OCDE a de son côté proposé une recommandation qui sert de base à de nombreuses politiques nationales.\cite{oecd_ai_risks} 
+Elle met en avant la robustesse, la sécurité, la gouvernance des données et la nécessité de pouvoir expliquer les décisions prises avec l'aide de l'IA.\cite{oecd_ai_risks} 
+
+\subsection{Législation et régulation}
+
+En Europe, les \textit{Ethics Guidelines for Trustworthy AI} et le futur \textit{AI Act} cherchent à encadrer certains usages jugés à haut risque comme la surveillance de masse ou certaines formes de notation automatisée des citoyens (comme en Chine avec le crédit social).\cite{eu_ethics} 
+Ces textes prévoient des obligations de transparence, d'évaluation des risques, de documentation et de supervision humaine pour les systèmes les plus sensibles.\cite{eu_ethics} 
+
+Tout cela montre que l'avenir de l'IA ne dépend pas seulement des ingénieurs et des géants de la tech mais aussi des citoyens, des législateurs et des organisations internationales.\cite{unesco_ethics} 
+En pratique nous avons donc un vrai pouvoir de décision sur les usages que nous acceptons et ceux que nous refusons.\cite{eu_ethics} 
 
 \section{Conclusion}
 
-%%
-%%
+L'IA est déja allée très loin en quelques années et tout indique qu'elle va continuer à progresser et à s'ancrer dans nos vies.\cite{aiindex2025,mckinsey_state2024} 
+Elle ouvre des perspectives intéressantes pour la science, la santé, l'environnement ou l'éducation, mais elle s'accompagne aussi de risques sérieux en matière de désinformation, de surveillance et d'inégalités.\cite{stateofai2025} 
 
+Dire "jusqu'où ira l'IA" revient donc à se demander jusqu'où nous voulons qu'elle aille et à quelles conditions.\cite{oecd_ai_risks,unesco_ethics} 
+Entre la croyance d'une machine toute puissante et le rejet total de la technologie, il reste un espace où l'on peut choisir de développer une IA plus humaine, plus transparente et mieux encadrée.\cite{eu_ethics}
 \bibliographystyle{plain}
 \bibliography{rapport}
 
