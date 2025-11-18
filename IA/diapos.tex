@@ -1,28 +1,260 @@
 \documentclass[aspectratio=169]{beamer}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\usepackage[french]{babel}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
 \usepackage{graphicx}
 
-%%
-%%
+\usetheme{Boadilla}
 
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+\title{Jusqu'où ira l'Intelligence Artificielle ?}
+\author{TRUONG Benoit \\ SIVARAJAH Vesagatheepan}
+\institute{PPEI}
+\date{2025--2026}
+
+% Logo en haut à droite sur la diapo titre
+\titlegraphic{%
+  \vspace{0.5em}%
+  \hfill%
+  \includegraphics[height=1.8cm,keepaspectratio]{Macaron_Logo_Universite_dEvry-Paris-Saclay.png}%
+}
+
+
+\setbeamertemplate{footline}{%
+  \leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.45\paperwidth,ht=2.5ex,dp=1ex,left]{author in head/foot}%
+      \hspace{1em}\scriptsize\insertshortauthor
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.15\paperwidth,ht=2.5ex,dp=1ex,center]{title in head/foot}%
+      \scriptsize\textbf{IA -- PPEI}
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.40\paperwidth,ht=2.5ex,dp=1ex,right]{date in head/foot}%
+      \scriptsize\insertdate\hspace{1em}
+    \end{beamercolorbox}%
+  }%
+}
 
 \begin{document}
 
-%%
-%%
-
+% Diapo de titre %
 \begin{frame}
   \titlepage
 \end{frame}
 
-%%
-%%
+% Sommaire %
+\section*{Sommaire}
+\begin{frame}{Sommaire}
+  {\color{blue}\rule{\textwidth}{1pt}}
+  \tableofcontents[sectionstyle=show,subsectionstyle=shaded/hide]
+\end{frame}
+\setcounter{section}{0}
+
+\AtBeginSection[]{
+  \begin{frame}{Partie : \thesection{} - \insertsection}
+    {\color{blue}\rule{\textwidth}{1pt}}
+    \tableofcontents[
+      currentsection,
+      currentsubsection,
+      sectionstyle=show/shaded
+    ]
+  \end{frame}
+}
+
+
+% Introduction
+
+\section{Introduction}
+
+\begin{frame}{Contexte : l'IA aujourd'hui}
+  {\color{blue}\rule{\textwidth}{1pt}}
+   \begin{columns}
+    \column{0.6\textwidth}
+
+  \begin{itemize}
+    \item L'IA est passée des labos au quotidien : moteurs de recherche, réseaux sociaux, traduction, recommandation de vidéos, etc.
+    \item Les modèles dits \textit{génératifs} produisent du texte, des images, du son et de la vidéo sur demande.
+    \item On a parfois du mal à distinguer ce qui est fait par un humain ou par une IA.
+  \end{itemize}
+  \column{0.4\textwidth}
+      \centering
+      \includegraphics[width=0.9\linewidth]{tibo.jpg} 
+  \end{columns}
+
+
+\end{frame}
+
+\begin{frame}{Problématique}
+  {\color{blue}\rule{\textwidth}{1pt}}
+
+  \begin{block}{Question centrale}
+    Jusqu'où l'IA peut-elle aller en termes de puissance et d'impact sur la société ?
+  \end{block}
+
+  \vspace{0.4cm}
+
+  \begin{itemize}
+    \item Quels sont les progrès déjà réalisés ?
+    \item Quels scénarios pour le futur de l'IA ?
+    \item Quelles limites techniques, éthiques et juridiques ?
+  \end{itemize}
+
+\end{frame}
+
+
+%  L'état actuel de l'IA
+
+\section{L'état actuel de l'IA}
+
+\begin{frame}{Usages actuels de l'IA}
+  {\color{blue}\rule{\textwidth}{1pt}}
+
+  \begin{columns}
+    \column{0.6\textwidth}
+      \begin{itemize}
+        \item Entreprises : analyse de données, prévision des ventes, aide à la rédaction, génération de code.
+        \item Secteurs variés : santé, transports, éducation, services publics.
+        \item Grands modèles de langage : résumer des documents, répondre à des questions, produire des textes structurés.
+      \end{itemize}
+    \column{0.4\textwidth}
+      \centering
+      \includegraphics[width=0.9\linewidth]{chatgpt.jpg} 
+  \end{columns}
+
+\end{frame}
+
+\begin{frame}{Des outils puissants mais imparfaits}
+  {\color{blue}\rule{\textwidth}{1pt}}
+\begin{columns}
+    \column{0.6\textwidth}
+  \begin{itemize}
+    \item Les systèmes d'IA ne " comprennent " pas le monde : ils apprennent surtout à prédire le mot ou le pixel suivant.
+    \item Ils peuvent se tromper avec beaucoup d'assurance et produire des réponses fausses mais convaincantes.
+    \item Ils reproduisent les biais présents dans leurs données d'entraînement (stéréotypes, inégalités, etc.).
+  \end{itemize}
+   \column{0.4\textwidth}
+      \centering
+      \includegraphics[width=0.9\linewidth]{question-e1347312697984.png} 
+  \end{columns}
+
+\end{frame}
+
+
+% Jusqu'où l'IA peut-elle aller ?
+
+\section{Jusqu'où l'IA pourrait aller ?}
+
+\begin{frame}{Scénarios pour le futur}
+  {\color{blue}\rule{\textwidth}{1pt}}
+\begin{columns}
+    \column{0.6\textwidth}
+  \begin{itemize}
+    \item Scénario prudent : IA plus fiable, intégrée dans les logiciels du quotidien, automatisation progressive de tâches intellectuelles.
+    \item Scénario ambitieux : systèmes plus généraux capables d'aider à la recherche scientifique, à l'optimisation de l'énergie, à la santé.
+    \item Beaucoup d'incertitudes sur la vitesse de progression et les limites techniques.
+  \end{itemize}
+   \column{0.4\textwidth}
+      \centering
+      \includegraphics[width=0.9\linewidth]{istockphoto-167123241-170667a.jpg} 
+  \end{columns}
+
+\end{frame}
+
+\begin{frame}{Un futur incertain}
+  {\color{blue}\rule{\textwidth}{1pt}}
+\begin{columns}
+    \column{0.6\textwidth}
+  \begin{itemize}
+    \item Les progrès récents ont surpris même les spécialistes, mais la courbe actuelle ne continuera pas forcément au même rythme.
+    \item Certains chercheurs sont prudents : obstacles techniques, difficulté à atteindre une véritable " super-intelligence ".
+    \item D'autres craignent surtout des systèmes très puissants mais mal contrôlés.
+  \end{itemize}
+   \column{0.4\textwidth}
+      \centering
+      \includegraphics[width=0.9\linewidth]{med.png} 
+  \end{columns}
+
+\end{frame}
+
+
+% Risques et dérives
+
+\section{Risques et dérives possibles}
+
+\begin{frame}{Risques concrets}
+  {\color{blue}\rule{\textwidth}{1pt}}
+\begin{columns}
+    \column{0.6\textwidth}
+  \begin{itemize}
+    \item Désinformation de masse et contenus manipulatoires (deepfakes, faux discours, arnaques ciblées).
+    \item Surveillance accrue et possible atteinte à la vie privée.
+    \item Difficulté pour le grand public de savoir à qui faire confiance.
+  \end{itemize}
+   \column{0.4\textwidth}
+      \centering
+      \includegraphics[width=0.9\linewidth]{canular-telephonique-1.png} 
+  \end{columns}
+
+\end{frame}
+
+\begin{frame}{Emploi et inégalités}
+  {\color{blue}\rule{\textwidth}{1pt}}
+
+  \begin{itemize}
+    \item L'IA transforme le travail : certaines tâches sont automatisées, d'autres réorganisées.
+    \item De nouveaux métiers apparaissent autour de la conception, de la supervision et du contrôle des systèmes.
+    \item Risque de creuser les écarts entre ceux qui maîtrisent ces outils et les autres, ainsi qu'entre pays.
+  \end{itemize}
+
+\end{frame}
+
+
+%  Limites et régulation
+
+\section{Limites et régulation}
+
+\begin{frame}{Cadres éthiques}
+  {\color{blue}\rule{\textwidth}{1pt}}
+
+  \begin{itemize}
+    \item Recommandation de l'UNESCO sur l'éthique de l'IA : droits humains, dignité, équité, transparence, responsabilité.
+    \item L'IA doit rester au service des personnes, avec un contrôle humain significatif, surtout dans les domaines sensibles.
+    \item L'avenir de l'IA dépend aussi de nos choix politiques et sociaux, pas seulement de la technique.
+  \end{itemize}
+
+\end{frame}
+
+\begin{frame}{Régulation européenne}
+  {\color{blue}\rule{\textwidth}{1pt}}
+\begin{columns}
+    \column{0.6\textwidth}
+  \begin{itemize}
+    \item Les \textit{Ethics Guidelines for Trustworthy AI} posent les bases d'une IA " digne de confiance ".
+    \item L'AI Act cherche à encadrer les usages à haut risque (surveillance de masse, notation automatisée, etc.).
+    \item Les citoyens et les législateurs ont un rôle clé pour décider des usages acceptables.
+  \end{itemize}
+   \column{0.4\textwidth}
+      \centering
+      \includegraphics[width=0.9\linewidth]{main robot.jpg} 
+  \end{columns}
+
+\end{frame}
+
+
+%  Conclusion
+
+\section{Conclusion}
+
+\begin{frame}{Conclusion}
+  {\color{blue}\rule{\textwidth}{1pt}}
+
+  \begin{itemize}
+    \item L'IA a déjà beaucoup transformé notre quotidien et devrait continuer à progresser.
+    \item Elle ouvre des perspectives intéressantes (science, santé, environnement, éducation), mais comporte aussi des risques sérieux (désinformation, surveillance, inégalités).
+    \item Dire " Jusqu'où ira l'IA ? " revient à se demander jusqu'où nous voulons qu'elle aille et à quelles conditions.
+    \item Entre fantasme de la machine toute-puissante et rejet total, il existe un espace pour une IA plus humaine, plus transparente et mieux encadrée.
+  \end{itemize}
+
+\end{frame}
 
 \end{document}
