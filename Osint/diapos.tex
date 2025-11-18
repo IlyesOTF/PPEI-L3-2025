@@ -3,15 +3,26 @@
 \usepackage[francais]{babel}
 \usepackage[no-math]{fontspec}
 \usepackage{graphicx}
+\usepackage{tikz}
 
-%%
-%%
+\usetheme{Madrid}
+\usecolortheme{seahorse}
 
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+\renewcommand{\figurename}{Image}
+
+\AtBeginSection[]{
+  \begin{frame}<beamer>{Sommaire}
+    \setcounter{tocdepth}{2}
+    \tableofcontents[currentsection]
+  \end{frame}}
+
+
+\title{Introduction à l'OSINT (Open Source Intelligence)}
+ \subtitle{Collecte et analyse d'informations publiques}
+\author{Mattéo Soumeillan, Adam Oualla Le Menec}
+\institute{Osint}
+\date{Lundi 01 Décembre 2025}
+
 
 \begin{document}
 
@@ -20,9 +31,273 @@
 
 \begin{frame}
   \titlepage
+  \centerline{\includegraphics[width=4cm,keepaspectratio=true]{images/logo.png}}
 \end{frame}
 
-%%
-%%
+%%début slides
+
+    
+\section{Introduction}
+
+\begin{frame}{Qu'est-ce que l'OSINT?}
+
+\begin{itemize}
+    \item \textbf{OSINT} : Open Source Intelligence, ou ROSO (Renseignement d'Origine Sources Ouvertes)
+    \item Méthode de renseignement à partir des diverses sources d'information \textbf{publiques}
+    \item Objectif : \textbf{Collecter, analyser} puis \textbf{exploiter} les données
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}{Caractéristiques}
+
+\begin{itemize}
+    \item Issues de sources accessible \textbf{librement}
+    \item De manière \textbf{légale}
+    \item Et \textbf{gratuitement}
+\end{itemize}
+    
+\end{frame}
+
+\begin{frame}{Un peu d'histoire}
+
+\begin{tikzpicture}[timespan={}]
+\end{tikzpicture}
+
+\begin{tikzpicture}[
+        timeline/.style={
+            thick,
+            -{Stealth[length=3mm]}
+        },
+        event/.style={
+            circle,
+            draw,
+            fill=white,
+            inner sep=2pt
+        },
+        label/.style={
+            align=center,
+            font=\small
+        }
+    ]
+
+    \draw[timeline] (0,0) -- (11,0);
+   
+
+    \node[event] at (0.5,0)  (ant) {};
+    \node[event] at (4,0)    (xix) {};
+    \node[event] at (7,0)    (gf)  {};
+    \node[event] at (10.5,0) (net) {};
+
+    \node[label] at (0.5,0.8)  {Antiquité};
+    \node[label] at (0.5,-0.8) {Premiers\\documents d'État : \\tablettes d'argile};
+
+    \node[label] at (4,0.8)  {XIX\textsuperscript{e}--XX\textsuperscript{e} s.};
+    \node[label] at (4,-0.8) {Presse, radio,\\conflits mondiaux};
+
+    \node[label] at (7,0.8)  {Guerre froide};
+    \node[label] at (7,-0.8) {Structuration du\\renseignement ouvert};
+
+    \node[label] at (10.5,0.8)  {Internet et\\réseaux sociaux};
+    \node[label] at (10.5,-0.8) {Explosion des\\sources OSINT : \\ OSINT Citoyen};
+    
+\end{tikzpicture}
+
+\end{frame}
+    
+
+\section{Les grandes étapes d'une démarche OSINT}
+
+\subsection{Différentes sources d'informations}
+\begin{frame}{Différentes sources d'informations}
+    \begin{itemize}
+        \item \textbf{Médias traditionnels} : journaux imprimés, magazines, radios, TV
+        \item  \textbf{Internet} : sites web, blogs, forums, groupes de discussion, réseaux sociaux
+        \item \textbf{Données gouvernementales publiques} : rapports, budgets, auditions, conférences de presse
+        \item \textbf{Publications professionnelles et académiques} : revues scientifiques, thèses, documents publics
+        \item \textbf{Données économiques, industrielles et géospatiales} : imagerie satellite, évaluations
+financières, bases de données
+        \item  \textbf{Documents techniques} : brevets, document de travail, documents commerciaux
+    \end{itemize}
+\end{frame}
+
+\subsection{Cycle d'exploitation de l'information}
+\begin{frame}{Cycle d'exploitation de l'information}
+    \begin{enumerate}
+        \item \textbf{Planification} : définir objectifs, besoins, sources pertinentes
+        \item \textbf{Collecte} : récupération informations via différents outils et méthodes
+        \item \textbf{Vérification} : évaluer fiabilité et pertinence des données collectées
+        \item \textbf{Analyse} : croiser, structurer, interpréter les informations
+        \item \textbf{Diffusion} : partager résultats de manière claire et pertinente
+    \end{enumerate}
+\end{frame}
+
+\subsection{Cadre juridique}
+\begin{frame}{Cadre juridique}
+    \begin{itemize}
+        \item L'OSINT est \textbf{légal} tant que : 
+            \begin{itemize}
+                \item données collectées sur des sources ouvertes
+                \item respect de la loi
+            \end{itemize}
+        \item \textbf{Attention} : ce n'est pas parce qu'une donnée personelle est publique qu'on peut la réutiliser n'importe comment
+        \item Article 223-1-1 du Code pénal : protection vie privée
+            \begin{itemize}
+                \item \textbf{3 ans} d"emprisonnement
+                \item \textbf{45 000 euros} d'amende
+            \end{itemize}
+        \item Importance d'un usage \textbf{étique} et \textbf{controllé}
+    \end{itemize}
+\end{frame}
+
+\section{Outils et informatique}
+
+\subsection{Exemples d'outils}
+\begin{frame}{Exemples d'outils}
+    \begin{itemize}
+    \item \textbf{Emails} : 
+    \begin{itemize}
+    \item Epieos : recherche inversée d'email
+    \item Have I Been Pwned : vérifie si adresse email dans fuite de données
+    \end{itemize}
+    \item \textbf{Cartes}
+    \begin{itemize}
+    \item CartoTchoo : carte ferroviaire française
+    \item FlightRadar24 : carte aéronautique mondiale
+    \item MarineTraffic : carte maritime mondiale
+    \end{itemize}
+    \item \textbf{Vidéos en direct} : ViewSurf
+    \item \textbf{Images} : PimEyes, Forensically : outils d'analyse d'images
+    \item \textbf{Sécurité} : FakenameGenerator, ThisPersonDoesNotExist : création de fausses identités
+
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Exemples avec FlightRadar24}
+
+\begin{figure}
+    \begin{minipage}{0.85\linewidth}
+        \centerline{\includegraphics[width=\linewidth]{images/flightRadar.jpg}}
+    \end{minipage}
+    \begin{minipage}{0.04\linewidth}
+        \centering
+        \rotatebox{90}{\tiny\itshape Source : FlightRadar24}
+    \end{minipage}
+    \caption{Capture du trafic aérien durant le conflit Israël-Iran en 2025}
+\end{figure}
+
+\end{frame}
+
+
+\subsection{Lien avec l'informatique}
+\begin{frame}{Lien avec l'informatique}
+    \begin{itemize}
+        \item Usage des \textbf{langages de programmation} (Python, etc) : 
+        \begin{itemize}
+            \item Automatisation des tâches
+            \item Analyser des données
+        \end{itemize}
+        \item Intérêt : 
+        \begin{itemize}
+            \item Gain de temps
+            \item plus efficace sur un gros volume de données
+            \item répéter facilement des actions
+        \end{itemize}
+    \end{itemize}
+\end{frame}
+
+\section{Applications concrètes}
+
+\subsection{Branches spécialisées}
+\begin{frame}{Branches spécialisées}
+    \begin{itemize}
+        \item \textbf{SOCMINT} (Social Media Intelligence)  : Réseaux sociaux
+        \item \textbf{WEBINT} (Web Intelligence) : Exploration de données sur le web
+        \item \textbf{GEOINT} (Geospatial Intelligence) : Analyse géographiques et satellites
+        \item \textbf{IMINT} (Imagery Intelligence) : Images et  de vidéos
+        \item \textbf{CYBINT} (Cyber Intelligence) : Dark web
+    \end{itemize}
+\end{frame}
+
+\subsection{Domaines}
+\begin{frame}{Domaines}
+    \begin{itemize}
+        \item \textbf{Journalisme} :
+            \begin{itemize}
+                \item Vérification d'information
+                \item Enquêtes d'investigation
+            \end{itemize}
+        \item \textbf{Cybersécurité} :
+            \begin{itemize}
+                \item Repérage de fuites de données
+                \item Surveillance de menaces
+                \item Préparation de la défense
+            \end{itemize}
+        \item \textbf{Economie} :
+            \begin{itemize}
+                \item Surveillance concurence, suivi du marché
+            \end{itemize}
+        \item \textbf{Services publics} :
+            \begin{itemize}
+                \item Prévention des risques (radicalisation, attentats)
+                \item Suivi d'événements ou de crises
+            \end{itemize}
+    \end{itemize}
+
+\end{frame}
+
+\section{Parcours universitaires}
+\begin{frame}{Parcours universitaires}
+
+    \begin{itemize}
+        \item \textbf{MIAGE} :
+            \begin{itemize}
+                \item Gestion des systèmes d'informations
+                \item Analyse de données
+            \end{itemize}
+        \item \textbf{ASR} :
+            \begin{itemize}
+                \item Maitrise technique des systèmes et réseaux
+                \item Compétences en sécurité
+            \end{itemize}
+        \item \textbf{CILS} :
+            \begin{itemize}
+                \item Conception d'algorithmes
+                \item Fortes compétences en programmation
+                \item Complémentarité avec l'OSINT orienté IA
+            \end{itemize}
+    \end{itemize}
+    
+\end{frame}
+
+\section{Conclusion}    
+\begin{frame}{Conclusion}
+  \begin{itemize}
+      \item Compétence \textbf{clé} au croisement de l'informatique, gestion et analyse
+      \item Chaque activité en ligne laisse une \textbf{empreinte numérique} exploitable
+      \item L'arrivée de l'\textbf{intelligence artificielle} va renforcer :
+        \begin{itemize}
+            \item l'automatisation de la collecte
+            \item la détection et l'analyse intelligente
+            \item permettre à n'importe quel citoyen d'accéder plus facilement à ses données
+        \end{itemize}
+  \end{itemize}
+ 
+\end{frame}
+
+\begin{frame}{Des questions ?}
+
+\begin{figure}
+    \begin{minipage}{0.85\linewidth}
+        \centerline{\includegraphics[width=\linewidth]{images/eye.png}}
+    \end{minipage}
+    \begin{minipage}{0.04\linewidth}
+        \centering
+        \rotatebox{90}{\tiny\itshape Source : Webopedia}
+    \end{minipage}
+\end{figure}
+    
+\end{frame}
 
 \end{document}
+
