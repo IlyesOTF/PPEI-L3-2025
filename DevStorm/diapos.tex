@@ -1,28 +1,401 @@
 \documentclass[aspectratio=169]{beamer}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\usepackage[french]{babel}
+\usepackage{xcolor}   
 \usepackage{graphicx}
+\usepackage{ifthen}
+\usepackage{hyperref}
+\usepackage{tikz}
+\usepackage{fontspec}
 
-%%
-%%
+\usetheme[numbering=none]{metropolis}
 
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+% Définition des couleurs avant de les utiliser
+\definecolor{paperbg}{RGB}{245,250,255}     
+\definecolor{accentblock}{RGB}{0,95,115}    
+\definecolor{warmred}{RGB}{227,66,52}
+\definecolor{warmyellow}{RGB}{255,210,105}
+
+\setsansfont{Fira Sans}
+\setmonofont{Fira Mono}
+\usefonttheme{professionalfonts}
+
+% Couleurs du thème
+\setbeamercolor{normal text}{fg=black,bg=white}
+\setbeamercolor{frametitle}{bg=accentblock,fg=white}
+\setbeamercolor{title}{fg=warmred}
+\setbeamercolor{progress bar in head/foot}{fg=warmred,bg=warmyellow}
+\setbeamercolor{structure}{fg=warmred}
+\setbeamercolor{section in toc}{fg=accentblock}
+\setbeamercolor{subsection in toc}{fg=warmred}
+\setbeamercolor{item}{fg=accentblock}
+
+% Police des titres
+\setbeamerfont{title}{family=\sffamily,series=\bfseries,size=\fontsize{14}{20}}
+\setbeamerfont{subtitle}{family=\sffamily,series=\mdseries,size=\large}
+\setbeamerfont{frametitle}{family=\sffamily,series=\bfseries,size=\fontsize{12}{20}}
+
+% Pas de entête par défaut au début
+\setbeamertemplate{footline}{}
+\setbeamertemplate{headline}{}
+% Infos de la présentation
+\title{L'IA dans la détection du cancer}
+\subtitle{Apports, limites et enjeux}
+\author{
+  Yahmi Katia \\
+  Idjourdikan Ania \\
+  Ghelani Samir \\
+  Farez Melissa \\
+  Hamoum Maria    
+}
+\institute{
+  Groupe DevStorm \\
+  Université d'Évry -- Paris-Saclay
+}
+\date{24 novembre 2025}
+
+
+<<<<<<< HEAD
+% Infos de la présentation
+\title{L'IA dans la détection du cancer}
+\subtitle{Apports, limites et enjeux}
+\author{
+  Yahmi Katia \\
+  Idjourdikan Ania \\
+  Ghelani Samir \\
+  Farez Melissa \\
+} 
+\institute{
+  Groupe DevStorm \\
+  Université d'Évry -- Paris-Saclay
+}
+\date{24 novembre 2025}
+
+% Logo sur la page de titre
+\titlegraphic{%
+  \vspace{0.5cm}
+  \includegraphics[width=2.5cm]{images/logo.png}
+}
+=======
+>>>>>>> e608fde ( ajoute du la toirième contribution)
 
 \begin{document}
 
-%%
-%%
 
-\begin{frame}
-  \titlepage
+
+% Numérotation des sections dans le sommaire
+\setbeamertemplate{section in toc}[sections numbered]
+
+% Page d'acceuil 
+\begin{frame}[plain]
+  \setbeamercolor{background canvas}{bg=paperbg}
+
+  \begin{columns}[c]
+
+  % ImageO
+    \column{0.43\textwidth}
+      \IfFileExists{images/image0.png}{
+        \includegraphics[width=\linewidth]{images/image0.png}
+      }{
+        \centering\itshape (Ajouter images/image0.png)
+      }
+
+    %Informations
+    \column{0.57\textwidth}
+      \vspace{0.5cm}
+
+      {\color{accentblock}\sffamily\bfseries\LARGE
+        L'IA dans la détection du cancer
+      }\\[0.3cm]
+
+      {\sffamily\large Apports, limites et enjeux}\\[1cm]
+
+      {\sffamily\small
+        \textbf{Groupe DevStorm}\\[0.2cm]
+        Yahmi Katia\\
+        Idjourdikan Ania\\
+        Ghelani Samir\\
+        Farez Melissa\\
+	Maria Hamoum \\[0.6cm]
+        Université d'Évry -- Paris-Saclay\\
+        24 novembre 2025
+      }
+
+  \end{columns}
+
 \end{frame}
 
-%%
-%%
+
+
+% Numéroter les pages 
+\setbeamertemplate{footline}[frame number]
+
+% Plan
+\begin{frame}{Plan}
+  \tableofcontents
+\end{frame}
+
+
+% Contexte général
+\section{Introduction}
+\begin{frame}{Pourquoi est-ce important ? }
+  \begin{itemize}
+    \item Le cancer est l'une des principales causes de mortalité dans le monde.
+    \item Le diagnostic précoce augmente fortement les chances de survie.
+    \item Les examens d'imagerie (mammographie, scanner, IRM) sont nombreux et complexes.
+    \item L'intelligence artificielle (IA) apporte de nouveaux outils pour aider au dépistage.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Quel est le vrai défi ? }
+  \begin{itemize}
+    \item Comment l'IA peut-elle concrètement aider à détecter le cancer ?
+    \item Permet-elle d'améliorer la précision par rapport aux méthodes classiques ?
+    \item Quels risques : erreurs, biais, dépendance à la machine ?
+    \item Comment encadrer son utilisation pour garantir un usage éthique et sécurisé ?
+  \end{itemize}
+\end{frame}
+
+% Imagerie médicale et IA image2
+\begin{frame}{Imagerie médicale et IA}
+  \begin{figure}
+    \IfFileExists{images/image2.png}{
+      \includegraphics[width=0.8\textwidth]{images/image2.png}
+    }{
+      \centering\itshape (Ajouter images/image2.png pour illustrer l'imagerie médicale)
+    }
+  \end{figure}
+\end{frame}
+
+
+
+% L'IA en santé
+\section{L'IA en santé}
+\begin{frame}{L'IA comme outil médicale}
+
+  \begin{columns}[c]
+    % Colonne texte
+    \column{0.55\textwidth}
+      \begin{itemize}
+        \item L'IA utilise des algorithmes qui apprennent à partir de grandes bases de données.
+        \item En santé, elle analyse des images, des comptes rendus, des données cliniques, etc.
+        \item Son rôle principal est d'\textbf{assister} le personnel médical, pas de le remplacer.
+        \item Elle est déjà testée dans des services de radiologie et d'oncologie.
+      \end{itemize}
+
+    % Colonne image
+    \column{0.4\textwidth}
+      \IfFileExists{images/image4.jpeg}{
+        \includegraphics[width=\linewidth]{images/image4.jpeg}
+      }{
+        \centering\itshape (Ajouter images/image4.jpeg)
+      }
+  \end{columns}
+\end{frame}
+
+
+% Applications en imagerie : sein = image5, poumon = image3, cerveau = image6
+\begin{frame}{Applications en imagerie médicale}
+  \begin{tabular}{p{0.58\textwidth}p{0.35\textwidth}}
+    \textbf{Cancer du sein} : analyse automatique des mammographies. &
+    \IfFileExists{images/image5.jpg}{
+      \includegraphics[width=\linewidth]{images/image5.jpg}
+    }{
+      \itshape (image5 : cancer du sein)
+    } \\
+    \\
+    \textbf{Cancer du poumon} : détection de nodules sur les scanners thoraciques. &
+    \IfFileExists{images/image3.jpg}{
+      \includegraphics[width=\linewidth]{images/image3.jpg}
+    }{
+      \itshape (image3 : cancer du poumon)
+    } \\
+    \\
+    \textbf{Tumeurs cérébrales} : segmentation des lésions sur IRM. &
+    \IfFileExists{images/image6.jpg}{
+      \includegraphics[width=\linewidth]{images/image6.jpg}
+    }{
+      \itshape (image6 : tumeur cérébrale)
+    } \\
+  \end{tabular}
+
+  \vspace{0.4cm}
+  \begin{itemize}
+    \item Suivi de l'évolution d'une tumeur avant et après traitement.
+  \end{itemize}
+\end{frame}
+
+
+
+% Apports de l'IA
+\section{Apports de l'IA}
+\begin{frame}[plain]
+  \setbeamercolor{background canvas}{bg=paperbg}
+  \begin{columns}[c]
+    \column{0.55\textwidth}
+      \vspace{0.5cm}
+      {\sffamily\bfseries\large Ce que l'IA apporte à la détection du cancer... }
+    \column{0.4\textwidth}
+      \IfFileExists{images/image7.jpg}{
+        \includegraphics[width=\linewidth]{images/image7.jpg}
+      }{
+        \centering\itshape (Ajouter images/image7.jpg)
+      }
+  \end{columns}
+\end{frame}
+\begin{frame}{Apports pour le diagnostic}
+  \begin{itemize}
+    \item \textbf{Sensibilité améliorée} : moins de cancers non détectés.
+    \item \textbf{Spécificité améliorée} : moins de faux positifs.
+    \item Capacité à repérer des signaux faibles difficilement visibles à l'œil nu.
+    \item Détection plus précoce de certaines tumeurs, donc traitements plus efficaces.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Apports pour les professionnels de santé}
+  \begin{itemize}
+    \item Gain de temps sur l'analyse de grandes séries d'images.
+    \item Outil de \textbf{deuxième avis} : confirmation ou remise en question d'un diagnostic.
+    \item Aide à la priorisation des dossiers les plus urgents.
+    \item Réduction de la fatigue visuelle et du risque d'oubli lié à la charge de travail.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Impact pour les patients}
+  \begin{itemize}
+    \item Accès à un diagnostic de meilleure qualité, y compris dans des hôpitaux moins spécialisés.
+    \item Réduction des délais d'attente pour obtenir les résultats.
+    \item Diminution du stress lié au risque d'erreur de diagnostic.
+    \item Vers une médecine plus personnalisée en fonction du profil de chaque patient.
+  \end{itemize}
+\end{frame}
+
+
+% Limites de l'IA
+\section{Limites de l'IA}
+\begin{frame}[plain]
+  \setbeamercolor{background canvas}{bg=paperbg}
+  \begin{columns}[c]
+    \column{0.55\textwidth}
+      \vspace{0.5cm}
+      {\sffamily\bfseries\Large Pourquoi ce n'est pas parfait ? }
+    \column{0.4\textwidth}
+      \IfFileExists{images/image8.jpg}{
+        \includegraphics[width=\linewidth]{images/image8.jpg}
+      }{
+        \centering\itshape (Ajouter images/image8.jpg)
+      }
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Limites techniques}
+  \begin{itemize}
+    \item Forte dépendance à la qualité et à la quantité des données utilisées pour l'entraînement.
+    \item Risque de \textbf{surapprentissage} : modèle trop adapté à une base de données précise.
+    \item Difficulté à généraliser un modèle d'un hôpital à un autre.
+    \item Sensibilité aux défauts d'image : bruit, artefacts, erreurs d'acquisition.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Limites liées aux modèles}
+  \begin{itemize}
+    \item Modèles souvent perçus comme des \og boîtes noires \fg{} : on ne comprend pas toujours leurs décisions.
+    \item Manque d'explicabilité pour les médecins et pour les patients.
+    \item Risque de surconfiance dans la machine ou, au contraire, de rejet total.
+    \item Difficulté à intégrer ces outils dans les pratiques de soin existantes.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Risques organisationnels}
+  \begin{itemize}
+    \item Coût d'installation et de maintenance de ces solutions.
+    \item Besoin de former les équipes médicales à ces nouveaux outils.
+    \item Dépendance à des entreprises privées fournissant les algorithmes.
+    \item Que faire en cas de panne ou de désaccord entre l'IA et le médecin ?
+  \end{itemize}
+\end{frame}
+
+
+% Enjeux éthiques et juridiques
+\section{Enjeux éthiques et juridiques}
+\begin{frame}[plain]
+  \setbeamercolor{background canvas}{bg=paperbg}
+  \begin{columns}[c]
+    \column{0.6\textwidth}
+      \vspace{0.5cm}
+      {\sffamily\bfseries\Large A qui revient la décision ?  }
+    \column{0.35\textwidth}
+      \IfFileExists{images/image9.jpg}{
+        \includegraphics[width=\linewidth]{images/image9.jpg}
+      }{
+        \centering\itshape (Ajouter images/image9.jpg)
+      }
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Enjeux éthiques}
+  \begin{itemize}
+    \item Respect de la dignité et de l'autonomie du patient.
+    \item L'IA doit rester un outil d'aide : la décision finale revient au médecin.
+    \item Biais possibles : certains groupes de patients peuvent être moins bien détectés.
+    \item Nécessité de garder un vrai dialogue humain médecin--patient.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Protection des données de santé}
+  \begin{itemize}
+    \item Les données de santé sont particulièrement sensibles.
+    \item Importance de l'anonymisation ou pseudonymisation des données d'entraînement.
+    \item Respect du cadre légal, par exemple le RGPD en Europe.
+    \item Informer clairement les patients lorsque leurs données sont utilisées.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Responsabilité et confiance}
+  \begin{itemize}
+    \item Qui est responsable en cas de diagnostic erroné assisté par IA ?
+    \item Besoin de traçabilité : garder une trace des décisions et des recommandations de l'IA.
+    \item Transparence sur le rôle exact de l'IA dans la prise de décision.
+    \item Construire progressivement la confiance des patients et des soignants.
+  \end{itemize}
+\end{frame}
+
+
+% Conclusion et perspectives
+\section{Conclusion et perspectives}
+\begin{frame}[plain]
+  \setbeamercolor{background canvas}{bg=paperbg}
+  \centering
+  {\sffamily\bfseries\Large Ce qu'il faut retenir...}\\[0.8cm]
+  \IfFileExists{images/image10.jpg}{
+    \includegraphics[width=0.7\textwidth]{images/image10.jpg}
+  }{
+    \itshape (Ajouter images/image10.jpg pour la conclusion)
+  }
+\end{frame}
+
+\begin{frame}{Conclusion}
+  \begin{itemize}
+    \item L'IA est un outil prometteur pour la détection du cancer, surtout en imagerie.
+    \item Elle peut améliorer la qualité et la rapidité du diagnostic, sans remplacer le médecin.
+    \item Ses limites techniques, organisationnelles et éthiques imposent un usage encadré.
+    \item L'objectif est de trouver un équilibre entre innovation technologique et sécurité des patients.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Perspectives}
+  \begin{itemize}
+    \item Développement de modèles plus explicables et plus transparents.
+    \item Meilleure évaluation et standardisation des algorithmes d'IA en santé.
+    \item Intégration progressive de ces outils dans la pratique clinique quotidienne.
+    \item Collaboration renforcée entre médecins, ingénieurs, chercheurs et juristes.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}
+  \centering
+ {\LARGE \textbf{Merci pour votre attention}} \\[0.8cm]
+ {\large Des Questions ?}
+\end{frame}
 
 \end{document}
