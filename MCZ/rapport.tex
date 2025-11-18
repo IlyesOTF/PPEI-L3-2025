@@ -1,42 +1,199 @@
-\documentclass[a4paper,11pt]{article}
+\documentclass[12pt,a4paper]{article}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+% Encodage et langue
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
 
-%%
-%%
+% Mise en page
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{fancyhdr}
 
-\title{Titre du rapport}
-\author{Nom du groupe: liste de ses membres}
-\date{Année universitaire}
+% Graphiques et tableaux
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+
+% Mathématiques
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+% Code source (pour l'informatique)
+\usepackage{listings}
+\usepackage{xcolor}
+
+% Bibliographie moderne
+\usepackage[style=numeric,sorting=none,backend=biber]{biblatex}
+\addbibresource{refference.bib}
+
+% Liens et références
+\usepackage{hyperref}
+\usepackage[french]{cleveref}
+
+% Configuration
+\geometry{margin=2.5cm}
+\onehalfspacing
+
+% Style du code
+\lstset{
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{blue},
+    commentstyle=\color{gray},
+    stringstyle=\color{red},
+    numbers=left,
+    numberstyle=\tiny,
+    breaklines=true,
+    frame=single
+}
+
+% Configuration hyperref
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=cyan,
+    citecolor=green,
+    pdftitle={Titre du Rapport},
+    pdfauthor={Votre Nom}
+}
+
+% En-têtes et pieds de page
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\leftmark}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
 
 \begin{document}
 
-\maketitle
+% ===============================
+% PAGE DE GARDE PERSONNALISÉE
+% ===============================
+\begin{titlepage}
+    \centering
+    
+    % Assurez-vous que ce fichier existe !
+    \includegraphics[width=10cm]{logo_universite.png}
+    
+    \vspace{1cm}
+    
+    {\Huge\bfseries Titre du Rapport\par}
+    
+    \vspace{1cm}
+    
+    {\Large Sous-titre du projet\par}
+    
+    \vspace{2cm}
+    
+    \textbf{\Large Réalisé par :}\par
+    \vspace{0.5cm}
+    CHAABANE Mohamed-Mazen\par
+    El HARRAK Ahmed\par
+    MOHAMED Chanfi\par
+    ZOUHIR Zakarya\par
+    
+    \vspace{1.5cm}
+    
+    \textbf{\Large Encadré par :}\par
+    \vspace{0.5cm}
+    Franck Pommereau\par
+    
+    \vfill
+    
+    {\large Année universitaire 2025-2026\par}
+    
+\end{titlepage}
 
-\begin{abstract}
-  Résumé du rapport.
-\end{abstract}
+\pagenumbering{roman}
 
-%%
-%%
+% ===============================
+% TABLE DES MATIÈRES
+% ===============================
+\tableofcontents
+\newpage
 
+\pagenumbering{arabic}
+
+% ===============================
+% INTRODUCTION
+% ===============================
 \section{Introduction}
+\addcontentsline{toc}{section}{Introduction}
 
-%%
-%%
+Aujourd'hui, les réseaux sociaux font partie intégrante de notre quotidien. Ils nous permettent de rester connectés, de partager des moments, et d'accéder rapidement à l'information. Mais derrière cette apparente convivialité se cachent des mécanismes très précis destinés à capter notre attention et à influencer nos comportements. Comprendre ces mécanismes est essentiel pour mesurer leur impact sur notre temps, notre concentration et notre bien-être. Nous verrons donc comment fonctionnent les algorithmes, comment le format du contenu maximise notre engagement, et enfin quels sont les enjeux et limites de cette influence sur notre vie quotidienne.
 
-% d'autres sections
+% ===============================
+% PARTIE I
+% ===============================
+\section{Comment fonctionne l'attention humaine ?}
 
-%%
-%%
+\subsection{Effet dopamine}
 
+L'attention humaine repose sur des mécanismes cognitifs et émotionnels complexes, qui déterminent ce qui retient ou non notre intérêt. Parmi eux, la dopamine joue un rôle central. Cette substance chimique, souvent appelée "molécule du plaisir", est libérée par le cerveau lorsqu'on anticipe ou reçoit une récompense. Elle crée un sentiment de satisfaction et nous pousse à reproduire le comportement qui l'a provoquée.
+
+Sur les réseaux sociaux, ce système est continuellement sollicité : chaque "like", commentaire ou notification active une petite décharge de dopamine. L'utilisateur ressent alors une brève gratification, ce qui le pousse à revenir encore et encore sur la plateforme. C'est un cycle de récompense immédiate, comparable à celui qu'on retrouve dans certains comportements addictifs. Les réseaux exploitent donc ce mécanisme naturel pour capter et maintenir notre attention, en jouant sur notre besoin de reconnaissance et de stimulation constante.
+
+\subsection{Des usages intégrés à notre routine}
+
+À force d'expositions répétées, l'utilisation des réseaux sociaux s'est profondément ancrée dans nos habitudes quotidiennes. Le geste de consulter son téléphone est devenu presque automatique : au réveil, dans les transports, avant de dormir… Ces micro-moments traduisent l'intégration des réseaux dans notre rythme de vie.
+Les plateformes favorisent cette habitude par la simplicité d'accès, la présence permanente de nouvelles informations et la personnalisation du contenu. Petit à petit, elles s'immiscent dans nos routines sans que nous en ayons pleinement conscience.
+Ainsi, l'attention humaine est non seulement captée par des stimuli instantanés, mais aussi conditionnée par la répétition. L'habitude d'être constamment connecté réduit notre capacité à rester concentré sur une seule tâche et transforme notre rapport au temps et à la disponibilité mentale.
+
+
+% ===============================
+% PARTIE II
+% ===============================
+\section{Les mécanismes des réseaux sociaux}
+
+\subsection{Comment fonctionnent les recommandations}
+
+Les réseaux sociaux reposent sur des algorithmes de recommandation conçus pour maximiser le temps passé sur la plateforme. Ces algorithmes analysent en continu nos comportements : le temps passé sur un post, les likes, les partages, les recherches, ou encore les comptes que nous suivons. Grâce à ces données, le système détermine ce qui retient le plus notre attention et adapte le contenu affiché pour que chaque utilisateur voie ce qui le captive le plus.
+L'objectif est simple : maintenir l'utilisateur actif le plus longtemps possible. Plus il reste, plus il voit de publicités, et plus la plateforme génère de revenus. Derrière cette logique se cache une stratégie d'optimisation de l'engagement : les contenus susceptibles de susciter une réaction émotionnelle (surprise, colère, rire, admiration) sont privilégiés, car ils encouragent les partages et les commentaires.
+Ainsi, les algorithmes ne cherchent pas à informer, mais à retenir. Ils exploitent notre curiosité, notre besoin de validation et notre goût pour la nouveauté.
+
+\subsection{Le format du contenu}
+
+
+Les plateformes ont aussi adapté le format des contenus pour correspondre aux capacités limitées de notre attention. Aujourd'hui, les vidéos courtes, les images percutantes et les titres accrocheurs dominent. Les formats comme les Reels, TikToks ou Shorts offrent une consommation rapide, immédiate et sans effort.
+Ce choix n'est pas anodin : les études montrent que l'attention moyenne d'un utilisateur en ligne ne dépasse que quelques secondes. Les plateformes ont donc créé des environnements où chaque contenu est conçu pour stimuler rapidement nos sens et déclencher une réaction instantanée.
+De plus, le scroll infini supprime toute fin naturelle à l'expérience. Il devient facile de passer d'une vidéo à une autre sans pause, ce qui prolonge la session d'utilisation. L'alternance constante entre contenus drôles, émouvants ou surprenants maintient un niveau d'excitation cérébrale élevé, proche de celui observé dans les comportements addictifs.
+Ainsi, le format même du contenu devient un outil d'optimisation de l'attention, calibré pour s'accorder à nos réflexes les plus rapides.
+
+\newpage
+
+% ===============================
+% PARTIE III
+% ===============================
+\section{Les enjeux et les limites}
+
+
+\subsection{Santé mentale et bien-être}
+
+L'usage excessif des réseaux sociaux n'est pas sans conséquence sur la santé mentale. La recherche constante de validation peut conduire à une dépendance psychologique, où l'estime de soi dépend du regard des autres. Les comparaisons sociales permanentes peuvent également générer frustration, anxiété ou sentiment d'insuffisance.
+De plus, l'attention fragmentée et la stimulation continue réduisent notre capacité à rester concentré sur des tâches longues ou complexes. Le cerveau s'habitue à la gratification immédiate, ce qui rend plus difficile l'effort soutenu.
+Les notifications et les flux infinis entraînent aussi une forme de fatigue cognitive : notre esprit reste en alerte, même sans urgence réelle. À long terme, cela peut perturber le sommeil, la mémoire et la régulation émotionnelle.
+Ainsi, si les réseaux sociaux nourrissent le lien et la créativité, ils exposent aussi à une fragilisation du bien‑être mental.
+
+\subsection{Entre liberté et manipulation}
+
+Les réseaux sociaux reposent sur un paradoxe : ils donnent à chacun la liberté de s'exprimer, mais utilisent des systèmes qui orientent discrètement nos comportements. En contrôlant ce que nous voyons et à quelle fréquence, les algorithmes influencent nos opinions, nos émotions et nos choix, parfois sans que nous en ayons conscience.
+Cette influence invisible soulève des questions éthiques majeures : où s'arrête la liberté de l'utilisateur, et où commence la manipulation ?
+Certaines plateformes affirment vouloir "améliorer l'expérience", mais leurs intérêts économiques reposent avant tout sur l'attention captée. Ce modèle, appelé "économie de l'attention", transforme chaque clic en une ressource monétisable.
+Face à cela, la responsabilité des entreprises et des utilisateurs devient un enjeu crucial : il s'agit de trouver un équilibre entre technologie et autonomie, entre connectivité et maîtrise de soi.
+
+\newpage
+
+% ===============================
+% CONCLUSION
+% ===============================
 \section{Conclusion}
+\addcontentsline{toc}{section}{Conclusion}
+\markboth{Conclusion}{}
 
-%%
-%%
+Les réseaux sociaux sont devenus des outils puissants, capables de retenir notre attention grâce à des algorithmes sophistiqués et à des formats conçus pour stimuler nos sens. Cette capacité à capter notre regard a des avantages, comme la facilitation des échanges et l'accès à l'information, mais elle comporte aussi des risques : dépendance, fatigue mentale et manipulation subtile de nos choix. Être conscient de ces mécanismes permet de mieux gérer notre usage et de retrouver un équilibre entre vie en ligne et bien-être personnel.
 
-\bibliographystyle{plain}
-\bibliography{rapport}
+\newpage
+\printbibliography
 
 \end{document}

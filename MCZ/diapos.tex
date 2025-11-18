@@ -1,28 +1,307 @@
-\documentclass[aspectratio=169]{beamer}
+\documentclass[10pt, aspectratio=169]{beamer}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+% Thème moderne
+\usetheme{metropolis}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
 \usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{booktabs}
+\usepackage{fontawesome5}
 
-%%
-%%
+% Librairies TikZ
+\usetikzlibrary{shapes, arrows.meta, positioning, shadows, calc}
 
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+% Palette de couleurs
+\definecolor{electric}{RGB}{0, 55, 110}
+\definecolor{vibrant}{RGB}{255, 64, 129}
+\definecolor{neon}{RGB}{0, 230, 118}
+\definecolor{deep}{RGB}{18, 18, 18}
+\definecolor{subtle}{RGB}{250, 250, 250}
+
+% Configuration des couleurs
+\setbeamercolor{frametitle}{bg=electric, fg=white}
+\setbeamercolor{progress bar}{fg=vibrant, bg=subtle}
+\setbeamercolor{alerted text}{fg=vibrant}
+\setbeamercolor{block title}{bg=electric!90, fg=white}
+\setbeamercolor{block body}{bg=electric!10}
+
+% Options Metropolis
+\metroset{
+  progressbar=frametitle,
+  numbering=fraction,
+  block=fill,
+  sectionpage=none
+}
+
+% PAS de transparence - tout le contenu visible directement
+% (ligne commentée ou supprimée)
+% \setbeamercovered{transparent=15}
+
+% Afficher les numéros de section dans le sommaire
+\setbeamertemplate{section in toc}[sections numbered]
+
+% Info présentation
+\title{Comment les réseaux sociaux stimulent et maintiennent notre attention ?}
+\subtitle{Analyse d'un algorithme de recommandations}
+\author{CHAABANE Mohamed-Mazen\\El HARAK Ahmed\\MOHAMED Chanfi\\ZOUHIR Zakarya}
+\institute{Université d'Évry, Paris-Saclay}
 
 \begin{document}
 
-%%
-%%
-
-\begin{frame}
+% ====================
+% 1. PAGE DE GARDE
+% ====================
+\begin{frame}[plain]
   \titlepage
 \end{frame}
 
-%%
-%%
+% ====================
+% 2. SOMMAIRE GLOBAL
+% ====================
+\section{Sommaire}
+\begin{frame}{Sommaire}
+  {\color{electric}\rule{\textwidth}{1pt}}
+  {\Large\bfseries
+  \begingroup
+  \linespread{0.8}\selectfont
+  \tableofcontents[
+    sectionstyle=show,
+    subsectionstyle=hide
+  ]
+  \endgroup
+  }
+\end{frame}
+\setcounter{section}{0}
+
+% ====================
+% 3. INTRODUCTION - TOUT SUR UNE PAGE
+% ====================
+\section{Introduction}
+
+\begin{frame}{Introduction}
+  {\color{electric}\rule{\textwidth}{1pt}}
+
+  Dans cette présentation, nous allons analyser comment les réseaux sociaux
+  parviennent à capter puis à maintenir notre attention au quotidien.
+
+  \vspace{0.4cm}
+
+  Nous verrons d'abord comment fonctionne notre attention et quels mécanismes
+  psychologiques entrent en jeu lorsque nous utilisons ces plateformes.
+
+  \vspace{0.4cm}
+
+  Nous étudierons ensuite les algorithmes de recommandation et les choix de
+  design qui structurent notre expérience, avant de discuter des enjeux et
+  des limites de ces systèmes.
+\end{frame}
+
+% ====================
+% SOMMAIRE AVANT CHAQUE PARTIE (SAUF INTRO)
+% ====================
+\AtBeginSection[]{
+  \ifnum\value{section}>1
+    \begin{frame}{Partie \thesection{} : \insertsection}
+      {\color{electric}\rule{\textwidth}{1pt}}
+      {\Large\bfseries
+      \tableofcontents[
+        currentsection,
+        sectionstyle=show/shaded
+      ]
+      }
+    \end{frame}
+  \fi
+}
+
+% ====================
+% 4. PARTIE 2 - TOUT SUR UNE PAGE
+% ====================
+\section{Comment fonctionne l'attention humaine}
+
+\begin{frame}{L'effet dopamine}
+  {\color{electric}\rule{\textwidth}{1pt}}
+  \begin{columns}[c]
+    \column{0.55\textwidth}
+      \begin{block}{Mécanisme neurologique}
+        La dopamine est un neurotransmetteur essentiel au système de récompense
+        du cerveau, générant plaisir et satisfaction lors d'actions positives.
+      \end{block}
+
+      \vspace{0.6cm}
+          
+      \begin{block}{Activation par les réseaux sociaux}
+        Chaque like, commentaire ou notification déclenche une libération de dopamine,
+        créant une association positive avec l'utilisation de la plateforme.
+      \end{block}
+
+    
+    \column{0.40\textwidth}
+      \begin{center}
+        \includegraphics[width=\textwidth]{dopamine-chemical-structure.jpg}
+        \scriptsize\href{https://www.medicalnewstoday.com/articles/321372}{Source : medicalnewstoday.com}
+      \end{center}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Des usages intégrés à notre routine}
+  {\color{electric}\rule{\textwidth}{1pt}}
+  \begin{columns}[c]
+    \column{0.55\textwidth}
+      \begin{block}{Au réveil}
+        89\% des 18-34 ans consultent leur smartphone dans les 15 premières minutes
+        après le réveil, souvent avant même de se lever.
+
+      \end{block}
+
+      \vspace{0.6cm}
+
+      \begin{block}{Tout au long de la journée}
+        Les temps morts (transports, files d'attente, pauses) sont systématiquement
+        comblés par la consultation des réseaux sociaux.
+      \end{block}
+
+    
+    \column{0.40\textwidth}
+      \begin{center}
+        \includegraphics[width=\textwidth]{routine.jpeg}
+         \scriptsize\href{https://shems-nantes.com/comment-mettre-en-place-de-nouvelles-routines-pour-eviter-lepuisement/}{Source : shems-nantes}
+      \end{center}
+  \end{columns}
+\end{frame}
+
+% ====================
+% 5. PARTIE 3 - TOUT SUR UNE PAGE
+% ====================
+\section{Les mécanismes des réseaux sociaux}
+
+\begin{frame}{Comment fonctionnent les recommandations}
+  {\color{electric}\rule{\textwidth}{1pt}}
+  \begin{columns}[c]
+    \column{0.55\textwidth}
+      \begin{block}{Collecte massive de données}
+        Chaque interaction (like, durée de visionnage, clics, recherches) est enregistrée
+        pour construire un profil comportemental détaillé.
+      \end{block}
+
+      \vspace{0.6cm}
+
+      \begin{block}{Analyse par machine learning}
+        Des algorithmes sophistiqués analysent ces données pour prédire quel contenu
+        maximisera votre engagement et temps d'écran.
+      \end{block}
+
+    
+    \column{0.40\textwidth}
+      \begin{center}
+        \includegraphics[width=\textwidth]{IMAGES_AFP.jpg}
+        \scriptsize\href{https://www.france24.com/fr/europe/20201019-sortez-de-votre-bulle}{Source : france24}
+      \end{center}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Le format du contenu}
+  {\color{electric}\rule{\textwidth}{1pt}}
+  \begin{columns}[c]
+    \column{0.55\textwidth}
+      \begin{block}{Formats courts et addictifs}
+        TikTok, Reels, Shorts : vidéos de 15-60 secondes conçues pour une consommation
+        rapide et répétée, sans effort cognitif.
+      \end{block}
+
+      \vspace{0.6cm}
+
+      \begin{block}{Scroll infini}
+        Absence de fin naturelle : le contenu se charge automatiquement,
+        supprimant tout point d'arrêt et encourageant la navigation prolongée.
+      \end{block}
+
+    
+    \column{0.40\textwidth}
+      \begin{center}
+        \includegraphics[width=\textwidth]{4207283.png}
+        \scriptsize\href{https://www.flaticon.com/fr/icone-gratuite/multi-ecran_4207283}{Source : flaticon}
+      \end{center}
+  \end{columns}
+\end{frame}
+
+% ====================
+% 6. PARTIE 4 - TOUT SUR UNE PAGE
+% ====================
+\section{Les enjeux et les limites}
+
+\begin{frame}{Mental et bien-être}
+  {\color{electric}\rule{\textwidth}{1pt}}
+  \begin{columns}[c]
+    \column{0.55\textwidth}
+      \begin{block}{Impact sur la santé mentale}
+        Comparaison sociale constante, peur de manquer (FOMO), baisse de l'estime de soi :
+        corrélation observée avec anxiété et symptômes dépressifs.
+      \end{block}
+
+      \vspace{0.6cm}
+
+      \begin{block}{Fragmentation de l'attention}
+        Diminution de la capacité de concentration profonde, multitâche permanent,
+        difficulté à maintenir focus sur tâches longues.
+      \end{block}
+
+    
+    \column{0.40\textwidth}
+      \begin{center}
+        \includegraphics[width=\textwidth]{personne-hypnotisee-par-smartphon.jpg}
+        \\ \scriptsize\href{https://www.livi.fr/en-bonne-sante/nomophobie-comment-reconnaitre-l-addiction-au-telephone-portable/}{Source : livi}
+      \end{center}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Entre liberté et manipulation}
+  {\color{electric}\rule{\textwidth}{1pt}}
+  \begin{columns}[]
+    \column{0.55\textwidth}
+      \begin{block}{La bulle de filtre}
+        Personnalisation excessive enfermant l'utilisateur dans ses croyances,
+        limitant l'exposition à la diversité d'opinions et d'informations.
+      \end{block}
+
+      \vspace{0.6cm}
+
+      \begin{block}{Dark patterns et design persuasif}
+        Techniques manipulatoires : notifications infinies, système de streaks,
+        interactions conçues pour créer dépendance plutôt que valeur.
+      \end{block}
+    
+    \column{0.40\textwidth}
+      \begin{center}
+        \includegraphics[width=\textwidth]{bro-thinks-hes-free.png}
+         \\ \scriptsize\href{https://tenor.com/fr/view/bro-thinks-hes-free-gif-4098982558632456680}{Source : tenor}
+      \end{center}
+  \end{columns}
+\end{frame}
+
+% ====================
+% 7. PARTIE 5 - CONCLUSION - TOUT SUR UNE PAGE
+% ====================
+\section{Conclusion}
+
+\begin{frame}{Conclusion}
+  {\color{electric}\rule{\textwidth}{1pt}}
+
+  Les réseaux sociaux combinent mécanismes psychologiques puissants (dopamine, FOMO)
+  et algorithmes sophistiqués pour maximiser notre temps d'attention.
+
+  \vspace{0.4cm}
+
+  Si cette technologie offre connexion et divertissement, elle pose des risques
+  réels pour la santé mentale, la concentration et l'autonomie décisionnelle.
+
+  \vspace{0.4cm}
+
+  L'enjeu est double : développer un usage individuel plus conscient et maîtrisé,
+  et établir collectivement des garde-fous éthiques et réglementaires.
+\end{frame}
 
 \end{document}
