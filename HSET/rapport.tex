@@ -1,12 +1,10 @@
 \documentclass[a4paper,11pt]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern}
-\usepackage{csquotes}
+\usepackage[french]{babel}
 \usepackage{geometry}
 \usepackage{array}
 \usepackage{longtable}
-\usepackage{hyperref}
 \usepackage{graphicx}
 \usepackage{setspace}
 \geometry{margin=1.9cm}
@@ -16,13 +14,14 @@
 
 \title{Rapport sur la Virtualisation}
 \author{HSET : Hettak Hani , Guermour Said , Zekhmi enzo , Galinier Thomas}
+\date{10 novembre 2024}
 \begin{document}
+
+\maketitle
 
 \begin{center}
 \includegraphics[width=0.3\textwidth]{logo.png}
 \end{center}
-
-\maketitle
 
 \begin{abstract}
     La virtualisation est une technologie permettant de créer des environnements informatiques
@@ -257,7 +256,7 @@ Kubernetes est aujourd’hui la colonne vertébrale du cloud moderne.
 
 La virtualisation s’est imposée dans les infrastructures modernes grâce aux nombreux bénéfices qu’elle apporte, aussi bien sur le plan technique que financier. Son adoption massive par les entreprises, les centres de données et les fournisseurs de cloud témoigne de son importance stratégique.
 
-\subsection*{a) Optimisation et Rationalisation des Ressources}
+\subsubsection{Optimisation et Rationalisation des Ressources}
 
 Dans une infrastructure traditionnelle, chaque serveur physique exécute une seule tâche ou un seul service, ce qui conduit à une sous-utilisation des ressources matérielles (CPU, RAM), souvent limitée à seulement 10 à 20 \% de leur capacité.
 
@@ -265,7 +264,7 @@ La virtualisation permet de mutualiser ces ressources en hébergeant plusieurs m
 
 Comme l'expliquent \cite{rosenblum2005vmm}, la virtualisation permet d'exploiter pleinement les capacités matérielles disponibles tout en assurant l'isolation des environnements.
 
-\subsection*{b) Réduction des Coûts (CAPEX \& OPEX)}
+\subsubsection{Réduction des Coûts (CAPEX \& OPEX)}
 
 La virtualisation permet de :
 
@@ -275,9 +274,9 @@ La virtualisation permet de :
 \item Simplifier la maintenance matérielle
 \end{itemize}
 
-Les entreprises peuvent ainsi réaliser des économies pouvant dépasser 40\% sur leurs coûts d’infrastructure.
+Les entreprises peuvent ainsi réaliser des économies pouvant dépasser 40\% sur leurs coûts d'infrastructure.
 
-\subsection*{c) Flexibilité et Scalabilité}
+\subsubsection{Flexibilité et Scalabilité}
 
 Grâce à la virtualisation, il devient possible de créer, cloner, sauvegarder ou supprimer une machine virtuelle en quelques secondes.
 
@@ -291,7 +290,7 @@ Cela facilite :
 
 Ce principe est à la base du cloud computing, où les ressources sont disponibles à la demande.
 
-\subsection*{d) Isolation et Sécurité}
+\subsubsection{Isolation et Sécurité}
 
 Chaque machine virtuelle fonctionne de manière indépendante.
 
@@ -305,7 +304,7 @@ Ainsi :
 
 Selon \cite{silberschatz2018osc}, cette isolation constitue un pilier essentiel de la sécurité des systèmes virtualisés.
 
-\subsection*{e) Haute Disponibilité et Continuité de Service}
+\subsubsection{Haute Disponibilité et Continuité de Service}
 
 La virtualisation permet des fonctionnalités avancées telles que :
 
@@ -317,7 +316,7 @@ La virtualisation permet des fonctionnalités avancées telles que :
 
 Ces fonctionnalités renforcent la résilience des infrastructures informatiques.
 
-\subsection*{f) Standardisation et Automatisation}
+\subsubsection{Standardisation et Automatisation}
 
 La virtualisation facilite :
 
@@ -333,7 +332,7 @@ Ces aspects sont fondamentaux dans les architecture DevOps modernes.
 
 Malgré ses nombreux avantages, la virtualisation présente certaines limites.
 
-\subsection*{a) Surcoût de Performance}
+\subsubsection{Surcoût de Performance}
 
 La virtualisation introduit une couche intermédiaire (l’hyperviseur), ce qui peut créer une perte de performance, notamment :
 
@@ -343,7 +342,7 @@ La virtualisation introduit une couche intermédiaire (l’hyperviseur), ce qui 
 \item Dans les environnements en temps réel
 \end{itemize}
 
-\subsection*{b) Complexité de Gestion}
+\subsubsection{Complexité de Gestion}
 
 Installer et administrer une infrastructure virtualisée nécessite :
 
@@ -353,9 +352,9 @@ Installer et administrer une infrastructure virtualisée nécessite :
 \item Une stratégie de sécurité précise
 \end{itemize}
 
-Plus l’infrastructure est grande, plus la gestion devient complexe.
+Plus l'infrastructure est grande, plus la gestion devient complexe.
 
-\subsection*{c) Dépendance aux Logiciels et Fournisseurs}
+\subsubsection{Dépendance aux Logiciels et Fournisseurs}
 
 Lorsqu’une entreprise adopte une plateforme comme VMware, Hyper-V ou une solution cloud, elle devient dépendante :
 
@@ -438,8 +437,11 @@ Parallèlement, l’IA contribue à l’optimisation des infrastructures virtual
     \item de réguler automatiquement la consommation énergétique,
     \item d’adapter dynamiquement l’allocation des ressources en fonction de la charge.
 \end{itemize}
+
 \subsection{Vers des Infrastructures 100\% Logicielles (SDDC)}
+
 L’évolution naturelle de la virtualisation conduit au concept de \textbf{SDDC} (\textit{Software-Defined Data Center}). Dans ce modèle, les serveurs, le stockage, le réseau et l'orchestration sont entièrement définis et contrôlés par logiciel.
+
 \begin{center}
 \begin{tabular}{|c|c|c|}
 \hline
@@ -457,8 +459,25 @@ Datacenter & SDDC & Infrastructure totalement automatisée \\
 \hline
 \end{tabular}
 \end{center}
+
 Ce type d'architecture permet d'accroître l'agilité, d'accélérer les déploiements et de réduire les coûts opérationnels.
-La virtualisation est aujourd’hui indispensable dans les infrastructures modernes. Elle optimise les ressources, réduit les coûts, améliore la sécurité et constitue la base du cloud computing, des conteneurs et des systèmes distribués.
+
 \newpage
+\section{Conclusion}
+
+La virtualisation est aujourd'hui indispensable dans les infrastructures modernes. Elle optimise les ressources, réduit les coûts, améliore la sécurité et constitue la base du cloud computing, des conteneurs et des systèmes distribués.
+
+Au cours de ce rapport, nous avons exploré l'évolution remarquable de la virtualisation, depuis ses origines dans les années 1960 sur les mainframes IBM jusqu'à son omniprésence dans les infrastructures contemporaines. Cette technologie, initialement conçue pour partager efficacement les ressources des ordinateurs coûteux, s'est transformée en un élément fondamental de l'informatique moderne.
+
+Les avantages de la virtualisation sont considérables : optimisation des ressources matérielles, réduction significative des coûts d'infrastructure (CAPEX et OPEX), flexibilité et scalabilité accrues, ainsi qu'une sécurité renforcée grâce à l'isolation des environnements. Ces bénéfices expliquent son adoption massive par les entreprises de toutes tailles et par les géants du cloud computing comme AWS, Microsoft Azure et Google Cloud Platform.
+
+Cependant, la virtualisation n'est pas sans défis. Le surcoût de performance, la complexité de gestion croissante, et la dépendance aux fournisseurs demeurent des enjeux majeurs à considérer lors de l'implémentation de solutions virtualisées.
+
+L'avenir de la virtualisation s'annonce prometteur avec l'émergence de nouvelles tendances : l'edge computing rapprochant les ressources des utilisateurs, l'IoT bénéficiant de l'isolation et de la sécurité virtualisées, les architectures multi-cloud permettant une flexibilité accrue, et l'intégration croissante de l'intelligence artificielle pour optimiser les infrastructures. Le concept de Software-Defined Data Center (SDDC) représente l'aboutissement logique de cette évolution, promettant une infrastructure entièrement automatisée et contrôlée par logiciel.
+
+En conclusion, la virtualisation reste une technologie en constant renouvellement, s'adaptant aux besoins émergents et aux paradigmes informatiques futurs. Sa maîtrise est devenue incontournable pour les professionnels de l'informatique qui souhaitent rester compétitifs dans un environnement technologique en perpétuelle mutation.
+
+\newpage
+\addcontentsline{toc}{section}{Références}
 \printbibliography
 \end{document}

@@ -1,87 +1,108 @@
-\\documentclass[11pt]{beamer}
+\documentclass[11pt]{beamer}
 \usetheme{Madrid}
 \usecolortheme{beaver}
+\usepackage[french]{babel}
+\usepackage[no-math]{fontspec}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{graphicx}
+
 \title{La Virtualisation}
 \subtitle{Histoire, évolution et concepts}
 \author{Saïd Guermour \\ Thomas Galinier \\ Hani Hettak \\ Enzo Zekhmi}
-\date{\today}
+\date{14 novembre 2025}
 \begin{document}
 
 \begin{frame}
   \titlepage
 \end{frame}
 
-\begin{frame}{L’histoire et l’évolution de la virtualisation}
-  La virtualisation est apparue dans les années 1960 avec les premiers mainframes d’IBM. Son objectif était d’optimiser l’usage du matériel coûteux en permettant d’exécuter plusieurs environnements isolés sur une seule machine. Au fil des décennies, elle est devenue un pilier essentiel de l’informatique moderne, notamment avec l’essor du cloud computing.
+\begin{frame}{L'histoire et l'évolution de la virtualisation}
+  La virtualisation est apparue dans les années 1960 avec les premiers mainframes d'IBM. Son objectif était d'optimiser l'usage du matériel coûteux en permettant d'exécuter plusieurs environnements isolés sur une seule machine. Au fil des décennies, elle est devenue un pilier essentiel de l'informatique moderne, notamment avec l'essor du cloud computing.
   \begin{center}
-    \includegraphics[width=0.9\textwidth]{virtualisation.png}
+    \includegraphics[width=0.45\textwidth]{virtualisation.png}\\
+    {\tiny Source: ITSAP 70-011}
   \end{center}
 \end{frame}
 
 \begin{frame}{Définition et histoire de la virtualisation}
   La virtualisation consiste à simuler des ressources matérielles afin de créer plusieurs machines virtuelles indépendantes sur un même serveur physique. Cette approche permet une meilleure isolation, un déploiement rapide et une gestion simplifiée des environnements informatiques.
   \begin{center}
-    \includegraphics[width=0.8\textwidth]{1761480231.jpg}
+    \includegraphics[width=0.45\textwidth]{1761480231.jpg}\\
+    {\tiny Source: The Knowledge Academy}
   \end{center}
 \end{frame}
 
 \begin{frame}{L'évolution de la virtualisation}
-  Au fil du temps, la virtualisation a gagné en performance grâce à des hyperviseurs plus efficaces, une utilisation optimisée du CPU et de la mémoire, ainsi que l’apparition des conteneurs. Ces avancées ont permis une flexibilité accrue et une gestion plus économique des infrastructures.
+  Au fil du temps, la virtualisation a gagné en performance grâce à des hyperviseurs plus efficaces, une utilisation optimisée du CPU et de la mémoire, ainsi que l'apparition des conteneurs. Ces avancées ont permis une flexibilité accrue et une gestion plus économique des infrastructures.
   \begin{center}
-    \includegraphics[width=0.8\textwidth]{1761480422.jpg}
+    \includegraphics[width=0.45\textwidth]{1761480422.jpg}\\
+    {\tiny Source: The Knowledge Academy}
   \end{center}
 \end{frame}
 
 \begin{frame}{Principe, architecture et technologies actuelles}
   Le fonctionnement repose sur un hyperviseur, logiciel clé qui gère les ressources physiques et les attribue aux machines virtuelles. Les technologies actuelles incluent les hyperviseurs de type 1 et 2, les conteneurs, ainsi que des architectures hybrides de plus en plus répandues.
   \begin{center}
-    \includegraphics[width=0.9\textwidth]{itsap-70011-virtualisation-votre-infrastructure-v2-f.png}
+    \includegraphics[width=0.45\textwidth]{itsap-70011-virtualisation-votre-infrastructure-v2-f.png}\\
+    {\tiny Source: Gouvernement du Canada - ITSAP 70-011}
   \end{center}
 \end{frame}
 
 \begin{frame}{Différents types de virtualisation}
   Il existe différents types de virtualisation : serveurs, stockage, réseaux, postes de travail et même applications. Chacune répond à un besoin particulier, offrant modularité, sécurité et économies considérables.
   \begin{center}
-    \includegraphics[width=0.9\textwidth]{1761480748-1.jpg}
+    \includegraphics[width=0.45\textwidth]{1761480748-1.jpg}\\
+    {\tiny Source: The Knowledge Academy}
   \end{center}
 \end{frame}
 
 \begin{frame}{Dockers et Hyperviseurs}
-  Les hyperviseurs permettent d’exécuter des machines virtuelles complètes, avec leur propre système d’exploitation. Docker, quant à lui, fonctionne avec des conteneurs beaucoup plus légers partageant le noyau du système hôte. Cette différence fait des conteneurs une solution très efficace pour le développement et le déploiement rapide.
+  Les hyperviseurs permettent d'exécuter des machines virtuelles complètes, avec leur propre système d'exploitation. Docker, quant à lui, fonctionne avec des conteneurs beaucoup plus légers partageant le noyau du système hôte. Cette différence fait des conteneurs une solution très efficace pour le développement et le déploiement rapide.
   \begin{center}
-    \includegraphics[width=0.9\textwidth]{itsap-70011-virtualisation-votre-infrastructure-v2-f.png}\\[0.5cm]
-    \includegraphics[width=0.9\textwidth]{Docker_vs_VM_Detailed_Comparison.png}
+    \begin{minipage}{0.45\textwidth}
+      \centering
+      \includegraphics[width=0.9\textwidth]{itsap-70011-virtualisation-votre-infrastructure-v2-f.png}\\
+      {\tiny Source: Gouvernement du Canada}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.45\textwidth}
+      \centering
+      \includegraphics[width=0.9\textwidth]{Docker_vs_VM_Detailed_Comparison.png}\\
+      {\tiny Source: Docker Inc.}
+    \end{minipage}
   \end{center}
 \end{frame}
 
 \begin{frame}{Avantages de la virtualisation}
-  La virtualisation améliore l’utilisation des ressources, réduit les coûts matériels, simplifie la maintenance et augmente la flexibilité. Elle facilite également les tests, les sauvegardes et le déploiement de nouveaux environnements.
+  La virtualisation améliore l'utilisation des ressources, réduit les coûts matériels, simplifie la maintenance et augmente la flexibilité. Elle facilite également les tests, les sauvegardes et le déploiement de nouveaux environnements.
   \begin{center}
-    \includegraphics[width=0.8\textwidth]{1761480569.jpg}
+    \includegraphics[width=0.45\textwidth]{1761480569.jpg}\\
+    {\tiny Source: The Knowledge Academy}
   \end{center}
 \end{frame}
 
 \begin{frame}{Limites de la virtualisation}
   Malgré ses avantages, la virtualisation présente certaines limites : surcharge de performance, risques liés à la consolidation, complexité de gestion et dépendance à un hyperviseur. Une mauvaise configuration peut aussi entraîner des failles de sécurité.
   \begin{center}
-    \includegraphics[width=0.9\textwidth]{1761481057-1.jpg}
+    \includegraphics[width=0.45\textwidth]{1761481057-1.jpg}\\
+    {\tiny Source: The Knowledge Academy}
   \end{center}
 \end{frame}
 
 \begin{frame}{Tendances et futur de la virtualisation}
-  Le futur de la virtualisation repose sur l’automatisation, le cloud hybride, la virtualisation avancée des réseaux (SDN) et les conteneurs orchestrés comme Kubernetes. Les infrastructures deviennent plus agiles, dynamiques et centrées sur les services.
+  Le futur de la virtualisation repose sur l'automatisation, le cloud hybride, la virtualisation avancée des réseaux (SDN) et les conteneurs orchestrés comme Kubernetes. Les infrastructures deviennent plus agiles, dynamiques et centrées sur les services.
   \begin{center}
-    \includegraphics[width=0.9\textwidth]{virtualisation-choisir.jpg}
+    \includegraphics[width=0.45\textwidth]{virtualisation-choisir.jpg}\\
+    {\tiny Source: IT Pro}
   \end{center}
 \end{frame}
 
 \begin{frame}{Conclusion}
-  La virtualisation s’impose aujourd’hui comme un élément fondamental des systèmes informatiques modernes. Elle permet d’améliorer la performance, la flexibilité et la sécurité tout en réduisant les coûts, et continuera d’évoluer grâce aux innovations du cloud et des conteneurs.
+  La virtualisation s'impose aujourd'hui comme un élément fondamental des systèmes informatiques modernes. Elle permet d'améliorer la performance, la flexibilité et la sécurité tout en réduisant les coûts, et continuera d'évoluer grâce aux innovations du cloud et des conteneurs.
   \begin{center}
-    \includegraphics[width=0.9\textwidth]{1761481639.jpg}
+    \includegraphics[width=0.45\textwidth]{1761481639.jpg}\\
+    {\tiny Source: The Knowledge Academy}
   \end{center}
 \end{frame}
 
