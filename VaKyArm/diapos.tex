@@ -1,28 +1,137 @@
-\documentclass[aspectratio=169]{beamer}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+\documentclass{beamer}
+
 \usepackage{graphicx}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
+\usepackage[no-math]{fontspec}
+\usepackage[french]{babel}
+\usepackage{hyperref}
 
-%%
-%%
 
-\title{Titre de l'exposé}
+
+\title{Le Langage C}
 % \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+\author{Valentin Dauge, Kylian Rigault, Armand Pluvinet-Viaene}
+\institute{VaKyArm}
+\date{2025/2026}
+\setbeamertemplate{footline}{
+  \hfill\normalsize{{\insertframenumber}/{\inserttotalframenumber}}\hspace{1em}
+}
 
 \begin{document}
 
-%%
-%%
-
+% Page de titre
 \begin{frame}
   \titlepage
 \end{frame}
 
-%%
-%%
+% Sommaire
+\begin{frame}
+\frametitle{Sommaire}
+\tableofcontents
+\end{frame}
+
+
+
+\section{1-Histoire du langage}
+\begin{frame}
+  \frametitle{1-Histoire du langage}
+  \begin{itemize}
+  	\item 1969: Abandon de MULTICS par les laboratoires Bell
+  	\item Pour le remplacer, Dennis Ritchie et Kenneth Thompson 					  travaillent à l'élaboration d'un nouveau système, UNIX.
+  	
+  \end{itemize}
+  \begin{figure}
+    \centering
+  	\includegraphics[scale=0.5]{images/ken_dennis.jpg}
+  	\caption{Ken Thompson et Dennis Ritchie}
+  \end{figure}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Quel langage pour Unix?}
+  \begin{itemize}
+  	\item Dans un premier temps, Assembleur PDP-11
+  	\item Langage B, version allégée du BCPL
+  \end{itemize}
+  \begin{figure}
+  	\centering
+  	\includegraphics[scale=0.13]{images/pdp11.jpg}
+  	\caption{Un PDP-11}
+  \end{figure}
+\end{frame}
+
+\begin{frame}
+  \frametitle{La genèse du C}
+  \begin{itemize}
+  	\item Le B était considéré comme peu efficace pour écrire un système d'exploitation 
+  	\item En 1971, modification drastique du B pour créer un nouveau langage, d'abord intitulé "New B" puis "C".
+  	\item Eté 1973: Fin de la création du C et réécriture d'UNIX dans ce nouveau langage.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Les évolutions du langage}
+  Le C connut par la suite différents ajouts et améliorations :
+  \begin{itemize}
+  	\item De 1977 à 1979: Portabilité du C (modifications du langage, nouveau compilateur)
+  	\item 1978: Sortie de "The C Programming Language" de Brian Kernighan et Dennis Ritchie, premier pseudo-standard du langage
+  	\item 1987: Sortie de GCC, l'un des compilateurs les plus populaires du C encore aujourd'hui 
+  	\item 1989: Premier standard ISO du C (C89), qui sera suivi par de nombreux autres comme le C99 rajoutant les VLA et de nouveaux types, ou le C11 implémentant les types génériques
+  \end{itemize}
+\end{frame}
+
+
+
+\section{2-Caractéristiques du langages}
+\begin{frame}
+  \frametitle{2-Caractéristiques du langages}
+  \begin{itemize}
+  	\item Bas niveau d'abstraction: syntaxe "proche" d'un langage d'assemblage (mais bien plus intelligible)
+  	\item Utilisation systématique des pointeurs, pour modifier directement une zone en mémoire {\space\rightarrow} peut facilement provoquer des erreurs d'exécution
+  	\item Pas de programmation orientée objet, mais des structures de données plus primitives
+  	\item Pas de gestion native d'erreur {\space\rightarrow} nécessité de gérer "à la main" les différents cas pouvant entraîner une erreur d'éxecution
+  \end{itemize}
+\end{frame}
+
+\section{3-Application}
+\begin{frame}
+  \frametitle{3-Application}
+  \begin{itemize}
+  	\item Programmation système: très utilisé pour l'écriture des noyaux de systèmes d'exploitation, et les pilotes qui interagissent avec.
+  	\item Programmation embarquée (robots, Arduino, calculatrices...)
+  	\item Calcul haute performance et parallèle (CUDA, OpenMP...)
+  \end{itemize}
+\end{frame}
+
+\section{4-Héritage}
+\begin{frame}
+  \frametitle{4-Héritage}
+  Le C a inspiré, directement ou indirectement, beaucoup d'autres langages:
+  \begin{itemize}
+  	\item La famille des "C": C++ (originellement nommé "C with classes" et 	visant à implémenter la POO en C); Objective-C; C\# (indirectement, au travers de C++)
+  	\item De manière plus indirecte, d'autres langages comme le Java, le Javascript, le Rust ou le PHP.
+  \end{itemize}
+\end{frame}
+
+\section{5-Avenir}
+\begin{frame}
+  \frametitle{5-Avenir}
+  \begin{itemize}
+  	\item Le C est, plus de 50 ans après sa création, toujours l'un des langages les plus utilisés.
+  	\item C'est le deuxième langage le plus populaire après Python, en octobre 2025 (selon l'index TIOBE).
+  	\item Connaître le C est donc presque un prérequis pour quiconque souhaite programmer proche de la machine.
+  	\item Cet omniprésence ne semble pas faiblir, mais certains concurrents pourraient très bien le remplacer par endroits.
+  	\item Rust: un langage également de bas niveau, bien plus sécurisé que le C (variables non-mutables par défaut, typage strict...), rapidement devenu populaire et est devenu l'un des seuls langages accepté nativement pour écrire Linux, aux côtés du C et de l'assembleur.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}
+  \frametitle{Conclusion}
+  Le C a vu son utilisation devenir quasi omniprésente très rapidement, et l'est toujours après plus de 50 ans. Son existence ne semble pas prête d'être menacée, bien que certains de ses concurrents comme Rust pourraient être préférés par certains pour compenser la faible sécurité du C. 
+\end{frame}
+
 
 \end{document}
