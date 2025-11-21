@@ -3,14 +3,40 @@
 \usepackage[T1]{fontenc}
 \usepackage[french]{babel}
 \usepackage{graphicx}
-\usepackage{tikz}
 \usepackage{pgf}
 \usepackage{tikz}
 
-\usecolortheme{default}
+\usecolortheme{seagull}
+\useinnertheme{rounded}
+\useoutertheme{infolines}
+\usefonttheme{professionalfonts}
+% Couleur personnalisée
+\definecolor{myblue}{RGB}{0,51,102}
+\definecolor{mygray}{RGB}{240,240,240}
+
+% Barre de titre moderne (dégradé)
+\setbeamertemplate{headline}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \shade[top color=myblue,bottom color=white] 
+      (current page.north west) rectangle ([yshift=-0.5cm]current page.north east);
+  \end{tikzpicture}%
+}
+
+% Barre de pied avec auteur et numéro de page
+\setbeamertemplate{footline}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[myblue] (current page.south west) rectangle ([yshift=0.3cm]current page.south east);
+    \node[anchor=west, text=white, xshift=0.5cm, yshift=0.15cm] at (current page.south west) {\textbf{Cezam}};
+    \node[anchor=east, text=white, xshift=-0.5cm, yshift=0.15cm] at (current page.south east) {\insertframenumber/\inserttotalframenumber};
+  \end{tikzpicture}%
+}
+
+% Couleurs du texte
+\setbeamercolor{frametitle}{fg=white,bg=myblue}
+\setbeamercolor{normal text}{fg=black,bg=white}
 
 
-\title{Les technologies de communication et d’identification}
+\title{\textcolor{myblue}{\huge Les technologies de communication et d'identification}}
 \author{
 Cezam\\
 ADJAZ Ryma\\
@@ -18,7 +44,7 @@ BELHABIB Chaneze\\
 OUHOCINE Fatima\\
 HAMADACHE Nada
 }
-\date{Année universitaire 2025/2026}
+\date{24 Novembre 2025}
 
 \institute{
 \includegraphics[width=3cm]{logoevry.png}
@@ -35,30 +61,42 @@ HAMADACHE Nada
 \begin{frame}{Plan}
     \tableofcontents
 \end{frame}
+\section{Introduction}
+\begin{frame}{Introduction}
+Les technologies de communication et d'identification jouent un rôle central dans notre société moderne. Elles permettent :
 
+\begin{itemize}
+    \item d'échanger des informations rapidement et de manière sécurisée 
+    \item de contrôler l'accès à des systèmes et services 
+    \item d'améliorer l'efficacité dans les entreprises, la santé, les transports et l'administration
+\end{itemize}
+
+
+\end{frame}
+%
 % ============================================================
 \section{Technologies de communication}
 % ============================================================
-
 \begin{frame}{Définition et évolution}
-Les technologies de communication permettent de créer, traiter et transmettre l’information.
+Les technologies de communication permettent de créer, traiter et transmettre l'information.
 
 Évolution historique :
 \begin{itemize}
-    \item l'ère pré-électrique : signaux, messagers
-    \item l'ère analogique : signaux continus, télégraphe, téléphone
-    \item l'ère numérique : codage binaire, Internet
+    \item l'ère pré-électrique : signaux, messagers 
+    \item l'ère analogique : signaux continus, télégraphe, téléphone 
+    \item l'ère numérique : codage binaire, Internet 
     \item l'ère connectée : 5G, objets connectés
 \end{itemize}
 \end{frame}
 
 \begin{frame}{Réseaux filaires}
 \begin{itemize}
-    \item Paire torsadée : transport du signal électrique + réduction des interférences
+    \item Paire torsadée : transport du signal électrique + réduction des interférences 
     \item Fibre optique : transmission de la lumière → très haut débit, longue distance
 \end{itemize}
 
-\centering
+
+  \centering
 \includegraphics[width=3cm]{torsade.png}\\
 Source : Belden (2025)
 
@@ -67,38 +105,38 @@ Source : Belden (2025)
 Source : FibreTech (2025)
 \end{frame}
 
+
 \begin{frame}{Réseaux sans fil}
 \begin{itemize}
     \item Wi-Fi : communication locale via ondes radio
-    \item Bluetooth : courte portée, faible énergie
-    \item Réseaux mobiles : 3G, 4G, 5G
+    \item Bluetooth : courte portée, faible énergie 
+    \item Réseaux mobiles : 3G, 4G, 5G 
     \item Satellites : communication longue distance
 \end{itemize}
-
 \end{frame}
 
 % ============================================================
-\section{Technologies d’identification}
+\section{Technologies d'identification}
 % ============================================================
 
-\begin{frame}{Principes de l’identification}
-L’identification repose sur :
+\begin{frame}{Principes de l'identification}
+L'identification repose sur :
 \begin{itemize}
-    \item ce que l’on sait : mot de passe, code
-    \item ce que l’on possède : carte, badge
-    \item ce que l’on est : biométrie
+    \item ce que l'on sait : mot de passe, code 
+    \item ce que l'on possède : carte, badge 
+    \item ce que l'on est : biométrie
 \end{itemize}
 
 Authentification multifactorielle = combinaison de plusieurs éléments.
 \end{frame}
 
 \begin{frame}{Cartes à puce}
-La carte contient un circuit électronique permettant d’échanger des données de manière sécurisée.
+La carte contient un circuit électronique permettant d'échanger des données de manière sécurisée.
 
 Fonctionnement :
 \begin{itemize}
-    \item vérification du code PIN
-    \item chiffrement des informations
+    \item vérification du code PIN 
+    \item chiffrement des informations 
     \item communication électrique avec le lecteur
 \end{itemize}
 
@@ -107,13 +145,14 @@ Fonctionnement :
 Source : RFID Handbook (2020)
 \end{frame}
 
+
 \begin{frame}{RFID}
 Principe : échange d'informations par ondes radio entre un lecteur et une étiquette.
 
 Applications :
 \begin{itemize}
-    \item badges d’accès
-    \item passeports électroniques
+    \item badges d'accès 
+    \item passeports électroniques 
     \item logistique et suivi des produits
 \end{itemize}
 
@@ -122,13 +161,14 @@ Applications :
 Source : RFID Solutions (2025)
 \end{frame}
 
+
 \begin{frame}{Codes-barres et QR codes}
-Lecture optique d’un motif contenant des données numériques.
+Lecture optique d'un motif contenant des données numériques.
 
 Applications :
 \begin{itemize}
-    \item paiements
-    \item pages web
+    \item paiements 
+    \item pages web 
     \item produits
 \end{itemize}
 
@@ -137,12 +177,13 @@ Applications :
 Source : QRTech (2025)
 \end{frame}
 
+
 \begin{frame}{Biométrie}
 Identification par caractéristiques physiques : empreintes, visage, iris, voix.
 
 Avantages :
 \begin{itemize}
-    \item rapide
+    \item rapide 
     \item difficile à falsifier
 \end{itemize}
 
@@ -157,6 +198,7 @@ Risques :
 Source : BiometrieLab (2025)
 \end{frame}
 
+
 % ============================================================
 \section{Applications}
 % ============================================================
@@ -164,8 +206,8 @@ Source : BiometrieLab (2025)
 \begin{frame}{Entreprises et administrations}
 Applications principales :
 \begin{itemize}
-    \item contrôle d’accès (RFID, biométrie)
-    \item gestion des stocks
+    \item contrôle d'accès (RFID, biométrie) 
+    \item gestion des stocks 
     \item signature électronique
 \end{itemize}
 \end{frame}
@@ -178,7 +220,7 @@ Santé :
 
 Transports :
 \begin{itemize}
-    \item cartes électroniques
+    \item cartes électroniques 
     \item tickets numériques
 \end{itemize}
 \end{frame}
@@ -189,32 +231,32 @@ Transports :
 
 \begin{frame}{Enjeux}
 \begin{itemize}
-    \item sécurité des données
-    \item protection de la vie privée
-    \item compatibilité des systèmes
+    \item sécurité des données 
+    \item protection de la vie privée 
+    \item compatibilité des systèmes 
     \item impact environnemental
 \end{itemize}
 \end{frame}
 
 \begin{frame}{Perspectives futures}
 \begin{itemize}
-    \item 6G et communications quantiques
-    \item cryptographie post-quantique
-    \item identité numérique décentralisée
+    \item 6G et communications quantiques 
+    \item cryptographie post-quantique 
+    \item identité numérique décentralisée 
     \item biométrie avancée
 \end{itemize}
 \end{frame}
 
 % ============================================================
-\section {Conclusion}
+\section{Conclusion}
 % ============================================================
 
 \begin{frame}{Conclusion}
-Les technologies de communication et d’identification transforment la société :
+Les technologies de communication et d'identification transforment la société :
 
 \begin{itemize}
-    \item elles améliorent efficacité, sécurité, connectivité
-    \item elles posent des défis de confidentialité et d’éthique
+    \item elles améliorent efficacité, sécurité, connectivité 
+    \item elles posent des défis de confidentialité et d'éthique
 \end{itemize}
 
 Équilibre nécessaire : innovation – protection – respect des libertés.
@@ -229,5 +271,5 @@ Merci pour votre attention.\\[0.3cm]
 Des questions ?
 \end{frame}
 
+\end{document}
 
-\end{document} 
