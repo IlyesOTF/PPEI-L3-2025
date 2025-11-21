@@ -1,43 +1,169 @@
-@ -0,0 +1,42 @@
 \documentclass[a4paper,11pt]{article}
 
-\usepackage[francais]{babel}
-\usepackage[no-math]{fontspec}
+% Encodage et langue (pour pdflatex)
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
 
-%%
-%%
+% Mise en page et outils
+\usepackage{tikz}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{csquotes} 
+\usepackage{hyperref}
+\usepackage{url}      
 
-\title{Titre du rapport}
-\author{Nom du groupe: liste de ses membres}
-\date{Année universitaire}
+\geometry{left=2.5cm,right=2.5cm,top=2.5cm,bottom=2.5cm}
+\setstretch{1.15}
+
+\title{La Cybersécurité à travers la Cryptographie et le Hachage MD5}
+\author{AllezLOM \\ Sarrah OSMANI \\ Emma LECLOIREC}
+\date{Année universitaire 2025--2026}
 
 \begin{document}
 
 \maketitle
 
 \begin{abstract}
-  Résumé du rapport.
+La cryptographie est l’art de sécuriser les informations dans un environnement numérique. 
+Elle permet de garantir la confidentialité, l’intégrité et l’authentification des communications entre des entités. 
+Ce rapport présente les principes fondamentaux de la cryptographie, son évolution historique, des exemples concrets de cryptographie asymétrique, 
+le rôle des fonctions de hachage dans la cybersécurité moderne, ainsi que les applications actuelles et les enjeux de sécurité. 
+Il permet de comprendre pourquoi la cryptographie est essentielle à la protection des informations dans un monde numérique connecté.
 \end{abstract}
 
-%%
-%%
-
 \section{Introduction}
+La cryptographie est définie comme la \emph{science de toutes les techniques mises en place quand deux entités veulent communiquer en présence d’un adversaire}~\cite{cryptologie2015}. 
+Elle existe pour répondre à un besoin fondamental : \textbf{protéger l’information contre les personnes non autorisées}.  
 
-%%
-%%
+Dans un monde de plus en plus connecté, où les données circulent sur Internet, les réseaux sociaux ou les objets connectés, la cryptographie est essentielle pour :  
+\begin{itemize}
+    \item prévenir les interceptions et le vol de données (e-mails, transactions bancaires, messages privés) ;  
+    \item garantir que les informations reçues n’ont pas été modifiées ;  
+    \item vérifier l’identité des expéditeurs grâce aux signatures numériques.  
+\end{itemize}
 
-% d'autres sections
+Ainsi, la cryptographie n’est pas seulement une discipline théorique : elle est au cœur de la cybersécurité et des échanges numériques sécurisés.
 
-%%
-%%
+\section{Histoire de la cryptographie}
+La cryptographie a émergé pour répondre aux besoins de communication sécurisée entre individus ou entités dans des contextes militaires ou diplomatiques.  
+
+\textbf{Chiffre de César :} utilisé dans la Rome antique pour transmettre des messages militaires.  
+Le principe consiste à décaler chaque lettre de l’alphabet d’un certain nombre de positions.  
+
+\textbf{Chiffre de Bacon :} inventé par Francis Bacon (1561--1626).  
+Chaque lettre de l’alphabet correspond à une suite de « a » et « b ».  
+
+\textbf{Chiffre de Vigenère :} introduit au XVI\textsuperscript{e} siècle, il utilise une clé répétitive qui complexifie le codage.  
+
+\textbf{Cryptographie mécanique :} la machine \textbf{Enigma}, durant la Seconde Guerre mondiale, a permis aux Allemands de transmettre des messages militaires de façon sécurisée.  
+
+\textbf{Cryptographie moderne :} depuis 1976 avec Diffie et Hellman, la cryptographie asymétrique a permis de partager des clés secrètes à distance.
+
+\begin{center}
+\begin{tikzpicture}[x=3cm, y=0.8cm]
+\draw[->] (0,0) -- (5,0) node[right]{Temps};
+\foreach \x/\year/\label in {0/50 av. J.-C./César, 1/1600/Vigenère, 2/1920/Enigma, 3/1976/Diffie-Hellman, 4/2000/Algorithmes modernes}
+{
+    \draw (\x,0.1) -- (\x,-0.1);
+    \node[below] at (\x,-0.1) {\year};
+    \node[above] at (\x,0.1) {\label};
+}
+\end{tikzpicture}
+\end{center}
+
+\section{Cryptographie asymétrique}
+Contrairement à la cryptographie symétrique, chaque individu possède deux clés \textbf{ayant des rôles différents} :  
+\begin{itemize}
+    \item \textbf{Clé privée/confidentielle} : utilisée pour déchiffrer un message ou signer numériquement ;  
+    \item \textbf{Clé publique} : diffusée aux associés pour permettre le chiffrement des messages destinés à l’individu ou la vérification de signatures.  
+\end{itemize}
+
+\textbf{Exemple : RSA}  
+Alice chiffre un message avec la clé publique de Bob. Seule la clé privée de Bob peut le déchiffrer, assurant la confidentialité et la sécurité de la communication.
+
+\begin{center}
+\begin{tikzpicture}[node distance=4cm, auto]
+\node (alice) [draw, rectangle] {Alice};
+\node (encrypt) [draw, rectangle, right of=alice] {Message chiffré (clé publique de Bob)};
+\node (bob) [draw, rectangle, right of=encrypt] {Bob};
+\draw[->] (alice) -- (encrypt) node[midway, above, xshift=1pt, yshift=4pt]{Message clair};
+\draw[->] (encrypt) -- (bob);
+\end{tikzpicture}
+\end{center}
+\section{Cryptographie aujourd’hui}
+Aujourd’hui, la cryptographie se divise en deux grands domaines :  
+
+\textbf{Militaire :} environ 20~\% de l’utilisation mondiale (exemple : Enigma).  
+
+\textbf{Civil :} omniprésente dans notre quotidien :  
+\begin{itemize}
+    \item messageries sécurisées : WhatsApp, Telegram, Signal ;  
+    \item paiements et cartes bancaires, protocole HTTPS ;  
+    \item passeports électroniques et objets connectés ;  
+    \item réseaux sociaux : les messages sont chiffrés de bout en bout.  
+\end{itemize}
+
+\section{Hachage et cybersécurité}
+Le hachage transforme une donnée de taille variable en une \textbf{empreinte numérique fixe}, unique pour un contenu donné.  
+
+\textbf{Applications :}  
+\begin{itemize}
+    \item vérification de l’intégrité des fichiers et messages ;  
+    \item stockage sécurisé des mots de passe ;  
+    \item signatures numériques.  
+\end{itemize}
+
+Même si MD5 est vulnérable aux collisions, il illustre le rôle du hachage dans la cybersécurité moderne.
+
+\textbf{Schéma simplifié du fonctionnement du hachage :}
+\begin{center}
+\begin{tikzpicture}[node distance= 6cm, auto]
+\node (Entrée) [draw, rectangle, rounded corners] {Entrée};
+\node (encrypt) [draw, rectangle, rounded corners,  right=of Entrée, xshift=4cm] {Empreinte (128 bits)};
+\draw[->] (Entrée) -- (encrypt) node[midway, above, xshift=1pt, yshift=4pt]{Fonction de hachage};
+\end{tikzpicture}\\
+\vspace{0.5cm}
+\textbf{Exemple :}\\
+\vspace{0.2cm}
+Entrée : "Bonjour"\\
+\vspace{0.2cm}
+MD5 : d1adee7eeb04f9b0e29f5e3e2d73a8b8
+\end{center}
+
+
+\section{Applications et défis actuels}
+La cryptographie protège :  
+\begin{itemize}
+    \item les communications en ligne ;  
+    \item les transactions financières et bancaires ;  
+    \item les infrastructures critiques (énergie, transport, santé).  
+\end{itemize}
+
+\textbf{Défis :}  
+\begin{itemize}
+    \item attaques quantiques pouvant compromettre RSA et ECC ;  
+    \item gestion sécurisée des clés dans les systèmes distribués ;  
+    \item mise à jour continue des algorithmes face aux nouvelles menaces.  
+\end{itemize}
 
 \section{Conclusion}
+La cryptographie, qu’elle soit classique ou moderne, est indispensable pour la cybersécurité. 
+Elle garantit la \textbf{confidentialité}, l’\textbf{intégrité} et l’\textbf{authentification} des données. 
+Elle s’étend aujourd’hui à toutes les communications numériques de la vie quotidienne.  
 
-%%
-%%
+\renewcommand{\refname}{Références}
+
+\noindent
+Les références suivantes regroupent les principales sources utilisées pour la rédaction de ce rapport :  
+un ouvrage académique apportant les fondements théoriques,  
+une exposition scientifique pour la partie historique,  
+et une ressource web illustrant les applications contemporaines de la cryptographie.
 
 \bibliographystyle{plain}
 \bibliography{rapport}
 
 \end{document}
+
+
+
