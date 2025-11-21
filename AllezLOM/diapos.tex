@@ -3,26 +3,176 @@
 \usepackage[francais]{babel}
 \usepackage[no-math]{fontspec}
 \usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{url}
+\usepackage{hyperref}
 
-%%
-%%
-
-\title{Titre de l'exposé}
-% \subtitle{sous-titre éventuellement}
-\author{Membres du groupe}
-\institute{Le nom du groupe}
-\date{La date de présentation}
+\title{La Cybersécurité à travers la Cryptographie et le Hachage MD5}
+\author{AllezLOM \\ Sarrah OSMANI \\ Emma LECLOIREC}
+\institute{Année universitaire 2025--2026}
+\date{}
 
 \begin{document}
 
-%%
-%%
-
+% --- PAGE DE TITRE ---
 \begin{frame}
   \titlepage
 \end{frame}
 
-%%
-%%
+% --- INTRODUCTION ---
+\begin{frame}{Introduction}
+Des études récentes \cite{CryptographicLibraries} 
+révèlent qu’environ 27 pourcents des vulnérabilités concernent la cryptographie. Ce qui soulève l'importance de cette dernière et la nécessité de la comprendre. Ainsi la cryptographie est la \emph{science des techniques utilisées pour communiquer en présence d’un adversaire}.\\
+
+\textbf{Objectif principal :} protéger l’information contre les personnes non autorisées.\\
+
+
+\begin{itemize}
+  \item Prévenir les interceptions et le vol de données.
+  \item Garantir l’intégrité des informations.
+  \item Authentifier les expéditeurs grâce aux signatures numériques.
+\end{itemize}
+\end{frame}
+
+% --- HISTOIRE ---
+\begin{frame}{Histoire de la cryptographie}
+\textbf{Chiffre de César :} décalage des lettres pour masquer le message.\\  
+\textbf{Chiffre de Bacon :} encodage en "a" et "b" pour cacher un texte. \\ 
+\textbf{Chiffre de Vigenère :} clé répétitive pour éviter la cryptanalyse simple. \\
+\textbf{Machine Enigma :} utilisée pendant la Seconde Guerre mondiale. \\ 
+\textbf{Cryptographie moderne :} 1976, Diffie–Hellman → partage de clés à distance.\\
+\end{frame}
+
+% --- FRISE ---
+\begin{frame}{Frise chronologique}
+\begin{center}
+\begin{tikzpicture}[x=2.5cm, y=0.8cm]
+\draw[->] (0,0) -- (5,0) node[right]{Temps};
+\foreach \x/\year/\label in {
+    0/50 av. J.-C./César,
+    1/1600/Vigenère,
+    2/1920/Enigma,
+    3/1976/Diffie-Hellman,
+    4.2/2000/Algorithmes modernes}
+{
+    \draw (\x,0.1) -- (\x,-0.1);
+    \node[below] at (\x,-0.1) {\year};
+    \node[above] at (\x,0.1) {\label};
+}
+\end{tikzpicture}
+\end{center}
+\end{frame}
+
+% --- CRYPTO ASYMETRIQUE ---
+\begin{frame}{Cryptographie asymétrique}
+\textbf{Principe :} chaque individu possède deux clés :
+\begin{itemize}
+  \item \textbf{Clé publique} : pour chiffrer ou vérifier.
+  \item \textbf{Clé privée} : pour déchiffrer ou signer.
+\end{itemize}
+
+\textbf{Exemple RSA :}  
+Alice chiffre un message avec la clé publique de Bob → seule la clé privée de Bob peut le lire.
+\end{frame}
+
+% --- SCHÉMA RSA ---
+\begin{frame}{Illustration : chiffrement RSA}
+\begin{center}
+\begin{tikzpicture}[node distance= 4cm, auto]
+\node (alice) [draw, rectangle, rounded corners] {Alice};
+\node (encrypt) [draw, rectangle, rounded corners, right of=alice] {Message chiffré (clé publique de Bob)};
+\node (bob) [draw, rectangle, rounded corners, right of=encrypt] {Bob};
+\draw[->] (alice) -- (encrypt) node[midway, above, xshift=1pt, yshift=4pt]{Message clair};
+\draw[->] (encrypt) -- (bob);
+\end{tikzpicture}
+\end{center}
+\end{frame}
+
+% --- CRYPTO AUJOURD'HUI ---
+\begin{frame}{Cryptographie aujourd’hui}
+\textbf{Applications civiles :}
+\begin{itemize}
+  \item Messageries sécurisées : WhatsApp, Signal, Telegram.
+  \item HTTPS, paiements en ligne, cartes bancaires.
+  \item Passeports électroniques, objets connectés.
+\end{itemize}
+
+\textbf{Applications militaires :}
+\begin{itemize}
+  \item Transmission sécurisée d’informations sensibles.
+  \item Exemples historiques : Enigma, communications satellites.
+\end{itemize}
+\end{frame}
+
+% --- HACHAGE ---
+\begin{frame}{Hachage et cybersécurité}
+Le \textbf{hachage} transforme une donnée variable en une empreinte numérique fixe.
+
+\textbf{Applications :}
+\begin{itemize}
+  \item Vérification d’intégrité (fichiers, messages).
+  \item Stockage sécurisé des mots de passe.
+  \item Signatures numériques.
+\end{itemize}
+
+\textbf{Remarque :}  
+MD5 est vulnérable aux collisions, mais reste un bon exemple pédagogique.
+\end{frame}
+
+% --- HACHAGE ---
+\begin{frame}{Schéma simplifié du fonctionnement du hachage}
+\begin{center}
+\begin{tikzpicture}[node distance= 6cm, auto]
+\node (Entrée) [draw, rectangle, rounded corners] {Entrée};
+\node (encrypt) [draw, rectangle, rounded corners,  right=of Entrée, xshift=4cm] {Empreinte (128 bits)};
+\draw[->] (Entrée) -- (encrypt) node[midway, above, xshift=1pt, yshift=4pt]{Fonction de hachage};
+\end{tikzpicture}\\
+\vspace{0.5cm}
+\textbf{Exemple :}\\
+\vspace{0.2cm}
+Entrée : "Bonjour"\\
+\vspace{0.2cm}
+MD5 : d1adee7eeb04f9b0e29f5e3e2d73a8b8
+\end{center}
+\end{frame}
+
+
+
+
+
+% --- DÉFIS ACTUELS ---
+\begin{frame}{Applications et défis actuels}
+\textbf{Protéger :}
+\begin{itemize}
+  \item Les communications en ligne.
+  \item Les transactions bancaires.
+  \item Les infrastructures critiques.
+\end{itemize}
+
+\textbf{Défis :}
+\begin{itemize}
+  \item Attaques quantiques (RSA, ECC menacés).
+  \item Gestion sécurisée des clés.
+  \item Algorithmes post-quantiques.
+\end{itemize}
+\end{frame}
+
+% --- CONCLUSION ---
+\begin{frame}{Conclusion}
+\begin{itemize}
+  \item La cryptographie est au cœur de la cybersécurité moderne.
+  \item Elle garantit confidentialité, intégrité et authentification.
+  \item Comprendre ces principes est essentiel pour anticiper les menaces numériques.
+\end{itemize}
+\end{frame}
+
+% --- BIBLIOGRAPHIE ---
+\begin{frame}[allowframebreaks]{Références}
+Les sources suivantes ont été utilisées pour la rédaction de cette présentation :
+
+\nocite{*}
+\bibliographystyle{plain}
+\bibliography{rapport}
+\end{frame}
 
 \end{document}

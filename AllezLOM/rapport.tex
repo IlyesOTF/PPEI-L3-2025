@@ -5,11 +5,14 @@
 \usepackage[T1]{fontenc}
 \usepackage[french]{babel}
 
+%%
+%%
+
 % Mise en page et outils
 \usepackage{tikz}
 \usepackage{geometry}
 \usepackage{setspace}
-\usepackage{csquotes} 
+\usepackage{csquotes} % utile pour babel + biblatex
 \usepackage{hyperref}
 \usepackage{url}      
 
@@ -33,7 +36,7 @@ Il permet de comprendre pourquoi la cryptographie est essentielle à la protecti
 \end{abstract}
 
 \section{Introduction}
-La cryptographie est définie comme la \emph{science de toutes les techniques mises en place quand deux entités veulent communiquer en présence d’un adversaire}~\cite{cryptologie2015}. 
+La cryptographie est définie comme la \emph{science de toutes les techniques mises en place quand deux entités veulent communiquer en présence d’un adversaire}~\cite{cite:cryptologie}. 
 Elle existe pour répondre à un besoin fondamental : \textbf{protéger l’information contre les personnes non autorisées}.  
 
 Dans un monde de plus en plus connecté, où les données circulent sur Internet, les réseaux sociaux ou les objets connectés, la cryptographie est essentielle pour :  
@@ -152,6 +155,8 @@ La cryptographie, qu’elle soit classique ou moderne, est indispensable pour la
 Elle garantit la \textbf{confidentialité}, l’\textbf{intégrité} et l’\textbf{authentification} des données. 
 Elle s’étend aujourd’hui à toutes les communications numériques de la vie quotidienne.  
 
+%%
+%%
 \renewcommand{\refname}{Références}
 
 \noindent
@@ -160,6 +165,7 @@ un ouvrage académique apportant les fondements théoriques,
 une exposition scientifique pour la partie historique,  
 et une ressource web illustrant les applications contemporaines de la cryptographie.
 
+\nocite{*}
 \bibliographystyle{plain}
 \bibliography{rapport}
 
